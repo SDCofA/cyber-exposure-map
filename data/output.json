@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-04T21:14:43.080487+00:00",
+    "generated": "2026-12-05T08:30:59.483100+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,7 +23,7 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "39"
+      "value": "42"
     }
   ],
   "live_data": {
@@ -39,16 +39,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "DoorDash uncovered cyberattack that employed automated AI tools",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
-        "domain": "www.cybersecuritydive.com",
-        "publisher": "Cybersecurity Dive",
-        "publisher_url": "https://www.cybersecuritydive.com",
-        "language": "",
-        "seendate": "20261204T165456Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Canadian government detects suspected AI-assisted cyberattack",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
         "domain": "www.npr.org",
@@ -59,113 +49,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
+        "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeHlvSXZOcExDVmZBSTBscjNBZ3g4R1NrOXVfVW1hNXh1ak9yZTVWSWtUV3Uya0pOWkRxRHVjRHBSNG52d0dOYjZZek5vOWltSUsxSlB1d0NDUlhqQlUybHpjSDNFWVBjcjkxMFB1ZUtWdDNxVjcweWlkcGkxRFR1RUVDeGJBQUYwSXMwZUc0d19OeHdRQy14UGVYaHFiTW9xalY5eHNzcW1tQnExaENaNGZ2VUZraFdwa1ByTXBYbFBYQzhPbXo5RjVEbGNtYUhSR3hhRlV5Z3JIbHk3VGw2ZXRvSF9oM2d4WlpTbi00eDh5dw?oc=5",
+        "domain": "www.lakemchenryscanner.com",
+        "publisher": "Lake and McHenry County Scanner",
+        "publisher_url": "https://www.lakemchenryscanner.com",
         "language": "",
-        "seendate": "20261204T124900Z",
+        "seendate": "20261204T231536Z",
         "source": "GoogleNews"
       },
       {
-        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
+        "title": "Infrastructure becomes the West’s biggest vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdGNwZWQ4RUFlRjdmQjZZVGdwSDc1dVE1ZWhXcWJGWnJDc3BiVGtScXYyRGNPMkVJSmNtMUNDNUxEVEJqODBFNXdJM1UzOXhzLTRyT2wybmdYVWVpSFVhRC1ETFdKWDNfUklqRnhtR3hLdjFMYk16X0dWc0Q4ZkZJenlWSmhOclpCN0N3T2JCSW1wZ1dGWEk2SF9QQVliVFBYTlNnMFNVQ1oxWngtNndPONIBxAFBVV95cUxNY0hWM1lnd3RrVUwzNURRZnMxQm04N0JoQ0tpMWp4TXFhd3JFalZTRWlnM00tUWVMdlFqUGhRUjdMR19hdWRBWEtSQVc2OUVJdjZWUjhYVHRjNUVDV3JjMmpmeGRnZ2c3RXVZU1l6YjdpaGRGZFhwa2xZcWpLTERSYkstaV9jeldVNFpsSWNMUUFEMmtqTjJWY2dXN2ptOGpVSUdWLUx3S09WYTNxUmR5dHFqTmQ2cWZuRHRaMjd3R0t5Znl3?oc=5",
+        "domain": "english.elpais.com",
+        "publisher": "EL PAÍS English",
+        "publisher_url": "https://english.elpais.com",
+        "language": "",
+        "seendate": "20261205T040000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Acronis Backup vulnerability (CVE-2026-87887) in active exploitation",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWM1dzFiNXdSQzZMTWtNSm9kOExPQ3htRW9fb05KTS1qSW5JNnR5TzBDbmtjN0pjY3VHdXBmcWp5SFFZbkFiSnJTZDRLVTZUeWNMSHdZQ1YtaEcxSWUtemVuYWxfLWZ1LXRkSF9FeENiMlJHTUZyT2FlZ3Foa1hqS1Jud1IyRFNLVngxSw?oc=5",
+        "domain": "www.sophos.com",
+        "publisher": "Sophos",
+        "publisher_url": "https://www.sophos.com",
+        "language": "",
+        "seendate": "20261204T234354Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
+        "language": "",
+        "seendate": "20261204T165456Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYW1hd0JXLWpySGRqb1AtNkVJc0ZMRFhMNU9wLWFNbzQtM05DVmhybG5ZZERPY0FUQ2ZPSXRYaGZSVWo4TlZGUzJ3dHJHdE1FYVZyT2dqQjR2ejdERFhCRDVZX3N1Yjg2VjNabWlSenZEMzdFQXdIeWplNVR6RTZSd0EyTQ?oc=5",
         "domain": "thehackernews.com",
         "publisher": "The Hacker News",
         "publisher_url": "https://thehackernews.com",
         "language": "",
-        "seendate": "20261204T070800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTZrV1E5SFNJS3N0bGZhTjdPTzlBVXNicVdOUGx1czZEMWY2cWRpY296S2tXSTBLNUM3QWlwMXgtSGRpdmJkOUJZUlNmbzNFbW1rLXFacC01ZkNkbHZNekNad0NUWE9YMXhHaG14MHdDaUF4QWw2NzB0R0x5NGdKdldOWlhrWlZvaFd5TUQ0OFY4V3VaYjRmN0p4Z3FzbENod2IyRDBSdw?oc=5",
-        "domain": "www.helpnetsecurity.com",
-        "publisher": "Help Net Security",
-        "publisher_url": "https://www.helpnetsecurity.com",
-        "language": "",
-        "seendate": "20261204T105623Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5elNKbFBiMU90YUFNMW1hbFZQRWZnd2FEa0ZWWmtMWmNFRWIxaVZ0VUs2OU1tSTI5N2M3em8zS3pXVGh3?oc=5",
-        "domain": "www.statnews.com",
-        "publisher": "STAT",
-        "publisher_url": "https://www.statnews.com",
-        "language": "",
-        "seendate": "20261204T143436Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Texas investigating cyberattack on state environmental agency",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNeEc5LXFSYlljS19YQ3JJcnJ1SjIteXowOEpaV2czYnNFaVgxXzBSS3BRRnNzQmFpbFVVcU1tZjVoQmsyTHJtQ1k2SVF5bjJ1MnBtZUdjdnR4ak1ZdlF4YkQ3bEZfYldzT0NMTXByaw?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261204T152231Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Roche hit by cyberattack, with hackers seeking ransom",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSUdUM0Zyczh4UjZSNVE2emZubG1BSC1Jb2t3RjloXzV5R1BuUjJpMkwzMHA0VVJRS3VfUnotbHFsWjg1aXJVaHMwdFBBYUppNVNjcEFqMktmaUFuV3NVcVhQckJ1Y0JsdzQ0Q2VGRVVKVUlMenB3aUoxWDI3MGc?oc=5",
-        "domain": "pharmaphorum.com",
-        "publisher": "pharmaphorum",
-        "publisher_url": "https://pharmaphorum.com",
-        "language": "",
-        "seendate": "20261204T104736Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "How CSOs can outrun the vulnerability tsunami",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBRakoyTzE0bm4yeTJrTFdhYlhrbzRPVEpLYVpiMHNhZzNLWXV1RWg4SnVzTVFfZDIzejRhNk5xN0JJLVotRXBpOVZ3MXFsb3lETGx3X2ZKdkh0cmk1ZDlHN1U5UkNfcDAyRDZzcmhQRHBKekk4TVNEYmF5UzdwYXdMRHhmc203RkFYZi1McHpLSmJ5S29F?oc=5",
-        "domain": "www.csoonline.com",
-        "publisher": "CSO Online",
-        "publisher_url": "https://www.csoonline.com",
-        "language": "",
-        "seendate": "20261204T100336Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
-        "domain": "www.anthropic.com",
-        "publisher": "Anthropic",
-        "publisher_url": "https://www.anthropic.com",
-        "language": "",
-        "seendate": "20261130T172246Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDYtRVRrV2ZLV0s3UmpMQjI4djdXYldLN1cxbFNyX0JseGwwdDFkRjdJQzNES0UwYWhCaE9ld1MxNTVSUGV4YTJqRDFLRUltRkg1dDZBV3htQlhPT2Q1M19zY0J4RjJOM1pMQkMzR0tQd2Z3ZzY0UjR3M1pSeWtKZ2ZlMWZwNk1CcHVHQWtxZ29HNHJJMHpfUHpWaUo5Z9IBowFBVV95cUxPZUkzWFJTaHhXM0hjUTk2ME94Y1pWdzBSRmhaU292VGE4Rmc4Q0lFNGgxdXp5VjFLSi1VcmY3M0wzWWhwX0l0YmlJR2ZvRzhlNTgybWdkNENMaDJmVjNMMVJ2dnBKZkh5ZW5XVHVPNHlHTWw5T3VrbktobC1rbjBhb01RSG5qMUdzN2psRjA2OXRsOEk3NmQzTEZqc2gycXFZbTJR?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261204T105124Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
-        "domain": "industrialcyber.co",
-        "publisher": "Industrial Cyber",
-        "publisher_url": "https://industrialcyber.co",
-        "language": "",
-        "seendate": "20261204T113301Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
-        "domain": "www.cnbc.com",
-        "publisher": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
-        "language": "",
-        "seendate": "20261203T200854Z",
+        "seendate": "20261202T133000Z",
         "source": "GoogleNews"
       },
       {
@@ -179,23 +109,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUtDNTE5OE9vQk1ua1QxSUxNLVBNb3RPUkUxUXNZazRQNkFqSUstOGFKLWpob2hPTGtOOHhVREJtZHplZGZVWlJJaU5rMlJLTzBDNW1sSnZleWV6Z1VqQ0tnTzF1bzBkanR3SUNRWUxGcF9QMkd0NUpCc2thUHRkYVNB?oc=5",
-        "domain": "www.infosecurity-magazine.com",
-        "publisher": "Infosecurity Magazine",
-        "publisher_url": "https://www.infosecurity-magazine.com",
+        "title": "Authorities investigate possible data breach after cyberattack on gov’t systems",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
+        "domain": "www.ekathimerini.com",
+        "publisher": "eKathimerini.com",
+        "publisher_url": "https://www.ekathimerini.com",
         "language": "",
-        "seendate": "20261204T101000Z",
+        "seendate": "20261204T173447Z",
         "source": "GoogleNews"
       },
       {
-        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYW1hd0JXLWpySGRqb1AtNkVJc0ZMRFhMNU9wLWFNbzQtM05DVmhybG5ZZERPY0FUQ2ZPSXRYaGZSVWo4TlZGUzJ3dHJHdE1FYVZyT2dqQjR2ejdERFhCRDVZX3N1Yjg2VjNabWlSenZEMzdFQXdIeWplNVR6RTZSd0EyTQ?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+        "domain": "www.anthropic.com",
+        "publisher": "Anthropic",
+        "publisher_url": "https://www.anthropic.com",
         "language": "",
-        "seendate": "20261202T133000Z",
+        "seendate": "20261130T172246Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JetBrains TeamCity CVE-2026-136858 Agent Authentication Bypass Exploitation Attempts: Update Now",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzlfNXltaXRzY05wZE9admJIZ05kNTIwOWZCd203d0VQN3o3eHRkX2dkYTBMVWxHRFN2VlFKdHNXTm9XbDZ3b1ZfNEJJMTM3U1l3MThBbzlRNE5LcTVGTkROX0Fad05vRjJvZlRZNFhKTWJUWG5PZFpDV0VYUU1qOTZ4TE1JZDhRTENmOGp3Z1ZTM181Zk1zQUFodnFQWk13cllPZkY0b2xkRjRWQ3NfQnVQWmxqVjFtODhrUnJfdzl4dw?oc=5",
+        "domain": "www.rescana.com",
+        "publisher": "Rescana",
+        "publisher_url": "https://www.rescana.com",
+        "language": "",
+        "seendate": "20261205T062800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash impacted by an AI cyberattack: Here’s what to know",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzNfTWR0Q2kzZGU0eFJwRURSaGpNaUtZRHdtVDM0bDY5NmZ5N0I2UmhDeTBoNlRySzlzMU1SU19TMkh1Y25YWVRFRDNCWHV2WXR0OUVUSnJTbnhXeUgwSGdFZFNrVDN4SVBhUTlQUEtyLU55R2dhSWZpNENJSm9vcDd1NFVad0VEdmxhc1lRRG50RjJ3MTNv0gGcAUFVX3lxTE5FZ1BnemZXQWkxTmNGeGZUMENXd2trY1B5WXV3YTQwbUlWTTFMYWFGN1JfaVNBWXZnUzdHbXliZTF4bmdpZGhiWjJaTzZidUE4Unh4NlBNWFk2S25pNDhybjJrbUJLYy1lU2gyU1BYbUxYdkRBNlZGbGNHSkZ3MWM4RXZuUklUTlBhWWFWdU15RFI5X1lnNUdIcE9jOQ?oc=5",
+        "domain": "thehill.com",
+        "publisher": "The Hill",
+        "publisher_url": "https://thehill.com",
+        "language": "",
+        "seendate": "20261204T201300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEVvMDUtQTBzSW1saVNiVDlaOExRY3AyaGphRldlZ3BRamRHX3g5U0tvNFlOMC1vOGw3WTAwLU01RUNKODdPMWtHNXIzZWRURVBDZkpJUXNLeGNFTGtfVnI1NnFoS2swWkhvRlhEZlhTMXhrNjFTREVYS0h3QUwtWVpTNNIBiAFBVV95cUxOdGl0cXRaZ0MyaHVCZUJ0V2FVZGRZd0RGdlVNSjZOVHBfcTVBRlJRNVFFTWctRFhudTNyczlFcG53S21WRUU5SkkzNktodUJsaVhtXzBxSGhKUk1STXJwaGRkRXBsT1dLamdlNDFHWklTNlltNHRfVVNtODQwaFcyWEV1NS03Mkkt?oc=5",
+        "domain": "www.cnbc.com",
+        "publisher": "CNBC",
+        "publisher_url": "https://www.cnbc.com",
+        "language": "",
+        "seendate": "20261203T200854Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5elNKbFBiMU90YUFNMW1hbFZQRWZnd2FEa0ZWWmtMWmNFRWIxaVZ0VUs2OU1tSTI5N2M3em8zS3pXVGh3?oc=5",
+        "domain": "www.statnews.com",
+        "publisher": "STAT",
+        "publisher_url": "https://www.statnews.com",
+        "language": "",
+        "seendate": "20261204T143436Z",
         "source": "GoogleNews"
       },
       {
@@ -219,23 +189,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK Advances Targeted Ransomware Payment Ban",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQVZiLWZ5MDdMU1FXUUhGMG8wcjhCNUJwTzdOeW1DY3czb1RmWGVwazVkQVV1dEpXbnpBVFFucjJmSlFjU0M3MUo0ZGg4T0RGSFUtRFRkWEJuOG04bUF5bV9ocVZZbDUzZFktZXVxbE9kOXBnSFFSU3Ftb19uZ9IBgwFBVV95cUxQREZxNXpudVRiMzNIZndfcENqSlRwNkhFR25BZmdjU1QxQkl6dXBzMk14WlpvcG0tVWpMMDhBTTZ3MV9LLXg1WUdkekd2Q3BodEdmWk1IWnVsU1UxZEViMDVVNDB0ckdJd0R4b0tnWUlWVUN2LWgtX3dsTmd6QkJ5UG45WQ?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
+        "title": "Roche hit by cyberattack, with hackers seeking ransom",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSUdUM0Zyczh4UjZSNVE2emZubG1BSC1Jb2t3RjloXzV5R1BuUjJpMkwzMHA0VVJRS3VfUnotbHFsWjg1aXJVaHMwdFBBYUppNVNjcEFqMktmaUFuV3NVcVhQckJ1Y0JsdzQ0Q2VGRVVKVUlMenB3aUoxWDI3MGc?oc=5",
+        "domain": "pharmaphorum.com",
+        "publisher": "pharmaphorum",
+        "publisher_url": "https://pharmaphorum.com",
         "language": "",
-        "seendate": "20261204T104206Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-136998: Docker Sandboxes vulnerability lets malicious AI agent kits steal developers' API keys",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mWTF6OFl4RGtXQl92cTRNelJvN1ctRlI1M0VWYWVIenBicUU2dnIxTUNOZWRkeXBUTFhYQVNhcXRsdkR2czlSWEM0VlZ3UExSOXUxVEdIc3JYd0JlREJMQTBIQnlncC1yem1HVmcydWktdw?oc=5",
-        "domain": "www.endorlabs.com",
-        "publisher": "Endor Labs",
-        "publisher_url": "https://www.endorlabs.com",
-        "language": "",
-        "seendate": "20261130T222606Z",
+        "seendate": "20261204T104736Z",
         "source": "GoogleNews"
       },
       {
@@ -246,6 +206,86 @@
         "publisher_url": "https://www.cbsnews.com",
         "language": "",
         "seendate": "20261202T222900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "VLC Media Player Flaw: Essential 3.0.24 Update Fixes a Code-Execution Risk",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFR05NNUczaS1hckdPY0N0Tkk4SzZxRmdacnFjX2NmWmhwd3hjR3JiS2tfNFozQXh3ZzJGRFJjakhwR2lBaDYwcTFlcmQ0aWZ4SHdLRHYxZGk0cXhfTkxVQzBMZldjX2xQSmNBcGN0RlZPdGlFanc?oc=5",
+        "domain": "sqmagazine.co.uk",
+        "publisher": "SQ Magazine",
+        "publisher_url": "https://sqmagazine.co.uk",
+        "language": "",
+        "seendate": "20261205T071914Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Azure API Management CVE-2026-139934 Incorrect Authorization Exploited: Rotate Credentials Now",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTNzUnp5a1NTS191T2VIT2dOR2ZOMTM2UHJ6Wm5ka19xVFJnYUNuWDNaRkh6M05TTTV4ODBkSGM1UGk3a3hkTmNjSzVTRmVHbFgxSzc3VDZuRmJiMFJTU2RWT01uZXVkMzBaNVBKeVBrbHdhQzhhckxsbnpKYWVzNnNFSmdJM1BNZmhpUkc2Um42TVlLNnJGTDZpb0tLSVdIZmt3QlFXMmwxQzBiQ09ybmJRTklUWWJXeldBa2lWVQ?oc=5",
+        "domain": "www.rescana.com",
+        "publisher": "Rescana",
+        "publisher_url": "https://www.rescana.com",
+        "language": "",
+        "seendate": "20261204T211100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-136998: Docker Sandboxes Vulnerability Allows Malicious AI Agent Kits to Steal Developers' API Keys",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mWTF6OFl4RGtXQl92cTRNelJvN1ctRlI1M0VWYWVIenBicUU2dnIxTUNOZWRkeXBUTFhYQVNhcXRsdkR2czlSWEM0VlZ3UExSOXUxVEdIc3JYd0JlREJMQTBIQnlncC1yem1HVmcydWktdw?oc=5",
+        "domain": "www.endorlabs.com",
+        "publisher": "Endor Labs",
+        "publisher_url": "https://www.endorlabs.com",
+        "language": "",
+        "seendate": "20261130T222606Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTZrV1E5SFNJS3N0bGZhTjdPTzlBVXNicVdOUGx1czZEMWY2cWRpY296S2tXSTBLNUM3QWlwMXgtSGRpdmJkOUJZUlNmbzNFbW1rLXFacC01ZkNkbHZNekNad0NUWE9YMXhHaG14MHdDaUF4QWw2NzB0R0x5NGdKdldOWlhrWlZvaFd5TUQ0OFY4V3VaYjRmN0p4Z3FzbENod2IyRDBSdw?oc=5",
+        "domain": "www.helpnetsecurity.com",
+        "publisher": "Help Net Security",
+        "publisher_url": "https://www.helpnetsecurity.com",
+        "language": "",
+        "seendate": "20261204T105623Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
+        "language": "",
+        "seendate": "20261204T124900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDYtRVRrV2ZLV0s3UmpMQjI4djdXYldLN1cxbFNyX0JseGwwdDFkRjdJQzNES0UwYWhCaE9ld1MxNTVSUGV4YTJqRDFLRUltRkg1dDZBV3htQlhPT2Q1M19zY0J4RjJOM1pMQkMzR0tQd2Z3ZzY0UjR3M1pSeWtKZ2ZlMWZwNk1CcHVHQWtxZ29HNHJJMHpfUHpWaUo5Z9IBowFBVV95cUxPZUkzWFJTaHhXM0hjUTk2ME94Y1pWdzBSRmhaU292VGE4Rmc4Q0lFNGgxdXp5VjFLSi1VcmY3M0wzWWhwX0l0YmlJR2ZvRzhlNTgybWdkNENMaDJmVjNMMVJ2dnBKZkh5ZW5XVHVPNHlHTWw5T3VrbktobC1rbjBhb01RSG5qMUdzN2psRjA2OXRsOEk3NmQzTEZqc2gycXFZbTJR?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
+        "language": "",
+        "seendate": "20261204T105124Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Texas investigating cyberattack on state environmental agency",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNeEc5LXFSYlljS19YQ3JJcnJ1SjIteXowOEpaV2czYnNFaVgxXzBSS3BRRnNzQmFpbFVVcU1tZjVoQmsyTHJtQ1k2SVF5bjJ1MnBtZUdjdnR4ak1ZdlF4YkQ3bEZfYldzT0NMTXByaw?oc=5",
+        "domain": "therecord.media",
+        "publisher": "The Record from Recorded Future News",
+        "publisher_url": "https://therecord.media",
+        "language": "",
+        "seendate": "20261204T152231Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
+        "domain": "industrialcyber.co",
+        "publisher": "Industrial Cyber",
+        "publisher_url": "https://industrialcyber.co",
+        "language": "",
+        "seendate": "20261204T113301Z",
         "source": "GoogleNews"
       },
       {
@@ -269,63 +309,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Authorities investigate possible data breach after cyberattack on gov’t systems",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
-        "domain": "www.ekathimerini.com",
-        "publisher": "eKathimerini.com",
-        "publisher_url": "https://www.ekathimerini.com",
+        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
         "language": "",
-        "seendate": "20261204T173447Z",
+        "seendate": "20261204T070800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "DoorDash says it was hit by cyberattack that used AI",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDlmOTJ3dzlrV2dtZGN5R2VRVkdWOG13Q0t4b2R2dURrT3FoOUQxRDhjSml0amNSTjRJQWg5U1ZxSjBCczctMFVoOGZZWnlwX09fMFowQ3RWZ3Q5cTl2NmNiS2dFVEV5WUZnaWJpenhibkpxTG9PZWFfcUo0YzQ5UDRPSklmaXR2STBF?oc=5",
-        "domain": "www.usatoday.com",
-        "publisher": "USA Today",
-        "publisher_url": "https://www.usatoday.com",
+        "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS3lGWFVfbjBKSUgwUy1ZS255blVvYkhQeFZzek1jZkxMTWJQMjU0QkNENmxuTERNZ1VRdkVkR3BVdUd1SFFFcERPMElXVG1wbk9NbjJhRlpVekRWWUhHdDM1cEliUWY3azFXa3ZWWExMVnRVX0tVNHBWMkk1RHY4djVtOXN1b0FTTU5UM3RGcVFWdlNnZERTcnFGVk5nSzBBUkpKcDd6ZUdVUEF6REh0SUJQUXlFdG9XWjAxelRTUVplcUhFdVRwNi1EMTZ4Mzk4eDVUNUQtXzBKWDNBeWJ3?oc=5",
+        "domain": "www.wfaa.com",
+        "publisher": "WFAA",
+        "publisher_url": "https://www.wfaa.com",
         "language": "",
-        "seendate": "20261204T004400Z",
+        "seendate": "20261205T034921Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Microsoft Entra ID SMS sign-in vulnerability poses security risks",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHJNWUZfYzB1NnlhZTFQY1FlNGpxWkZLdkphMUdOR2Q4Qy1OeEJPYVBpV1RvTzN6RnpXSk1sRkh5c1NZTUltRXhPd3o0Vmk4TnppMXZrVDg2Qm9wME5TblRYeG9hR09nTnFZeTZiMVgySy1Qclk1WDBLazBiSDJUc0RpeE5ncjgxYjNLRXp4TEg2eWxBVHAtUnZ2aUtvdw?oc=5",
-        "domain": "www.msspalert.com",
-        "publisher": "MSSP Alert",
-        "publisher_url": "https://www.msspalert.com",
+        "title": "American Bar Association battles AI-powered cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnZxaDV0MUpzSXZIMVpkdlJiZG5ObjdfYzRxLWpnSDNqcldCdERvZTEydjdKUnpFTklTVll0UGhtV0c3ZFN3LUZLMmlHWnVYMHRSaVk0Nk9PbUN5TF8wbUlncFJ6Skh2d1gyVUczNkZtY2JEbHowOWpXMTJsZjNxZkE1RmtuZmpWMXlMenFiRjhrVG53M3pGZWpIOUt0NGVzNGlTSGN3?oc=5",
+        "domain": "www.bleepingcomputer.com",
+        "publisher": "BleepingComputer",
+        "publisher_url": "https://www.bleepingcomputer.com",
         "language": "",
-        "seendate": "20261204T144822Z",
+        "seendate": "20261203T213906Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UK plans ransomware payment ban for hospitals and schools",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXV3Yjcya3YyVHIwczhxQWNJb3VMVTNYRDRuZFVGUFh3bjRCbzdfdjZMRHJhWmM0OHQzb1hHZGtPUlQtd3pQcWdlamhvRDhEYmlnd2FVclpyc3cwYkFHZnhCRWctUXFiM0lWdXhIalF0ZWZZZlI3R09LT0lYSEFwNG53c3ZQdUpORUZ1emo5cEZEUUFzX1hTTDVmQ21kdw?oc=5",
-        "domain": "www.bitdefender.com",
-        "publisher": "Bitdefender",
-        "publisher_url": "https://www.bitdefender.com",
+        "title": "Paramount faces data breach lawsuit over alleged 5.9 TB cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMnZvSGF3ZlBPQXBYSVluSlo2MG91Tm1xcHlad2pGRDJQQmJpeXpzbnpldmFMemYwS1lFbllpUUZNSFNrWmMtR0Qzb0dteWZIb1M3U1pobFlzQ1VuckUwRjVwSHlRMU5nTWVmZU8tbE5fVUEtTFlWWGVzYXZoaG9TOQ?oc=5",
+        "domain": "beinsure.com",
+        "publisher": "Beinsure",
+        "publisher_url": "https://beinsure.com",
         "language": "",
-        "seendate": "20261204T110805Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Schools and hospitals to be banned from paying ransomware demands",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjhDMndPcktmQVdpVGhjMEJUOHI0a2NaNlVKa04teWJRT2ZLQ3doTmlOR0l6NFJ0VXotU1FfVHFSM1FuRjdhb3VsdjRkS3h4X0ZYV2xnSXI5V2hKTC1uek45WThob3IyQ1pvZHBPM3VsRGVweEVtc1B3VGRSUEZZVk5yWTh6a0ZhSnB4Z1F2RkNodnQtQllkNXpCdU45bFFWMi1v?oc=5",
-        "domain": "www.independent.co.uk",
-        "publisher": "The Independent",
-        "publisher_url": "https://www.independent.co.uk",
-        "language": "",
-        "seendate": "20261204T140500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Plans First-of-Its-Kind Public Sector Ransomware Payment Ban",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFdhZXI1czNTMDRGM3hSVzJJTmV1RnBWTFhJLWJaVUhxM1dabGE2a3kzX3ZfdEJQOUt2RWduYTIxdXNkdDdpV2VkRXo2VXpFNGFIZk9udkxycUZYQkp5RGtfaDR2djF1Ul80QnRscTRNVFlDcG1YSjVpbXlHSWVMVmRHXzFkbFFpLTdEelRRSkhsbGlGSGkydmJNM0pTd1gtTW94cFRYU0pjendaZnFOcXJmajk?oc=5",
-        "domain": "securitytoday.com",
-        "publisher": "Security Today",
-        "publisher_url": "https://securitytoday.com",
-        "language": "",
-        "seendate": "20261204T161311Z",
+        "seendate": "20261204T215415Z",
         "source": "GoogleNews"
       },
       {
@@ -339,23 +359,83 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Are Investors Undervaluing Cenovus Energy (CVE) Right Now?",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDg1WVUwSmpoXzJwUnZfZ0dZek96TTRIckFKckhhRWlTUVEwOURvTHBFS2VTWWlzRU1pMDBrOGJfelpLQUU4bTNyM1JmdV9QYTN6MDNGNk9iTi1ITnFBeGt2ZmsySDdPQkFJTDZuM1lQdVZBczctSlJzYkgxZkNva0phMHB4enNqdm1CMXpGNjRwallwXzdBOV80cDZybzdoMWI2bkNRdVduQQ?oc=5",
-        "domain": "finance.yahoo.com",
-        "publisher": "Yahoo Finance",
-        "publisher_url": "https://finance.yahoo.com",
+        "title": "How CSOs can outrun the vulnerability tsunami",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBRakoyTzE0bm4yeTJrTFdhYlhrbzRPVEpLYVpiMHNhZzNLWXV1RWg4SnVzTVFfZDIzejRhNk5xN0JJLVotRXBpOVZ3MXFsb3lETGx3X2ZKdkh0cmk1ZDlHN1U5UkNfcDAyRDZzcmhQRHBKekk4TVNEYmF5UzdwYXdMRHhmc203RkFYZi1McHpLSmJ5S29F?oc=5",
+        "domain": "www.csoonline.com",
+        "publisher": "CSO Online",
+        "publisher_url": "https://www.csoonline.com",
         "language": "",
-        "seendate": "20261204T134003Z",
+        "seendate": "20261204T100336Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Swiss pharma giant Roche Group hit by cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkdzUTNHVXh2R1VvQTJMT0k3TmpwRGc3UjhrNnVuUTgydndCMnF6RnRCUFV0Z1BHa3NNQmI1bnJOMG5TOEdqbHRnakV5ckh1LTFidnp0Yjdva3Q0cGdMSlVBS1BZYmc1WkdKOERIdlRlTk9iVGdzSEw4LTlXNFQ3d3Z6aFdkTVE5SmtKTlRVd25UQQ?oc=5",
-        "domain": "www.swissinfo.ch",
-        "publisher": "SWI swissinfo.ch",
-        "publisher_url": "https://www.swissinfo.ch",
+        "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTBEVnpVSG1oUkZwcnA2MlFEdWM3ZjZPRU1mTW5URmpKVlhzV1Z1T2premlldnZxRS1KZk5zNGtZMVQ3TVBQZXlBTFdhMDM5amFBU2FrWUQySzd6TlFBNVh2X2JBck1sbzhwT1NCaUIzbUhwUEhsMUZCdkh6RUpJR3AyaWzSAYoBQVVfeXFMTi00Sy1mc3VXMUNHQXJVWmxPZldNekRFYWFYU0NDd2hsM044ejM5ZDdGcWFPdXY5dmNPY01MeTBQbzhVaHBTdVVzbUNCLWd3TVlSNVptWTdiMkNxcTNnb0tHYjlsdUdvRXltRVpvTnZmS29DOFVGb3lPUWxnZUgtVkZhbFczTzJPRWd3?oc=5",
+        "domain": "cybersecuritynews.com",
+        "publisher": "CyberSecurityNews",
+        "publisher_url": "https://cybersecuritynews.com",
         "language": "",
-        "seendate": "20261204T085849Z",
+        "seendate": "20261205T063625Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Plans First-of-Its-Kind Public Sector Ransomware Payment Ban",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFdhZXI1czNTMDRGM3hSVzJJTmV1RnBWTFhJLWJaVUhxM1dabGE2a3kzX3ZfdEJQOUt2RWduYTIxdXNkdDdpV2VkRXo2VXpFNGFIZk9udkxycUZYQkp5RGtfaDR2djF1Ul80QnRscTRNVFlDcG1YSjVpbXlHSWVMVmRHXzFkbFFpLTdEelRRSkhsbGlGSGkydmJNM0pTd1gtTW94cFRYU0pjendaZnFOcXJmajk?oc=5",
+        "domain": "securitytoday.com",
+        "publisher": "Security Today",
+        "publisher_url": "https://securitytoday.com",
+        "language": "",
+        "seendate": "20261204T161311Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash creates dedicated help page in response to AI cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR19kX2pGbzJvcWtCeWZiZkVhMmNBU253dHBHblF5aFoxNlY4cnRjakhKY09kb0xUZVFNcVRqS3lnVFU0ZmtKQVRiVGhld0tjOVRQZDJoSjU4NUlzelJwY05PTnZBZUQ2YVNxWGVCX1hycFJXSVBwU0VINUxuWjY0RldxZFdhMTRYdHJUZXllWm5TRWxCWExPVUd6ZjFSR3B3?oc=5",
+        "domain": "www.prweek.com",
+        "publisher": "PRWeek",
+        "publisher_url": "https://www.prweek.com",
+        "language": "",
+        "seendate": "20261204T205912Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash says it was hit by cyberattack that used AI",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDlmOTJ3dzlrV2dtZGN5R2VRVkdWOG13Q0t4b2R2dURrT3FoOUQxRDhjSml0amNSTjRJQWg5U1ZxSjBCczctMFVoOGZZWnlwX09fMFowQ3RWZ3Q5cTl2NmNiS2dFVEV5WUZnaWJpenhibkpxTG9PZWFfcUo0YzQ5UDRPSklmaXR2STBF?oc=5",
+        "domain": "www.usatoday.com",
+        "publisher": "USA Today",
+        "publisher_url": "https://www.usatoday.com",
+        "language": "",
+        "seendate": "20261204T004400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Czechia suspends government portals, digital ID service after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VTlXeDBRN3VHSkxuaHBPNjdIT3M0UjlTWWpvczNZaW50aWhzN1FvQTFrdGdnNk5jb2xwaVNUSDlZczVjdXlvMXNfbVdyZjRMLU5tX092Rkd0OHFScF9CdW9lclJxQ2s5Y2c?oc=5",
+        "domain": "therecord.media",
+        "publisher": "The Record from Recorded Future News",
+        "publisher_url": "https://therecord.media",
+        "language": "",
+        "seendate": "20261130T133045Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Advances Targeted Ransomware Payment Ban",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQVZiLWZ5MDdMU1FXUUhGMG8wcjhCNUJwTzdOeW1DY3czb1RmWGVwazVkQVV1dEpXbnpBVFFucjJmSlFjU0M3MUo0ZGg4T0RGSFUtRFRkWEJuOG04bUF5bV9ocVZZbDUzZFktZXVxbE9kOXBnSFFSU3Ftb19uZ9IBgwFBVV95cUxQREZxNXpudVRiMzNIZndfcENqSlRwNkhFR25BZmdjU1QxQkl6dXBzMk14WlpvcG0tVWpMMDhBTTZ3MV9LLXg1WUdkekd2Q3BodEdmWk1IWnVsU1UxZEViMDVVNDB0ckdJd0R4b0tnWUlWVUN2LWgtX3dsTmd6QkJ5UG45WQ?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
+        "language": "",
+        "seendate": "20261204T104206Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUtDNTE5OE9vQk1ua1QxSUxNLVBNb3RPUkUxUXNZazRQNkFqSUstOGFKLWpob2hPTGtOOHhVREJtZHplZGZVWlJJaU5rMlJLTzBDNW1sSnZleWV6Z1VqQ0tnTzF1bzBkanR3SUNRWUxGcF9QMkd0NUpCc2thUHRkYVNB?oc=5",
+        "domain": "www.infosecurity-magazine.com",
+        "publisher": "Infosecurity Magazine",
+        "publisher_url": "https://www.infosecurity-magazine.com",
+        "language": "",
+        "seendate": "20261204T101000Z",
         "source": "GoogleNews"
       },
       {
@@ -369,56 +449,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Swiss pharma group Roche investigates cyberattack as hackers threaten data leak",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0JYTlR3ODJKNVZ3TzRqTEtOV0t6Rm9CclJfU0V0eVJEbVB3dVpKLXp0ekJaaEZDMjBCSHJRVC1XUi10U3VaaHAydnpYWEdJMGpJWHVlekVBbGRtRXlTaEp3MGtleVFQQnNtVm9pd0J5RTI0NWdjalNpdEkxUFdic1dIWmZNTFV3Zl9sWU1YZno?oc=5",
-        "domain": "beinsure.com",
-        "publisher": "Beinsure",
-        "publisher_url": "https://beinsure.com",
-        "language": "",
-        "seendate": "20261204T112515Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWTZjQ3JCTlRKeTBGWkxfSTYtNzRNME03QUxNb3ExSnVQTlI5RlJXMFRGUUE3dGdkSU9LTldyLXJhNGxLOUhRM29iT1pSM1Z2c3RkTjZod1k5anVtZklCTy1aaTZRSTU5dGtsTlMzaFUwTV9qVzc1U1ppMExiNHNYT09VQi1LY0J0R1lmX0N1alpMNG1ObTRIR0NhT3dYaHF0MjVSclF1QzdBRm1z0gGyAUFVX3lxTE1EWVUyTmtjX2FFZVFHczlxcThtQTdyczVRYVlVSUh5V1dvdXpNM0V2cDcwYkM5blFfUlA4OWdIbXpZQjNfS2tPM2tCcnBDT2tuVG1zSWlZd0JwZFVWYXlHVHVWQ0p0NEMtN1JTbEk0b3dLcDVBeW0yTHN0dlpOeFpoY2FtUVBRM3IxVVBiaWRDTFRMd3UwczczMlh5LWNyX0hFNC1RbTI2eUd1cWx1TkNnLVE?oc=5",
-        "domain": "www.bleepingcomputer.com",
-        "publisher": "BleepingComputer",
-        "publisher_url": "https://www.bleepingcomputer.com",
-        "language": "",
-        "seendate": "20261204T073714Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cenovus (CVE) Up 2.9% Since Last Earnings Report: Can It Continue?",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkNlN0hjRmtqemVMMHJVLUFLazR5NTc1REUyQ1VPOGxhZm53enpvSjM2WlpRRC1CbHZ4cHZZcXBLQ3dseXZuQklVNEg0N1pLU1pPODVJbHlZN081WUJId1d2STZHV2VrSDRJOWR1WmhSRkhtdGR3WHVtR3FrQVptb2pvMk1xMFR0OHpha0p2MA?oc=5",
-        "domain": "finance.yahoo.com",
-        "publisher": "Yahoo Finance",
-        "publisher_url": "https://finance.yahoo.com",
-        "language": "",
-        "seendate": "20261204T153019Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVC1ybWF3ZkR2dE9oVG1nTUJsNUZOTEFDcXk4MFZvUVRITUlyb0Y2Smh4X1BzVGZtQ0Zkd3JtYmV6LUZYNm1fQWRVZ1ZIU2pLOU5vSXY3NTdDRnkwVWNBc1M1SGVlWmp0QjY4cWMwZTVnZ2hPZlo2Tm1Dc2hJdWxBTl9lOVNVOTc1bHZqOEg5RTRIR3FRcWpmZzh3?oc=5",
-        "domain": "beinsure.com",
-        "publisher": "Beinsure",
-        "publisher_url": "https://beinsure.com",
-        "language": "",
-        "seendate": "20261204T154836Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Sanctions and ransomware attacks: What should you do about ransomware payments?",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm5yR0NTMjV5TUpMRDlfbExQNUhvSGROcjBIaW1PMkVrRjNOcVA2V3Y1MGM2SzhsczdUUTAwZFRyNXlGN2tNWTNKNGNQSUhIX0s3V2lxYjdLdTNGeExRSTRUT3NqT2dwS1FLUi1QZWR4NlNBZ1lZakwzLWRxcHU2TG8tVElhZ0NOTjJhbWZqUktrNlNTbmJiNVBpSHMxSVctb0VudUhGaDlRTFRGaDdRZDFiaFFmQS1SZzFoRElldVZsYU0?oc=5",
-        "domain": "www.tlt.com",
-        "publisher": "TLT LLP",
-        "publisher_url": "https://www.tlt.com",
-        "language": "",
-        "seendate": "20261204T101632Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0VYMzNqMS1nTmpvZjdfVmtoaHNnLTRuRWY4d2c0VDVSQkZHRzlKaGlQMEk4U1BJQUdtTEI0UTdXM0MyY3MxN0VlNG9DcHZLM1JUdmRZRXFRN1M5Qm9YYTVXWHNVOEZ3Q1FBeVFYSzVxUjhZMmlldndLUEVnTTFIMDc1Q0EtbEhESXlfLVJsaUVOdE9zU1VsTjhsMlprWHZDbjVnVmcxd093ZXJoenJHQQ?oc=5",
         "domain": "www.bleepingcomputer.com",
@@ -429,103 +459,73 @@
         "source": "GoogleNews"
       },
       {
-        "title": "DoorDash impacted by an AI cyberattack: What to know",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWjVMV2tzVUlfSGJzeHZrbkVROFJxZVM5dmlkTWZiZXgxQmpmeUV6aGlPMWdhVWluWEtUNkFCa1AzTUtRU0xmMjRzME5zTGg2d2hDdmh1UE8xbFNSOVVlazBGTHBOcl9aaDhJdUhZYVYzWkhTQXBSNnhIYzd5SmfSAYQBQVVfeXFMUHJ0cXR4R0xNRU1oY3ctWkMtOG1ud0c1OF9oMVR1M2pXRUcyTTBHdXRzcVBfR0VGZmFBNTl1YmpIQl9sOUkxS3JOdURPZlpIRjhieVVidThoMU9wOTEtTWdfaDQ5c0JzanJwQ0d6Y0Z6MjNORFNwU2x0aFRhb1NGZlpjWjJM?oc=5",
-        "domain": "fox8.com",
-        "publisher": "FOX 8 News",
-        "publisher_url": "https://fox8.com",
+        "title": "Miriah conveys vulnerability, grief, and love in debut project Pink Gun. [Interview]",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1FlOW1Ra1kxN1FMblY2anY0YnlQVEcySFhIYUV0X1hlbnlZQ3VtTmRjTlRBSDVkWHdoY29md0Q5MmRvc3padXA1TmFJQllCb0xtMHQtSnZrcTlKTE14Vl9CSklEbmZfZ0V4VWg3bGpkOHBfSUtjM3dSU3d1ME1yLWp5bWFYellhRS1HNHV2UkpJSXFVMVpjN2pmR0ttMVRUNGRCdnUzSEFDa2FnaEp6ag?oc=5",
+        "domain": "earmilk.com",
+        "publisher": "EARMILK",
+        "publisher_url": "https://earmilk.com",
         "language": "",
-        "seendate": "20261204T020417Z",
+        "seendate": "20261205T043619Z",
         "source": "GoogleNews"
       },
       {
-        "title": "3 Reasons Growth Investors Will Love Cenovus (CVE)",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFhMd19FZmpQaEotMkRZLS1IZW95dnNndlJ3NjF2VTBJWDhpV2hXcFEtVjMxV3ZXY2dDQ2Jva19iS1dQMnU4eFVZY1pHTm5rbmxSU3dMeHc0ZHpPcUlvVmI1NVcxWWhMODN6X0d3NmVtcmxpbk5DYXlNcUVQUzFITEhjQk1nMEJVNWFoZWNPTFZvWjN6VGotd0xjSjg?oc=5",
+        "title": "Cartoonist’s take: Trump Answers Cyberattack AI Question by Dave Whamond",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3dnYlZGX2xIbjAtbVhPcFROZ2MyODZQM2pFbE1QdkdLN0RjT3B0ZHZvQXo5cDkyVDBJWktnc1JsZzJqRWw2NTZfSm8tWkpGT0NVaTNzSjVKUzAtTl9wTkpuSk4yRldRZmNaeG56U3MzYk5MUlAwd1dFWmhhMml3emMyTUQ3alVjaXBOcFdZaXZHOUZJbzBMMU9fa3pQY3pqTHRTWDR4R056blFYbmhtUg?oc=5",
+        "domain": "www.dailyfreeman.com",
+        "publisher": "Daily Freeman",
+        "publisher_url": "https://www.dailyfreeman.com",
+        "language": "",
+        "seendate": "20261205T050036Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Microsoft Entra ID SMS sign-in vulnerability poses security risks",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHJNWUZfYzB1NnlhZTFQY1FlNGpxWkZLdkphMUdOR2Q4Qy1OeEJPYVBpV1RvTzN6RnpXSk1sRkh5c1NZTUltRXhPd3o0Vmk4TnppMXZrVDg2Qm9wME5TblRYeG9hR09nTnFZeTZiMVgySy1Qclk1WDBLazBiSDJUc0RpeE5ncjgxYjNLRXp4TEg2eWxBVHAtUnZ2aUtvdw?oc=5",
+        "domain": "www.msspalert.com",
+        "publisher": "MSSP Alert",
+        "publisher_url": "https://www.msspalert.com",
+        "language": "",
+        "seendate": "20261204T144822Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "College Board investigating possible AI cyberattack that exposed user data",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlhiN1ZmWUd4cVdWdkJTVXdtSk5XMFZ6UnJtbnlEUFQ4b1p5MlVsN1BzWFBhU1RJanFRajNvNWRWXzNpaEY4Q3FXb3ZSLUNEUkdmbkFSazBTdFFtWDBURmFneWtXYnV4VHdWVFBXQkw2TWVIeEJNelIwcTk1UkptZXczb2tmYVhDcnljV3ZCRWJKV3ZfaktHSnNUaElBdjMzLU5uRNIBqgFBVV95cUxPdUhkRlMzeHRiRVl2MWI3STVMQmt4LV84S3F5bUhRMnlCblF3QURxMXh0WlNQWVN4ems0ZmZqTkdmM2lnWEhGcUVXQnpfR0lCM2hqY2dMTnlUTWFpbkpPMHJZeGdEUHdGWlFVTElBQTdoZ2tzUlpnN3BTTVlyVXJVYldfazlCYUlWX2xnS3dnX21QM1lRQm9vcDdhSXZNdnRyZDMzZEtEd2dVUQ?oc=5",
+        "domain": "abcnews.com",
+        "publisher": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
+        "language": "",
+        "seendate": "20261130T024224Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK plans ransomware payment ban for hospitals and schools",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXV3Yjcya3YyVHIwczhxQWNJb3VMVTNYRDRuZFVGUFh3bjRCbzdfdjZMRHJhWmM0OHQzb1hHZGtPUlQtd3pQcWdlamhvRDhEYmlnd2FVclpyc3cwYkFHZnhCRWctUXFiM0lWdXhIalF0ZWZZZlI3R09LT0lYSEFwNG53c3ZQdUpORUZ1emo5cEZEUUFzX1hTTDVmQ21kdw?oc=5",
+        "domain": "www.bitdefender.com",
+        "publisher": "Bitdefender",
+        "publisher_url": "https://www.bitdefender.com",
+        "language": "",
+        "seendate": "20261204T110805Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Are Investors Undervaluing Cenovus Energy (CVE) Right Now?",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDg1WVUwSmpoXzJwUnZfZ0dZek96TTRIckFKckhhRWlTUVEwOURvTHBFS2VTWWlzRU1pMDBrOGJfelpLQUU4bTNyM1JmdV9QYTN6MDNGNk9iTi1ITnFBeGt2ZmsySDdPQkFJTDZuM1lQdVZBczctSlJzYkgxZkNva0phMHB4enNqdm1CMXpGNjRwallwXzdBOV80cDZybzdoMWI2bkNRdVduQQ?oc=5",
         "domain": "finance.yahoo.com",
         "publisher": "Yahoo Finance",
         "publisher_url": "https://finance.yahoo.com",
         "language": "",
-        "seendate": "20261204T164501Z",
+        "seendate": "20261204T134003Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Ransomware Newcomer Claims Hacks on 3 Pharma Giants",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUJmbXo2SEtmQ1l6NHVEaVdHT01ubWE0dzZWd3FhNFZTY3ViX1NxVTdyNV9QTGVtUk5wSnFfS19JZTBmU1VpalpOS2piOW1Qay12dW8yVExQYzdoY0hRU0MwUkFRWjRKc2JaOGNnbHZ5R3FYaUd4eFFtMHVYdUtkNU9rLWxuMUJZYUt4c0RIanlaN0JBVEE?oc=5",
-        "domain": "www.govinfosecurity.com",
-        "publisher": "GovInfoSecurity",
-        "publisher_url": "https://www.govinfosecurity.com",
+        "title": "Bordeaux hospital cyberattack exposes patient data",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzV5dmQ3ZXViMUItRWt0WE9CNWhIZ2hqMEVjTGZhODVtRVNnZ1NpOXlobk90dTA3d0F5RXl3czAzeDhXcnZrQXRYb3VfandmQWNUS1JoV3VPV090YjVwd3RlMDlyMDB4MjJlZGdReU1XbHBxdEVncG44WjR4TXlGVGxSLUNzNk9fREZvWEF3V3pnU1AzMm0tYVRSdVBoWU9HVFJvclVCZF85QW4zODZ0YVNnbGhaSUJwOC15VWVR?oc=5",
+        "domain": "karlobag.eu",
+        "publisher": "KarloBag.eu",
+        "publisher_url": "https://karlobag.eu",
         "language": "",
-        "seendate": "20261204T203756Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK to Ban Ransomware Payments by Hospitals, Schools, Councils and Critical Infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0ZQOWRjVFVwVkx6aE5zbnp4SEs4NFduSlJ4aHZ3b0w4WUhVbWlqVWNESi1IMGduZGJkTjA4amdKNDZzdTZkNTFScU10ZW9RaHBHQzNMSElaUWg0ejFycklhWmtPRW43UnUzM1dtS2p6MlV2OFUtTU9jellKQzBOeXFHcExUN1J6bnhtYXBRd1NKSEMzQ1htQnZJZjhSSVNqWVY1cjRHdUZjc0hlWElhbTF2bw?oc=5",
-        "domain": "www.technology.org",
-        "publisher": "Technology Org",
-        "publisher_url": "https://www.technology.org",
-        "language": "",
-        "seendate": "20261204T094600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack hits Australian retailer's database holding about 14M customer records",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbjI2ZWwxcDhLekUtclVJU3NScU8tMHRnUUhJUkVtWjU3aTROb0tBMExEdTY2dS1WTkd6NWIwZzhRX1A5VkYtMURqbVlkMjlyelJ4bERhSGFlQUZtNllad0wxbE5udkNVd29TVnkxUWVSVnFzajRfd1N5NENuejlCXzlQaDh6YjFqX0JUV2NtZFpIZjhmV1lGU0N1QXVjakpRbEZnUVhQVVlUR2VGek5HdXR0cE9iSFo1am1Ld3pNVQ?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
-        "language": "",
-        "seendate": "20261204T082726Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack targets Greek government IT systems",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHRNdm5TV0V5TWxCb2IyZy00cFNsd29MbW5YTHZIZE5DWHZlOWE4RGg0Z1A3VUNsZTlIVUs0ZlJXRXY5TUJnRFlRX0dWdkV6U0dhNlRaVVRUUkJzb25DVVlneklGLTRvY3Q0OEZiQWhmU0NXU19WOW9YSWpuZElBSVdVa2oxTk5pTU9VOExTNEpyZEVlOXNURGpYSVdRMThyOUdySks0SXBXYjlzeTBheGZkaUUwdnBKWjgwZ3c5SEl6ZVdCWnBoUXVR?oc=5",
-        "domain": "www.ekathimerini.com",
-        "publisher": "eKathimerini.com",
-        "publisher_url": "https://www.ekathimerini.com",
-        "language": "",
-        "seendate": "20261204T140058Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DoorDash creates dedicated help page in response to AI cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR19kX2pGbzJvcWtCeWZiZkVhMmNBU253dHBHblF5aFoxNlY4cnRjakhKY09kb0xUZVFNcVRqS3lnVFU0ZmtKQVRiVGhld0tjOVRQZDJoSjU4NUlzelJwY05PTnZBZUQ2YVNxWGVCX1hycFJXSVBwU0VINUxuWjY0RldxZFdhMTRYdHJUZXllWm5TRWxCWExPVUd6ZjFSR3B3?oc=5",
-        "domain": "www.prweek.com",
-        "publisher": "PRWeek",
-        "publisher_url": "https://www.prweek.com",
-        "language": "",
-        "seendate": "20261204T204648Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "One Platform for Vulnerability, Asset, and Data Risk: A Capability Map for MSPs | Cavelo",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONjFHWms3eGFKbHRidE9HZVVCLUt5RThodC1CejQ2endVa2hrcjgxR1VFNWd2NkRadlp3MUR3SVBsaWctY3NCR1NKUXo4dkdxX2JTc1AzaElxbG9pMzg4OFR3Mzc1c21hRXpkeVdJWF9rVmhLVW5yX2o5UThqSkdNTWpoRmx0X0h2b0txLUNrVXAzYzBwbWhfMHdtZXNyRDlMWGhkNlhBWTNrS0hXcFlZUnE3Z0ZoTEVKYnJONkxsMA?oc=5",
-        "domain": "securityboulevard.com",
-        "publisher": "Security Boulevard",
-        "publisher_url": "https://securityboulevard.com",
-        "language": "",
-        "seendate": "20261204T165601Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DoorDash Hit by AI-Powered Cyberattack Exposing User Data",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjFEaWY4SG5jbGc0Q0ZpNm5mSE9xaTQydmlfNFc2QXRyLTJCMDhjOEsyb1BJLUhUcElLOHpoeHdKX25zdGltRlZZREJON05WVlN3YllUNk44bWVWTThLSDRJLU1lc1hEUVRLQWg5dDJZSGFGRVhBaEtaLTFfT0NLSm9pN0pmRWo4RjVnLWJTR2VGOHpq?oc=5",
-        "domain": "www.techbuzz.ai",
-        "publisher": "The Tech Buzz",
-        "publisher_url": "https://www.techbuzz.ai",
-        "language": "",
-        "seendate": "20261204T150519Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Czechia suspends government portals, digital ID service after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VTlXeDBRN3VHSkxuaHBPNjdIT3M0UjlTWWpvczNZaW50aWhzN1FvQTFrdGdnNk5jb2xwaVNUSDlZczVjdXlvMXNfbVdyZjRMLU5tX092Rkd0OHFScF9CdW9lclJxQ2s5Y2c?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261130T133045Z",
+        "seendate": "20261205T053300Z",
         "source": "GoogleNews"
       }
     ]
@@ -542,16 +542,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "DoorDash uncovered cyberattack that employed automated AI tools",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
-      "domain": "www.cybersecuritydive.com",
-      "publisher": "Cybersecurity Dive",
-      "publisher_url": "https://www.cybersecuritydive.com",
-      "language": "",
-      "seendate": "20261204T165456Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "Canadian government detects suspected AI-assisted cyberattack",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
       "domain": "www.npr.org",
@@ -562,73 +552,73 @@
       "source": "GoogleNews"
     },
     {
-      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
-      "domain": "www.wsj.com",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
+      "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeHlvSXZOcExDVmZBSTBscjNBZ3g4R1NrOXVfVW1hNXh1ak9yZTVWSWtUV3Uya0pOWkRxRHVjRHBSNG52d0dOYjZZek5vOWltSUsxSlB1d0NDUlhqQlUybHpjSDNFWVBjcjkxMFB1ZUtWdDNxVjcweWlkcGkxRFR1RUVDeGJBQUYwSXMwZUc0d19OeHdRQy14UGVYaHFiTW9xalY5eHNzcW1tQnExaENaNGZ2VUZraFdwa1ByTXBYbFBYQzhPbXo5RjVEbGNtYUhSR3hhRlV5Z3JIbHk3VGw2ZXRvSF9oM2d4WlpTbi00eDh5dw?oc=5",
+      "domain": "www.lakemchenryscanner.com",
+      "publisher": "Lake and McHenry County Scanner",
+      "publisher_url": "https://www.lakemchenryscanner.com",
       "language": "",
-      "seendate": "20261204T124900Z",
+      "seendate": "20261204T231536Z",
       "source": "GoogleNews"
     },
     {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
+      "title": "Infrastructure becomes the West’s biggest vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdGNwZWQ4RUFlRjdmQjZZVGdwSDc1dVE1ZWhXcWJGWnJDc3BiVGtScXYyRGNPMkVJSmNtMUNDNUxEVEJqODBFNXdJM1UzOXhzLTRyT2wybmdYVWVpSFVhRC1ETFdKWDNfUklqRnhtR3hLdjFMYk16X0dWc0Q4ZkZJenlWSmhOclpCN0N3T2JCSW1wZ1dGWEk2SF9QQVliVFBYTlNnMFNVQ1oxWngtNndPONIBxAFBVV95cUxNY0hWM1lnd3RrVUwzNURRZnMxQm04N0JoQ0tpMWp4TXFhd3JFalZTRWlnM00tUWVMdlFqUGhRUjdMR19hdWRBWEtSQVc2OUVJdjZWUjhYVHRjNUVDV3JjMmpmeGRnZ2c3RXVZU1l6YjdpaGRGZFhwa2xZcWpLTERSYkstaV9jeldVNFpsSWNMUUFEMmtqTjJWY2dXN2ptOGpVSUdWLUx3S09WYTNxUmR5dHFqTmQ2cWZuRHRaMjd3R0t5Znl3?oc=5",
+      "domain": "english.elpais.com",
+      "publisher": "EL PAÍS English",
+      "publisher_url": "https://english.elpais.com",
+      "language": "",
+      "seendate": "20261205T040000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Acronis Backup vulnerability (CVE-2026-87887) in active exploitation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWM1dzFiNXdSQzZMTWtNSm9kOExPQ3htRW9fb05KTS1qSW5JNnR5TzBDbmtjN0pjY3VHdXBmcWp5SFFZbkFiSnJTZDRLVTZUeWNMSHdZQ1YtaEcxSWUtemVuYWxfLWZ1LXRkSF9FeENiMlJHTUZyT2FlZ3Foa1hqS1Jud1IyRFNLVngxSw?oc=5",
+      "domain": "www.sophos.com",
+      "publisher": "Sophos",
+      "publisher_url": "https://www.sophos.com",
+      "language": "",
+      "seendate": "20261204T234354Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
+      "domain": "www.cybersecuritydive.com",
+      "publisher": "Cybersecurity Dive",
+      "publisher_url": "https://www.cybersecuritydive.com",
+      "language": "",
+      "seendate": "20261204T165456Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYW1hd0JXLWpySGRqb1AtNkVJc0ZMRFhMNU9wLWFNbzQtM05DVmhybG5ZZERPY0FUQ2ZPSXRYaGZSVWo4TlZGUzJ3dHJHdE1FYVZyT2dqQjR2ejdERFhCRDVZX3N1Yjg2VjNabWlSenZEMzdFQXdIeWplNVR6RTZSd0EyTQ?oc=5",
       "domain": "thehackernews.com",
       "publisher": "The Hacker News",
       "publisher_url": "https://thehackernews.com",
       "language": "",
-      "seendate": "20261204T070800Z",
+      "seendate": "20261202T133000Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTZrV1E5SFNJS3N0bGZhTjdPTzlBVXNicVdOUGx1czZEMWY2cWRpY296S2tXSTBLNUM3QWlwMXgtSGRpdmJkOUJZUlNmbzNFbW1rLXFacC01ZkNkbHZNekNad0NUWE9YMXhHaG14MHdDaUF4QWw2NzB0R0x5NGdKdldOWlhrWlZvaFd5TUQ0OFY4V3VaYjRmN0p4Z3FzbENod2IyRDBSdw?oc=5",
-      "domain": "www.helpnetsecurity.com",
-      "publisher": "Help Net Security",
-      "publisher_url": "https://www.helpnetsecurity.com",
+      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTEydEVZazFIOTlVb3lXdi1nX1hkT1lNWVUybm5kNk00VUJSYXB4MThHZy04NWlHNE4yYnFUc1NQTTVYbmRReXAtanJRTlp2eHR4MGxhSThaY0E5VWFjTmdZc1JlelA1UF9KLWxibDdsUFAyYVFIZEVuNEZ2SVI1YXpDTVZ0c1RCejBiUjZGX3JxSWdSNzBMSWROSFY1cTZqRTFUX0ZfbW8xWlIySm8zbDYxekJGSFk?oc=5",
+      "domain": "www.reuters.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
       "language": "",
-      "seendate": "20261204T105623Z",
+      "seendate": "20261203T113537Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5elNKbFBiMU90YUFNMW1hbFZQRWZnd2FEa0ZWWmtMWmNFRWIxaVZ0VUs2OU1tSTI5N2M3em8zS3pXVGh3?oc=5",
-      "domain": "www.statnews.com",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
+      "title": "Authorities investigate possible data breach after cyberattack on gov’t systems",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
+      "domain": "www.ekathimerini.com",
+      "publisher": "eKathimerini.com",
+      "publisher_url": "https://www.ekathimerini.com",
       "language": "",
-      "seendate": "20261204T143436Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNeEc5LXFSYlljS19YQ3JJcnJ1SjIteXowOEpaV2czYnNFaVgxXzBSS3BRRnNzQmFpbFVVcU1tZjVoQmsyTHJtQ1k2SVF5bjJ1MnBtZUdjdnR4ak1ZdlF4YkQ3bEZfYldzT0NMTXByaw?oc=5",
-      "domain": "therecord.media",
-      "publisher": "The Record from Recorded Future News",
-      "publisher_url": "https://therecord.media",
-      "language": "",
-      "seendate": "20261204T152231Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Roche hit by cyberattack, with hackers seeking ransom",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSUdUM0Zyczh4UjZSNVE2emZubG1BSC1Jb2t3RjloXzV5R1BuUjJpMkwzMHA0VVJRS3VfUnotbHFsWjg1aXJVaHMwdFBBYUppNVNjcEFqMktmaUFuV3NVcVhQckJ1Y0JsdzQ0Q2VGRVVKVUlMenB3aUoxWDI3MGc?oc=5",
-      "domain": "pharmaphorum.com",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "language": "",
-      "seendate": "20261204T104736Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "How CSOs can outrun the vulnerability tsunami",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTBRakoyTzE0bm4yeTJrTFdhYlhrbzRPVEpLYVpiMHNhZzNLWXV1RWg4SnVzTVFfZDIzejRhNk5xN0JJLVotRXBpOVZ3MXFsb3lETGx3X2ZKdkh0cmk1ZDlHN1U5UkNfcDAyRDZzcmhQRHBKekk4TVNEYmF5UzdwYXdMRHhmc203RkFYZi1McHpLSmJ5S29F?oc=5",
-      "domain": "www.csoonline.com",
-      "publisher": "CSO Online",
-      "publisher_url": "https://www.csoonline.com",
-      "language": "",
-      "seendate": "20261204T100336Z",
+      "seendate": "20261204T173447Z",
       "source": "GoogleNews"
     },
     {
@@ -642,23 +632,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDYtRVRrV2ZLV0s3UmpMQjI4djdXYldLN1cxbFNyX0JseGwwdDFkRjdJQzNES0UwYWhCaE9ld1MxNTVSUGV4YTJqRDFLRUltRkg1dDZBV3htQlhPT2Q1M19zY0J4RjJOM1pMQkMzR0tQd2Z3ZzY0UjR3M1pSeWtKZ2ZlMWZwNk1CcHVHQWtxZ29HNHJJMHpfUHpWaUo5Z9IBowFBVV95cUxPZUkzWFJTaHhXM0hjUTk2ME94Y1pWdzBSRmhaU292VGE4Rmc4Q0lFNGgxdXp5VjFLSi1VcmY3M0wzWWhwX0l0YmlJR2ZvRzhlNTgybWdkNENMaDJmVjNMMVJ2dnBKZkh5ZW5XVHVPNHlHTWw5T3VrbktobC1rbjBhb01RSG5qMUdzN2psRjA2OXRsOEk3NmQzTEZqc2gycXFZbTJR?oc=5",
-      "domain": "www.securityweek.com",
-      "publisher": "SecurityWeek",
-      "publisher_url": "https://www.securityweek.com",
+      "title": "JetBrains TeamCity CVE-2026-136858 Agent Authentication Bypass Exploitation Attempts: Update Now",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzlfNXltaXRzY05wZE9admJIZ05kNTIwOWZCd203d0VQN3o3eHRkX2dkYTBMVWxHRFN2VlFKdHNXTm9XbDZ3b1ZfNEJJMTM3U1l3MThBbzlRNE5LcTVGTkROX0Fad05vRjJvZlRZNFhKTWJUWG5PZFpDV0VYUU1qOTZ4TE1JZDhRTENmOGp3Z1ZTM181Zk1zQUFodnFQWk13cllPZkY0b2xkRjRWQ3NfQnVQWmxqVjFtODhrUnJfdzl4dw?oc=5",
+      "domain": "www.rescana.com",
+      "publisher": "Rescana",
+      "publisher_url": "https://www.rescana.com",
       "language": "",
-      "seendate": "20261204T105124Z",
+      "seendate": "20261205T062800Z",
       "source": "GoogleNews"
     },
     {
-      "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
-      "domain": "industrialcyber.co",
-      "publisher": "Industrial Cyber",
-      "publisher_url": "https://industrialcyber.co",
+      "title": "DoorDash impacted by an AI cyberattack: Here’s what to know",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzNfTWR0Q2kzZGU0eFJwRURSaGpNaUtZRHdtVDM0bDY5NmZ5N0I2UmhDeTBoNlRySzlzMU1SU19TMkh1Y25YWVRFRDNCWHV2WXR0OUVUSnJTbnhXeUgwSGdFZFNrVDN4SVBhUTlQUEtyLU55R2dhSWZpNENJSm9vcDd1NFVad0VEdmxhc1lRRG50RjJ3MTNv0gGcAUFVX3lxTE5FZ1BnemZXQWkxTmNGeGZUMENXd2trY1B5WXV3YTQwbUlWTTFMYWFGN1JfaVNBWXZnUzdHbXliZTF4bmdpZGhiWjJaTzZidUE4Unh4NlBNWFk2S25pNDhybjJrbUJLYy1lU2gyU1BYbUxYdkRBNlZGbGNHSkZ3MWM4RXZuUklUTlBhWWFWdU15RFI5X1lnNUdIcE9jOQ?oc=5",
+      "domain": "thehill.com",
+      "publisher": "The Hill",
+      "publisher_url": "https://thehill.com",
       "language": "",
-      "seendate": "20261204T113301Z",
+      "seendate": "20261204T201300Z",
       "source": "GoogleNews"
     },
     {
@@ -672,13 +662,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTEydEVZazFIOTlVb3lXdi1nX1hkT1lNWVUybm5kNk00VUJSYXB4MThHZy04NWlHNE4yYnFUc1NQTTVYbmRReXAtanJRTlp2eHR4MGxhSThaY0E5VWFjTmdZc1JlelA1UF9KLWxibDdsUFAyYVFIZEVuNEZ2SVI1YXpDTVZ0c1RCejBiUjZGX3JxSWdSNzBMSWROSFY1cTZqRTFUX0ZfbW8xWlIySm8zbDYxekJGSFk?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
+      "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFhCWkdoUHJIdkJ0SmtFTk83ZWUtVUpSMm5tVVZta1lHWVU2VmJ6MnBFVFJrR056RjRfOU0yTmZZcDBrckJ6Nl96blgtdW9oRmY1RlZfUDNma0pJdWt5elNKbFBiMU90YUFNMW1hbFZQRWZnd2FEa0ZWWmtMWmNFRWIxaVZ0VUs2OU1tSTI5N2M3em8zS3pXVGh3?oc=5",
+      "domain": "www.statnews.com",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
       "language": "",
-      "seendate": "20261203T113537Z",
+      "seendate": "20261204T143436Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5",
+      "domain": "www.securityweek.com",
+      "publisher": "SecurityWeek",
+      "publisher_url": "https://www.securityweek.com",
+      "language": "",
+      "seendate": "20261203T120149Z",
       "source": "GoogleNews"
     }
   ],
