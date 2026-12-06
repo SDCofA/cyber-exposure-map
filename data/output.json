@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-06T08:18:19.868464+00:00",
+    "generated": "2026-12-06T20:58:24.227821+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,19 +23,29 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "41"
+      "value": "38"
     }
   ],
   "live_data": {
     "news_articles": [
       {
-        "title": "Carmel Catholic High School in Mundelein, Illinois, cancels classes Monday after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1Roa3puNDh4RVhJODU3SkUybHE4eERHZkFOQ29pUGo2ZkxYcHZIbUJDbFlUemUxTUhsSTUtYVJONER6bDR2M2hfbzl3TWNDWkU4MVRIUC1mWDJOcmlpTkoydmV5eXdGMGY2WW5ZeWluUzZheU16NmhEVW1TUmh3dUtTb09QbUEtaW5PbFE0T2xjdw?oc=5",
-        "domain": "www.cbsnews.com",
-        "publisher": "CBS News",
-        "publisher_url": "https://www.cbsnews.com",
+        "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg",
+        "publisher_url": "https://www.bloomberg.com",
         "language": "",
-        "seendate": "20261205T234100Z",
+        "seendate": "20261206T121519Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "LG Energy Solution shuts down global IT systems after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
+        "domain": "www.koreaherald.com",
+        "publisher": "The Korea Herald",
+        "publisher_url": "https://www.koreaherald.com",
+        "language": "",
+        "seendate": "20261206T103047Z",
         "source": "GoogleNews"
       },
       {
@@ -49,13 +59,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Canadian government detects suspected AI-assisted cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
-        "domain": "www.npr.org",
-        "publisher": "NPR",
-        "publisher_url": "https://www.npr.org",
+        "title": "College Board experiences cyberattack affecting CSS, Vanderbilt to use alternatives for financial aid",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHZSc2JpNDZwalhGVWdUUmVrdTBFQi1iLTd3czZxR3piaW9KTmROM050elYxS19EN3VNN3paMHgzUkc0RGtkajZNenBnNGVnYXlka1BZTFkyRzhVVFVqWnJ4d0YwRjdRV04xVmZ4S2wwSG1QNzUxa0xRS2QtQ21fRFpwZXRRcnNNT1l3SGp3RWYwMUE2cFNvTXZ2OV9qbEc5YVZzRnRXbl9SN3ZtT2RXMy0wNWpKR2lRSnNURnkzX1pNS1ZFU0twSEVCQXNvdWZUbVotTmdfdXBNUQ?oc=5",
+        "domain": "vanderbilthustler.com",
+        "publisher": "The Vanderbilt Hustler",
+        "publisher_url": "https://vanderbilthustler.com",
         "language": "",
-        "seendate": "20261201T062151Z",
+        "seendate": "20261206T175140Z",
         "source": "GoogleNews"
       },
       {
@@ -69,23 +79,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTEydEVZazFIOTlVb3lXdi1nX1hkT1lNWVUybm5kNk00VUJSYXB4MThHZy04NWlHNE4yYnFUc1NQTTVYbmRReXAtanJRTlp2eHR4MGxhSThaY0E5VWFjTmdZc1JlelA1UF9KLWxibDdsUFAyYVFIZEVuNEZ2SVI1YXpDTVZ0c1RCejBiUjZGX3JxSWdSNzBMSWROSFY1cTZqRTFUX0ZfbW8xWlIySm8zbDYxekJGSFk?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "Canadian government detects suspected AI-assisted cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
+        "domain": "www.npr.org",
+        "publisher": "NPR",
+        "publisher_url": "https://www.npr.org",
         "language": "",
-        "seendate": "20261203T113537Z",
+        "seendate": "20261201T062151Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Greece takes tax portal offline after cyberattack on government systems",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2Nab0JWNUVEdTk1OEpBY04xdU55S2dvSjZRUTRLS2c1eUJjM3R1T3BXMjBCYk5yd3ViOUZ6ZGZ4ZkhrUHQ4RXpKc09kUUdzdmdHSC1PcDU4czhpZ0RxckdPTm9xMTRPVXRyd1hUV3M3cHVQVVA2MmZsT09qZTQtekNpUDRiVjBmOXpJZ21ITU5JaHpvZThSNDYzbUJXZXo0NjduR3NFRTlmVnB5VjU1RmdWU0U4VlRCcHpYRmhGQWlOd9IBxwFBVV95cUxQZld4QkFBcjMwSnc5d3pTc1hiblE1OVgzRklRU2QzbjY4SU5MemxCYnc1a19UWllxc0xLRnltMDVnNkVKd21Kck00Nm1OcDlNbFFWQnBlNDY1bkYtODR6TU45Y05LcWxDWGYtT09WX2xacmQ0eGlXUjFXNTFfZ3FCTHBNY09QZEh6QWZRaFc0NF9VelZRU19vMTEwU1V1Y1AzTWhTblk0Sk03LUZ3ZGJRNlVidkxLUTNzUlZEc0F3TUFibi1iekFn?oc=5",
-        "domain": "securityaffairs.com",
-        "publisher": "Security Affairs",
-        "publisher_url": "https://securityaffairs.com",
+        "title": "Carmel Catholic High School in Mundelein, Illinois, cancels classes Monday after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1Roa3puNDh4RVhJODU3SkUybHE4eERHZkFOQ29pUGo2ZkxYcHZIbUJDbFlUemUxTUhsSTUtYVJONER6bDR2M2hfbzl3TWNDWkU4MVRIUC1mWDJOcmlpTkoydmV5eXdGMGY2WW5ZeWluUzZheU16NmhEVW1TUmh3dUtTb09QbUEtaW5PbFE0T2xjdw?oc=5",
+        "domain": "www.cbsnews.com",
+        "publisher": "CBS News",
+        "publisher_url": "https://www.cbsnews.com",
         "language": "",
-        "seendate": "20261206T062230Z",
+        "seendate": "20261205T234100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRExQRkhRSWNDeXY2d19td1ZrYVhEMnFMMHJDNHpGUlFGSFlrSzU2aGJjMW40bkswSXV0UnpvMFhVSk8wN3RZOU82NUxXRWJzaFVDQ3lQXzZsOWMzdkxfZ1psOHVMRkdWQTZONEpTNVhlZ0VkVm96cDVkaDQwU20zNV91ek40VWdqQkx6dUFUNlpxZGZIQjIwWXhZQmNiU0FXQTBqLW4tQV9jV2hQ?oc=5",
+        "domain": "www.bleepingcomputer.com",
+        "publisher": "BleepingComputer",
+        "publisher_url": "https://www.bleepingcomputer.com",
+        "language": "",
+        "seendate": "20261206T183649Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Foxconn confirms cyberattack following threat actor breach claim",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGpfSF9QRTd0QUVJSjF4MnVKMG9zSkxnWnZWcU5vT3AwZEYtNjkyUFY0ZU9iQWVxWkFjTWpXNFFqdDFIVXA2SlZCMTdzc1lrbzNVUFlLLWJYdE82aU43NU5zOWlvdkxjQk9WaEVPbjRaQ0d6cnBXcUxFS3hZUWVETFRiazlmbVlySlpfR3hHVy1VRllFZmVZ?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
+        "language": "",
+        "seendate": "20261203T160044Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cobalt Introduces AI-Driven Continuous Pentesting to Reduce Vulnerability Exposure Windows",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmFoc2VZdFFadmFCVFJCN2NNV3FGejk2TXpZYXlJR0RQemJKelBmLTZUYkpCNFhtZzlWYVVEN3VrTF95VzRPUHFYamhaRkR6bVJHNUNQRmFkMVBrTUlSNEhfbkdHLVl1cmtERW1SWUZZRDI2MVc2NG04LXJWbEhiUWl3ckdIU2hpbWg5aTVZOFZWUEtHUFYwdk9EYVFMRUtCU0hoYmdLam1jNTl4a3ZsUElQdEdJelVfVE9tWjNKT1p0RW14aVREdjFB?oc=5",
+        "domain": "www.cybersecurity-insiders.com",
+        "publisher": "Cybersecurity Insiders",
+        "publisher_url": "https://www.cybersecurity-insiders.com",
+        "language": "",
+        "seendate": "20261206T163046Z",
         "source": "GoogleNews"
       },
       {
@@ -119,36 +159,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cook County cyberattack news update: Odyssey system to be restored as Cook County court online portal remains offline",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMndXZENqMFhmWUdrRzgwcU44R1hlemozSzRsUzV6Y2o1OFEweUYzRmRMNjEyY21yMTlCTkVVVHRDdjNyUmJVdlpIQmltcEE4RlNBNTBLNWphVTc5aFVIaDZZbGFjTW1SbmN6b2FOTlVEZTJJNV9wMTRkMzh0R0E1czlOQ0JPaVBFV1ROMF9FN3VKM3ZhQkhsZTNRQ2dNb05NcWNTUlRmTzZJLU9VZ0NrbEczeDJ6VnBnZko0RXlYZlVmZEhuUFU3UVA4NDdfYU3SAdQBQVVfeXFMTmJ1WERjX1pQamN0eHViNDBTN08wRkxsaWo3WVN3blFWMmdNcGhfdUdNSTluWGlWUFNBa2hjNUFoLVEzQTFBemRfMFNTeHRJSnRGclhrLWZGblR5SkluQTQtWHROUEJwbmdqblMtUURCSTMxQ25CbVlVTkpQZTlZT0ZfMUM3T2xTd2RMb1M2RGZ4Zmd4a2pXd21DWFZSMzZOUl9CenVwUzRaR3dVVFJ3Y0FvVGN3b19zWEhTREhIaXB6dWpyeWRBazhMb3hKQzBWXzhyRVQ?oc=5",
-        "domain": "abc7chicago.com",
-        "publisher": "ABC7 Chicago",
-        "publisher_url": "https://abc7chicago.com",
-        "language": "",
-        "seendate": "20261205T141725Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Foxconn confirms cyberattack following threat actor breach claim",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGpfSF9QRTd0QUVJSjF4MnVKMG9zSkxnWnZWcU5vT3AwZEYtNjkyUFY0ZU9iQWVxWkFjTWpXNFFqdDFIVXA2SlZCMTdzc1lrbzNVUFlLLWJYdE82aU43NU5zOWlvdkxjQk9WaEVPbjRaQ0d6cnBXcUxFS3hZUWVETFRiazlmbVlySlpfR3hHVy1VRllFZmVZ?oc=5",
-        "domain": "www.cybersecuritydive.com",
-        "publisher": "Cybersecurity Dive",
-        "publisher_url": "https://www.cybersecuritydive.com",
-        "language": "",
-        "seendate": "20261203T160044Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Carmel High School cancels classes Monday amid cyberattack probe",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
-        "domain": "www.chicagotribune.com",
-        "publisher": "Chicago Tribune",
-        "publisher_url": "https://www.chicagotribune.com",
-        "language": "",
-        "seendate": "20261205T195304Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5",
         "domain": "therecord.media",
@@ -156,26 +166,6 @@
         "publisher_url": "https://therecord.media",
         "language": "",
         "seendate": "20261202T185239Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
-        "domain": "www.anthropic.com",
-        "publisher": "Anthropic",
-        "publisher_url": "https://www.anthropic.com",
-        "language": "",
-        "seendate": "20261130T172246Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Greek authorities investigate cyberattack on government information systems",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZk9MU2NFUXdGWTFBWF9YY2lMTmpBLW9oU2w3dG1PTGtBRFp4SUo1eUlSQk1zTWhiU1Q1aG9NVER0M3ZQWUg0bUczLW9yaVBsWUctVGc2T29MdktlVFljS09sbEVGRWVYc2JWZDNpNVhMRms3ZU9BaVZEWE43LXo0VGVGSVJfcll3ekliQXVkellnaVh1b0JDdUx3eWptUU5remlqQUMwaDU4RXN0Z2VuUUVpSk9LUQ?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
-        "language": "",
-        "seendate": "20261205T165155Z",
         "source": "GoogleNews"
       },
       {
@@ -189,33 +179,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Classes canceled Monday at Carmel Catholic as school investigates cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW5xQVBYU1YwQk9wZWdtek12OFN0XzNtaHg4OVdmcTRQQnFYOWR3MjFldnFDXzRFWi1raElTYTBjUmFhaWpSWTJVTEg3Z3c5OWtSQU4zZVNtN1dDNWF5Vnh5WFlhS2FpSnYtSm5QemgyYWdHOFh6X0dYWFc0NGhlc0NCazZlVXdxVG5XY2pmQU9LWGVvNXRYSzMyWFRCQTZsbEh4cWh0VWNtdXo1cWhUMmJtY25QVERHc1FmUmtCUQ?oc=5",
-        "domain": "chicago.suntimes.com",
-        "publisher": "Chicago Sun-Times",
-        "publisher_url": "https://chicago.suntimes.com",
+        "title": "Acronis patches actively exploited vulnerability in backup plugins",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2hWQzFDNGdvV2VRbDlrVXNsYlZvQmlUN2RZbUJCR0xkRzAxazhSaFZDTmttVWgxUTlaOXZQbHNyS3pMaFF1VThzUldYZmdRclhab0drWFpvNmdsVTZrb1FWOXdwUENTMm5OTEdVUW0zcHhPQm5ucThVdUpVZ0tyVmlUZlJFVXNaZkYwRVY5TGJPc294RUVGSzN2T2Q?oc=5",
+        "domain": "www.scworld.com",
+        "publisher": "SC Media",
+        "publisher_url": "https://www.scworld.com",
         "language": "",
-        "seendate": "20261206T032100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5",
-        "domain": "www.hstoday.us",
-        "publisher": "Homeland Security Today",
-        "publisher_url": "https://www.hstoday.us",
-        "language": "",
-        "seendate": "20261205T155239Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Interac cyberattack latest in wave of data breaches",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk40Z21WU1V4eTdTZkZGR1hlMHJUNjd3QW1OZkRCSnkzMnRfNjB3RWdBekltNnpNWnhKMmxDajBlNENuNWV1alB0N1M0M19iY0JtT1Bfby15RGtiUDZEOHJrMElmRHpseGVueV94ZEZDTXhkM3V0eDM0ZDZJSEt2V09LUzA4N28tNlFhNjVwR1dIRlJsZDdWYVV3MVBoNU1JNjlrS0l1N1hYajdUWVpCcQ?oc=5",
-        "domain": "www.theglobeandmail.com",
-        "publisher": "The Globe and Mail",
-        "publisher_url": "https://www.theglobeandmail.com",
-        "language": "",
-        "seendate": "20261206T002153Z",
+        "seendate": "20261206T192209Z",
         "source": "GoogleNews"
       },
       {
@@ -229,63 +199,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Classes at Mundelein high school cancelled Monday after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblZ5YTNtM0ZEbXNhaEc1dWkzRmJrVXE2UC02MWY0dG9pXy1OM1h1a1RPMk5lQ3F4QzRsNFZLTUxPUUJOOENZTndld2pVWWpHSU1vMjhPb09HN1dMM1NtRmxrdnlvZDlXNE85MW5GSVlJQ3ZNdXEzMlN4U25NRGQzLXc1MjdQZWFxNUxGZGthMm5QV1JydHl4YWIxZ3dmVXZHV1VmcGVhNG9fUQ?oc=5",
-        "domain": "www.cbsnews.com",
-        "publisher": "CBS News",
-        "publisher_url": "https://www.cbsnews.com",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+        "domain": "www.anthropic.com",
+        "publisher": "Anthropic",
+        "publisher_url": "https://www.anthropic.com",
         "language": "",
-        "seendate": "20261205T233500Z",
+        "seendate": "20261130T172246Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Cook County to restore some digital court systems after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TT2Z2SjFnNEpPVzh3dFg2c3dIVUxQY2RZNEZ1UUtfaTV2YzlWZWR5WlpUeEtVWGNBdWZHajJpZEthS2Z6RWVaY0gyOEswVUt0bmhXMmtB?oc=5",
-        "domain": "abc7chicago.com",
-        "publisher": "ABC7 Chicago",
-        "publisher_url": "https://abc7chicago.com",
+        "title": "Greece investigates cyberattack on government digital infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LTEpNYzlVQUlib3V4Y2dXY0RFVzhFLWk5RnBFWDNGV1BmeGNucE1oYTduWW50UjFDVXpYRGE5ckZsbm1uSnNxVmJ5VzZXODZWbXo3YlE5NTA2UGdpS3k5S0JXaG5ncE12MXRINFpKSUhidE9BcGhEeFdB?oc=5",
+        "domain": "dig.watch",
+        "publisher": "Digital Watch Observatory",
+        "publisher_url": "https://dig.watch",
         "language": "",
-        "seendate": "20261205T141200Z",
+        "seendate": "20261206T172543Z",
         "source": "GoogleNews"
       },
       {
-        "title": "myColorado digital ID app restored 2 weeks after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZUUc0Q3dxdXhuTXVmNXFnQldZVm5PRldydVVISFlWTjZNN2todldseDAwbGUyazBCd21HaXJqTTZkX2VHYjZsb3ppSVBTWmJyX3g0eWdFXzliTEtiLXlkMk1ZWEFXczNDMk5xYy1rSEV2WUNhN0gwSWhPaEJrS1k?oc=5",
-        "domain": "coloradosun.com",
-        "publisher": "The Colorado Sun",
-        "publisher_url": "https://coloradosun.com",
+        "title": "Real cost of a retail cyberattack: customer trust, not just lost data",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGx2Ym1iVGJwSVhTWFpJSWNZbWxkRkpRdW1WSjFPSUt6ZGFpdi12Vy1fdmN0X3BrZ3RDampVYldkVlNLV2JLNm1jUXpZamJEY1paNlRQbE9wLUxyRkxvQ2RWb3ZJUEp1MlZGQS16UV96cnN2WFJEVnBKTEtZVTVzZl9XVnZMMy05dG10eE1wN2paYXpCUnZhT1gwdjNnNWlQT2k3T2R3LVZ2ZXc?oc=5",
+        "domain": "www.cybersecurity-insiders.com",
+        "publisher": "Cybersecurity Insiders",
+        "publisher_url": "https://www.cybersecurity-insiders.com",
         "language": "",
-        "seendate": "20261203T224423Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
-        "language": "",
-        "seendate": "20261204T070800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Greece takes down tax site after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDdMYWdYcGxfamJILXN4cklmdmh5NDBqMVBORzgxMmlJcnJ6MVJiUkRCemp5cHRlQTRmQnZGczhPT2h2bUVBQ1FWUHpUblpwWlU5QXRzbERZOE1jTGVKN1dxQkg4QTN6a3ZjRHVJUmNPM3NuS25Lb2Z5X1RKc1NjaFc0SHM3am9wVFhz?oc=5",
-        "domain": "www.arabnews.com",
-        "publisher": "Arab News",
-        "publisher_url": "https://www.arabnews.com",
-        "language": "",
-        "seendate": "20261205T164339Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DoorDash uncovered cyberattack that employed automated AI tools",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
-        "domain": "www.cybersecuritydive.com",
-        "publisher": "Cybersecurity Dive",
-        "publisher_url": "https://www.cybersecuritydive.com",
-        "language": "",
-        "seendate": "20261204T165456Z",
+        "seendate": "20261206T080657Z",
         "source": "GoogleNews"
       },
       {
@@ -299,33 +239,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The US Government Is Under AI Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmxRUFRhY1QtSDBiTl9IVlY5UkZ5Q0E2amlLQnFWQzlOc1RWejZhcUVUTDFQN0ZXOHBFaFdCT0J5SWlPdDZJM0w3SEZIelM5OHlMX2JHMm9JYlZfZ0s2eHJEd1R4STlWaHo1NXFTT2RWdTVZcXpnajhkZ0NLaDhuYmZNQ1hOTWx5eTJQcFh4aEo?oc=5",
-        "domain": "www.forbes.com",
-        "publisher": "Forbes",
-        "publisher_url": "https://www.forbes.com",
+        "title": "Greece takes tax portal offline after cyberattack on government systems",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2Nab0JWNUVEdTk1OEpBY04xdU55S2dvSjZRUTRLS2c1eUJjM3R1T3BXMjBCYk5yd3ViOUZ6ZGZ4ZkhrUHQ4RXpKc09kUUdzdmdHSC1PcDU4czhpZ0RxckdPTm9xMTRPVXRyd1hUV3M3cHVQVVA2MmZsT09qZTQtekNpUDRiVjBmOXpJZ21ITU5JaHpvZThSNDYzbUJXZXo0NjduR3NFRTlmVnB5VjU1RmdWU0U4VlRCcHpYRmhGQWlOd9IBxwFBVV95cUxQZld4QkFBcjMwSnc5d3pTc1hiblE1OVgzRklRU2QzbjY4SU5MemxCYnc1a19UWllxc0xLRnltMDVnNkVKd21Kck00Nm1OcDlNbFFWQnBlNDY1bkYtODR6TU45Y05LcWxDWGYtT09WX2xacmQ0eGlXUjFXNTFfZ3FCTHBNY09QZEh6QWZRaFc0NF9VelZRU19vMTEwU1V1Y1AzTWhTblk0Sk03LUZ3ZGJRNlVidkxLUTNzUlZEc0F3TUFibi1iekFn?oc=5",
+        "domain": "securityaffairs.com",
+        "publisher": "Security Affairs",
+        "publisher_url": "https://securityaffairs.com",
         "language": "",
-        "seendate": "20261125T080000Z",
+        "seendate": "20261206T062230Z",
         "source": "GoogleNews"
       },
       {
-        "title": "CVE-2026-136998: Docker Sandboxes vulnerability lets malicious AI agent kits steal developers' API keys",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mWTF6OFl4RGtXQl92cTRNelJvN1ctRlI1M0VWYWVIenBicUU2dnIxTUNOZWRkeXBUTFhYQVNhcXRsdkR2czlSWEM0VlZ3UExSOXUxVEdIc3JYd0JlREJMQTBIQnlncC1yem1HVmcydWktdw?oc=5",
-        "domain": "www.endorlabs.com",
-        "publisher": "Endor Labs",
-        "publisher_url": "https://www.endorlabs.com",
+        "title": "Sam Altman urges shift to post-quantum encryption amid AI vulnerability fears",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFhLSXBqcWMyNUYzQ3FQZmNjWm1KNC1HRlFjblhUaG00ODNja2JVZklkZ2FoaEIwQ0EzMy1UQnV1NmwtUFN3dXlfc2psNTc1NFFfbnBLdDhXY05IUmNkRThoVF9UM2dwT3MwdkhhRHoxSUZTbGhsWlQ0b0Q5b0RBY3QxVlVYdDlOa3VxNWF3ek45Qktla1A0SzZoSmdCZ2tjbktCSTFHZC0?oc=5",
+        "domain": "cryptobriefing.com",
+        "publisher": "Crypto Briefing",
+        "publisher_url": "https://cryptobriefing.com",
         "language": "",
-        "seendate": "20261130T222606Z",
+        "seendate": "20261206T201521Z",
         "source": "GoogleNews"
       },
       {
-        "title": "DoorDash impacted by an AI cyberattack: Here’s what to know",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzNfTWR0Q2kzZGU0eFJwRURSaGpNaUtZRHdtVDM0bDY5NmZ5N0I2UmhDeTBoNlRySzlzMU1SU19TMkh1Y25YWVRFRDNCWHV2WXR0OUVUSnJTbnhXeUgwSGdFZFNrVDN4SVBhUTlQUEtyLU55R2dhSWZpNENJSm9vcDd1NFVad0VEdmxhc1lRRG50RjJ3MTNv0gGcAUFVX3lxTE5FZ1BnemZXQWkxTmNGeGZUMENXd2trY1B5WXV3YTQwbUlWTTFMYWFGN1JfaVNBWXZnUzdHbXliZTF4bmdpZGhiWjJaTzZidUE4Unh4NlBNWFk2S25pNDhybjJrbUJLYy1lU2gyU1BYbUxYdkRBNlZGbGNHSkZ3MWM4RXZuUklUTlBhWWFWdU15RFI5X1lnNUdIcE9jOQ?oc=5",
-        "domain": "thehill.com",
-        "publisher": "The Hill",
-        "publisher_url": "https://thehill.com",
+        "title": "ChatGPT Sites Vulnerability Exposed User Identifiers Through Public Certificate Logs",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1dJSUpTRF9lNWJvNnJEWTNoYzlnaGFtWmdJblNUYVVrX2hkUm1YREk2Y2tHNUx6VndQZXRUbjB2dUF5ZEZmN3I5XzA1eHV4Qkc0X1BPalE1NS02OW9udXV3Q3JzbGRfN1NBeE94R1VDOUFaLVl3Q1liUG1HTGZCYUNYTjdwemY0RmtvWExVQWwzaTJSRUxlT19LTnlLQXJDYWR5SG1QLXJrNVVfQlpNSFBTakRYb0lIdXVfRjBJM2tfQQ?oc=5",
+        "domain": "www.cybersecurity-insiders.com",
+        "publisher": "Cybersecurity Insiders",
+        "publisher_url": "https://www.cybersecurity-insiders.com",
         "language": "",
-        "seendate": "20261204T201300Z",
+        "seendate": "20261206T073122Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13djlVMGNjcjU4eXMtR2U2TkV6anFqZ3hLdnVLVVd0LVhDWEszaUtrZDh4RFhFd3ptUndxUGFCNHlwaktkUy0zV2ZkeTZhSUY0NVhKcHdmajBmR2FwZUpmMGZEU1FTMUs1UmU1am1DS0I4dTJkTC02NlFn?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261204T070800Z",
         "source": "GoogleNews"
       },
       {
@@ -339,23 +289,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0Utak1iTkxrektBZzBhUTJ2OUNPSUtjY0VVZk9aaHhiemx0MGRsbEVsbU5KUG93OVhiZGhNa2YtaEwyS0NyUjcteDZyR1RtQmZ6Rkg2NHFEMHJXbFlHd3RxaDh4ZFV1TjJDVlo0ZVBaa1piUDlpUGxHN2NwUVFjb0FzNC1SVDhZU1NkNVRB?oc=5",
-        "domain": "www.hipaajournal.com",
-        "publisher": "The HIPAA Journal",
-        "publisher_url": "https://www.hipaajournal.com",
+        "title": "The US Government Is Under AI Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmxRUFRhY1QtSDBiTl9IVlY5UkZ5Q0E2amlLQnFWQzlOc1RWejZhcUVUTDFQN0ZXOHBFaFdCT0J5SWlPdDZJM0w3SEZIelM5OHlMX2JHMm9JYlZfZ0s2eHJEd1R4STlWaHo1NXFTT2RWdTVZcXpnajhkZ0NLaDhuYmZNQ1hOTWx5eTJQcFh4aEo?oc=5",
+        "domain": "www.forbes.com",
+        "publisher": "Forbes",
+        "publisher_url": "https://www.forbes.com",
         "language": "",
-        "seendate": "20261203T160836Z",
+        "seendate": "20261125T080000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Schoolboy, 17, behind cyberattack on Irish credit unions",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcnNHUGtrX2NEbE1LSE1uYUI0SzJON1lOQnlsMHQ0RmEyNTU3SXJGMElYWGdCTHU2d3dRQ0YwRFZXRFB5M05MY0pMQkl0V2ozX2I0Mm1xQXJnZnA0TGpobk1Reko1QXVhdkN1U2loVFNYcnZYWEw4TUoyYnpxMmtzVDl1bkgwZFNlVFIxWmFNa1ItZVJHMERLWnZBNmpuZmVfMU5lWnVZRVA3M2YydEJmRTlTZmFvZXFq?oc=5",
-        "domain": "www.thetimes.com",
-        "publisher": "The Times",
-        "publisher_url": "https://www.thetimes.com",
+        "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODNqR3AwWk9aT2hId1hpa0tUQmVmYk1FbzA2Z0JfY3IwNl9TSnVrZ190d29ScTNjUGx1RHdKelpSaEItXzEtRVh2MEZGY3JBSFVuR2hZSWNrVjBPa3hxVnF2QnFqSDBxQVgwaTlmTTNqeHlNbVB6RU9uaVFuZUNJXzk1UXQwSEVvWFdZWnd5WWNpUG55anZqanJzdw?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
         "language": "",
-        "seendate": "20261205T150233Z",
+        "seendate": "20261204T165456Z",
         "source": "GoogleNews"
       },
       {
@@ -369,6 +319,66 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Cyberattack on FINA exposes compromise of Croatian citizens’ personal data",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCVDNTUUswa1RxNVNrV0VkaVN1NW1ud19MdS11a0Y3VmNNV3U3NTYzb1JjM2xUdGpRQzl4ZmY3WG9DNzU1YUFOemg3YzdPaVlmUGNoNlZUbGl6bTFCbmFmNVZpOVBXZ01EbVdUQk5lMjFWM1pHVjB6SHhUdw?oc=5",
+        "domain": "dig.watch",
+        "publisher": "Digital Watch Observatory",
+        "publisher_url": "https://dig.watch",
+        "language": "",
+        "seendate": "20261206T174956Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0Utak1iTkxrektBZzBhUTJ2OUNPSUtjY0VVZk9aaHhiemx0MGRsbEVsbU5KUG93OVhiZGhNa2YtaEwyS0NyUjcteDZyR1RtQmZ6Rkg2NHFEMHJXbFlHd3RxaDh4ZFV1TjJDVlo0ZVBaa1piUDlpUGxHN2NwUVFjb0FzNC1SVDhZU1NkNVRB?oc=5",
+        "domain": "www.hipaajournal.com",
+        "publisher": "The HIPAA Journal",
+        "publisher_url": "https://www.hipaajournal.com",
+        "language": "",
+        "seendate": "20261203T160836Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK Advances Targeted Ransomware Payment Ban",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQVZiLWZ5MDdMU1FXUUhGMG8wcjhCNUJwTzdOeW1DY3czb1RmWGVwazVkQVV1dEpXbnpBVFFucjJmSlFjU0M3MUo0ZGg4T0RGSFUtRFRkWEJuOG04bUF5bV9ocVZZbDUzZFktZXVxbE9kOXBnSFFSU3Ftb19uZ9IBgwFBVV95cUxQREZxNXpudVRiMzNIZndfcENqSlRwNkhFR25BZmdjU1QxQkl6dXBzMk14WlpvcG0tVWpMMDhBTTZ3MV9LLXg1WUdkekd2Q3BodEdmWk1IWnVsU1UxZEViMDVVNDB0ckdJd0R4b0tnWUlWVUN2LWgtX3dsTmd6QkJ5UG45WQ?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
+        "language": "",
+        "seendate": "20261204T104206Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Critical Linux kernel vulnerability allows remote firewall bypass",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5",
+        "domain": "www.scworld.com",
+        "publisher": "SC Media",
+        "publisher_url": "https://www.scworld.com",
+        "language": "",
+        "seendate": "20261206T184338Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Classes canceled Monday at Carmel Catholic as school investigates cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW5xQVBYU1YwQk9wZWdtek12OFN0XzNtaHg4OVdmcTRQQnFYOWR3MjFldnFDXzRFWi1raElTYTBjUmFhaWpSWTJVTEg3Z3c5OWtSQU4zZVNtN1dDNWF5Vnh5WFlhS2FpSnYtSm5QemgyYWdHOFh6X0dYWFc0NGhlc0NCazZlVXdxVG5XY2pmQU9LWGVvNXRYSzMyWFRCQTZsbEh4cWh0VWNtdXo1cWhUMmJtY25QVERHc1FmUmtCUQ?oc=5",
+        "domain": "chicago.suntimes.com",
+        "publisher": "Chicago Sun-Times",
+        "publisher_url": "https://chicago.suntimes.com",
+        "language": "",
+        "seendate": "20261206T032100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-136998: Docker Sandboxes vulnerability lets malicious AI agent kits steal developers' API keys",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mWTF6OFl4RGtXQl92cTRNelJvN1ctRlI1M0VWYWVIenBicUU2dnIxTUNOZWRkeXBUTFhYQVNhcXRsdkR2czlSWEM0VlZ3UExSOXUxVEdIc3JYd0JlREJMQTBIQnlncC1yem1HVmcydWktdw?oc=5",
+        "domain": "www.endorlabs.com",
+        "publisher": "Endor Labs",
+        "publisher_url": "https://www.endorlabs.com",
+        "language": "",
+        "seendate": "20261130T222606Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDYtRVRrV2ZLV0s3UmpMQjI4djdXYldLN1cxbFNyX0JseGwwdDFkRjdJQzNES0UwYWhCaE9ld1MxNTVSUGV4YTJqRDFLRUltRkg1dDZBV3htQlhPT2Q1M19zY0J4RjJOM1pMQkMzR0tQd2Z3ZzY0UjR3M1pSeWtKZ2ZlMWZwNk1CcHVHQWtxZ29HNHJJMHpfUHpWaUo5Z9IBowFBVV95cUxPZUkzWFJTaHhXM0hjUTk2ME94Y1pWdzBSRmhaU292VGE4Rmc4Q0lFNGgxdXp5VjFLSi1VcmY3M0wzWWhwX0l0YmlJR2ZvRzhlNTgybWdkNENMaDJmVjNMMVJ2dnBKZkh5ZW5XVHVPNHlHTWw5T3VrbktobC1rbjBhb01RSG5qMUdzN2psRjA2OXRsOEk3NmQzTEZqc2gycXFZbTJR?oc=5",
         "domain": "www.securityweek.com",
@@ -379,63 +389,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Authorities investigate possible data breach after cyberattack on gov’t systems",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
-        "domain": "www.ekathimerini.com",
-        "publisher": "eKathimerini.com",
-        "publisher_url": "https://www.ekathimerini.com",
+        "title": "Bitcoin Crash — Crypto Plunges Amid AI Encryption Vulnerability Fears",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tZC1LdEdJekluZC05WnpnVnNVMndkTmlKeE9zMTd3ZmlVMTFieGZWZjI2RDdWaFYtN3c4VlZkTlRPT0JWbWh6YmdTd2hDWFFjSDRMU3BSSUNGajVNdGVrMkItM1dPSU9UaTVXQmMwMER0cE52ekhB?oc=5",
+        "domain": "en.koreadaily.com",
+        "publisher": "The Korea Daily",
+        "publisher_url": "https://en.koreadaily.com",
         "language": "",
-        "seendate": "20261204T173447Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Gov. Walz authorizes state disaster aid for Winona County cyberattacks",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTdyOTBkRG9JaV9ocEhfc1V1Z055YjFraGFwd0lTN3o2Q25FYTNMOEdJb1B3cFVhamZoWU9RM0FwV1RrZUhKeHZLQWd1dkRXeUVULWZ2dldxMlpkTjE3dENfbHJ6SHMyV2NwYktOc1diVUs4Nk1zWjhtZmo4NmFRdzd5WVp4Zi1mTzlWbHMyR25ndGlmVnQ1T2FyTWw2U0JvQzJxLThxZThwVzdwV09j?oc=5",
-        "domain": "www.mprnews.org",
-        "publisher": "MPR News",
-        "publisher_url": "https://www.mprnews.org",
-        "language": "",
-        "seendate": "20261205T130000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
-        "domain": "industrialcyber.co",
-        "publisher": "Industrial Cyber",
-        "publisher_url": "https://industrialcyber.co",
-        "language": "",
-        "seendate": "20261204T113301Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS3lGWFVfbjBKSUgwUy1ZS255blVvYkhQeFZzek1jZkxMTWJQMjU0QkNENmxuTERNZ1VRdkVkR3BVdUd1SFFFcERPMElXVG1wbk9NbjJhRlpVekRWWUhHdDM1cEliUWY3azFXa3ZWWExMVnRVX0tVNHBWMkk1RHY4djVtOXN1b0FTTU5UM3RGcVFWdlNnZERTcnFGVk5nSzBBUkpKcDd6ZUdVUEF6REh0SUJQUXlFdG9XWjAxelRTUVplcUhFdVRwNi1EMTZ4Mzk4eDVUNUQtXzBKWDNBeWJ3?oc=5",
-        "domain": "www.wfaa.com",
-        "publisher": "WFAA",
-        "publisher_url": "https://www.wfaa.com",
-        "language": "",
-        "seendate": "20261205T034921Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "language": "",
-        "seendate": "20261204T124900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmo4ZUYzdHVUc2dqM2ZYUE12anUtamFrZnc5WURXNkowQ3l1alVBT3RicW5uYVFDc0M3SWJfYS1sUWE3TEZFb3VzaS1KTTgxU3YydlVlQU5KVlk1MW1fbzcyOFRTcUNqeV93eVlJQlI0S2tfQU5QSGFINjNVTVY4OXdsLXNUQTNhandFbUM0RTBfcWc?oc=5",
-        "domain": "cybermagazine.com",
-        "publisher": "Cyber Magazine",
-        "publisher_url": "https://cybermagazine.com",
-        "language": "",
-        "seendate": "20261205T083000Z",
+        "seendate": "20261206T151900Z",
         "source": "GoogleNews"
       },
       {
@@ -449,43 +409,103 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Canada confirms AI-assisted cyberattack stole 125,000 government files",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZ1FwejJNbldySHMzUUVnOHNQdlZPZHdhVkRrMV9GWEp4Z3dDWXQzUm9wdFVrR0ZWMkF5aVAzbGJxN1E5bXlZOXFVRHBIWjVJUE9RcVQ1ZmZnZ2NsLXlWVDVIZE9iNXVCV2ZuUXFuY1U4cFI3Z1Z1OA?oc=5",
-        "domain": "cryptobriefing.com",
-        "publisher": "Crypto Briefing",
-        "publisher_url": "https://cryptobriefing.com",
+        "title": "Cook County cyberattack news update: Odyssey system to be restored as Cook County court online portal remains offline",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMndXZENqMFhmWUdrRzgwcU44R1hlemozSzRsUzV6Y2o1OFEweUYzRmRMNjEyY21yMTlCTkVVVHRDdjNyUmJVdlpIQmltcEE4RlNBNTBLNWphVTc5aFVIaDZZbGFjTW1SbmN6b2FOTlVEZTJJNV9wMTRkMzh0R0E1czlOQ0JPaVBFV1ROMF9FN3VKM3ZhQkhsZTNRQ2dNb05NcWNTUlRmTzZJLU9VZ0NrbEczeDJ6VnBnZko0RXlYZlVmZEhuUFU3UVA4NDdfYU3SAdQBQVVfeXFMTmJ1WERjX1pQamN0eHViNDBTN08wRkxsaWo3WVN3blFWMmdNcGhfdUdNSTluWGlWUFNBa2hjNUFoLVEzQTFBemRfMFNTeHRJSnRGclhrLWZGblR5SkluQTQtWHROUEJwbmdqblMtUURCSTMxQ25CbVlVTkpQZTlZT0ZfMUM3T2xTd2RMb1M2RGZ4Zmd4a2pXd21DWFZSMzZOUl9CenVwUzRaR3dVVFJ3Y0FvVGN3b19zWEhTREhIaXB6dWpyeWRBazhMb3hKQzBWXzhyRVQ?oc=5",
+        "domain": "abc7chicago.com",
+        "publisher": "ABC7 Chicago",
+        "publisher_url": "https://abc7chicago.com",
         "language": "",
-        "seendate": "20261205T235540Z",
+        "seendate": "20261205T141753Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Greece Investigates Cyberattack on Government IT Systems",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTdVbVZtLVlpLVlKWkRwRDJnZU1meVlNWngwMGFyOVVMR0xwTWtuM05MZWdpNTFtQlFRR1dVVzAzZ3M0SVdpZ2dkYldaVXRBWENtYVZJZEphRkVFMkJab0N1S19pd3ZjZnRSYzBpNzc5bEFuZTIzbk5NVVRneDFhTmdScG5uZWFQWFZCMHBQV0dwUQ?oc=5",
-        "domain": "www.tovima.com",
-        "publisher": "tovima.com",
-        "publisher_url": "https://www.tovima.com",
-        "language": "",
-        "seendate": "20261205T160357Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "ENISA Named Top-Level Root In Common Vulnerabilities and Exposures (CVE) Program",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLU52UDVKeG9zc09MYkEtRzRoU0Y3S2JPeEUzN2RFaXhtdVdCVHVUekpTY09JRzQtcndobUU2ZGlJdE4tcklJbXQ0YXhlTjRHNF9td1hBQnlPdzF4VG1lRTBCdjNFQ3E4Y3dqUzlDV0ZnVGdxMmVTY2lkWDVvS2VxUm53WWQ0OUlKM1B1UGt4cw?oc=5",
-        "domain": "www.linkedin.com",
-        "publisher": "LinkedIn",
-        "publisher_url": "https://www.linkedin.com",
-        "language": "",
-        "seendate": "20261205T110011Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack raises data security fears",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUtPa3BnNnN3SWJ5aG1wdy1CQ1hmVUZZYWN2cU1aaFFuaHlHb0RrNy1xTzl2MTJXREJCcG9ReVYyc1RIb0duM2JJb2lzV2ttdmhkT3djV0MwUzV6VGpuUG85eHdUd1NqYVdjaFl3d2VZT0JITEdqbzNvVHNyM2ZHME8zVjJXS3pO?oc=5",
+        "title": "Authorities investigate possible data breach after cyberattack on gov’t systems",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOG10cy1zMWdvQlBQSEhyaC1HcjkzS3d3TVVGMEtvckpDOC1Pbl9wS3Z1Y2xMYmhfMVZ6YkY0OGxvYkdoRnV6Snc0TU0zSXY0N3ZWbEdwWFlCbWhqNkp2Z1BnNzROc093b2FJakhLM21mV3JSbk5qMzlINWhHUGNqZTdLeFNXbFdueFR2eWotQzl6QUtaNThOWmZtSlh0UWdpbHdwMk9QX2FLRU5yTG5NSG91bmtBVFhsS21hMTFn?oc=5",
         "domain": "www.ekathimerini.com",
         "publisher": "eKathimerini.com",
         "publisher_url": "https://www.ekathimerini.com",
         "language": "",
-        "seendate": "20261205T091855Z",
+        "seendate": "20261204T173447Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
+        "language": "",
+        "seendate": "20261204T124900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVJyaE1wU1NJS0otZVlEZi1DRHdKa3EwRVF0THY1bTRwNXE5WVBRZnNJdmlLWFl4LWJfamZ0dUJ3NklsTVlBcDNlSE9rTFdBTnZ1YjVIRDA1UlJEZlB3dElmYmVGUllLNXZvdXJ1MDMySGRDanVUUVpIVGZTaHRpOVA5MVhqbTZhNHotUHhKdURWMzk0Njhwam9UWS01WU9NYkc0dW9CcndtTWJDSDV4LW1Nd3dkLXFVVGRndFY5RFVVaEtYTVhqYjJnUWJzejFIazU4OTJwOTN6N0Zl?oc=5",
+        "domain": "industrialcyber.co",
+        "publisher": "Industrial Cyber",
+        "publisher_url": "https://industrialcyber.co",
+        "language": "",
+        "seendate": "20261204T113301Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTZrV1E5SFNJS3N0bGZhTjdPTzlBVXNicVdOUGx1czZEMWY2cWRpY296S2tXSTBLNUM3QWlwMXgtSGRpdmJkOUJZUlNmbzNFbW1rLXFacC01ZkNkbHZNekNad0NUWE9YMXhHaG14MHdDaUF4QWw2NzB0R0x5NGdKdldOWlhrWlZvaFd5TUQ0OFY4V3VaYjRmN0p4Z3FzbENod2IyRDBSdw?oc=5",
+        "domain": "www.helpnetsecurity.com",
+        "publisher": "Help Net Security",
+        "publisher_url": "https://www.helpnetsecurity.com",
+        "language": "",
+        "seendate": "20261204T105623Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS3lGWFVfbjBKSUgwUy1ZS255blVvYkhQeFZzek1jZkxMTWJQMjU0QkNENmxuTERNZ1VRdkVkR3BVdUd1SFFFcERPMElXVG1wbk9NbjJhRlpVekRWWUhHdDM1cEliUWY3azFXa3ZWWExMVnRVX0tVNHBWMkk1RHY4djVtOXN1b0FTTU5UM3RGcVFWdlNnZERTcnFGVk5nSzBBUkpKcDd6ZUdVUEF6REh0SUJQUXlFdG9XWjAxelRTUVplcUhFdVRwNi1EMTZ4Mzk4eDVUNUQtXzBKWDNBeWJ3?oc=5",
+        "domain": "www.wfaa.com",
+        "publisher": "WFAA",
+        "publisher_url": "https://www.wfaa.com",
+        "language": "",
+        "seendate": "20261205T034921Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Texas investigating cyberattack on state environmental agency",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNeEc5LXFSYlljS19YQ3JJcnJ1SjIteXowOEpaV2czYnNFaVgxXzBSS3BRRnNzQmFpbFVVcU1tZjVoQmsyTHJtQ1k2SVF5bjJ1MnBtZUdjdnR4ak1ZdlF4YkQ3bEZfYldzT0NMTXByaw?oc=5",
+        "domain": "therecord.media",
+        "publisher": "The Record from Recorded Future News",
+        "publisher_url": "https://therecord.media",
+        "language": "",
+        "seendate": "20261204T152231Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmo4ZUYzdHVUc2dqM2ZYUE12anUtamFrZnc5WURXNkowQ3l1alVBT3RicW5uYVFDc0M3SWJfYS1sUWE3TEZFb3VzaS1KTTgxU3YydlVlQU5KVlk1MW1fbzcyOFRTcUNqeV93eVlJQlI0S2tfQU5QSGFINjNVTVY4OXdsLXNUQTNhandFbUM0RTBfcWc?oc=5",
+        "domain": "cybermagazine.com",
+        "publisher": "Cyber Magazine",
+        "publisher_url": "https://cybermagazine.com",
+        "language": "",
+        "seendate": "20261205T083000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyber Attack Hits 178 Major Websites: Full List of Affected Organizations",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVkNMRG5vN1dyNnVzaVJINk5FSHV3MWozZXNhMllRZ3FEZzNuUXpwR2hHazVkMDJmRVBNa3BKZjl3ODNpbVAzbmhheVlKaEpmQlRVMXhWUFV1X1JQTGdNeWhRU3dORkRReXNULWpvWmo1Zw?oc=5",
+        "domain": "www.newsweek.com",
+        "publisher": "Newsweek",
+        "publisher_url": "https://www.newsweek.com",
+        "language": "",
+        "seendate": "20261117T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "DoorDash impacted by an AI cyberattack: What to know",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZWjVMV2tzVUlfSGJzeHZrbkVROFJxZVM5dmlkTWZiZXgxQmpmeUV6aGlPMWdhVWluWEtUNkFCa1AzTUtRU0xmMjRzME5zTGg2d2hDdmh1UE8xbFNSOVVlazBGTHBOcl9aaDhJdUhZYVYzWkhTQXBSNnhIYzd5SmfSAYQBQVVfeXFMUHJ0cXR4R0xNRU1oY3ctWkMtOG1ud0c1OF9oMVR1M2pXRUcyTTBHdXRzcVBfR0VGZmFBNTl1YmpIQl9sOUkxS3JOdURPZlpIRjhieVVidThoMU9wOTEtTWdfaDQ5c0JzanJwQ0d6Y0Z6MjNORFNwU2x0aFRhb1NGZlpjWjJM?oc=5",
+        "domain": "fox8.com",
+        "publisher": "FOX 8 News",
+        "publisher_url": "https://fox8.com",
+        "language": "",
+        "seendate": "20261204T020417Z",
         "source": "GoogleNews"
       },
       {
@@ -507,38 +527,28 @@
         "language": "",
         "seendate": "20261204T010848Z",
         "source": "GoogleNews"
-      },
-      {
-        "title": "Cyber Attack Hits 178 Major Websites: Full List of Affected Organizations",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVkNMRG5vN1dyNnVzaVJINk5FSHV3MWozZXNhMllRZ3FEZzNuUXpwR2hHazVkMDJmRVBNa3BKZjl3ODNpbVAzbmhheVlKaEpmQlRVMXhWUFV1X1JQTGdNeWhRU3dORkRReXNULWpvWmo1Zw?oc=5",
-        "domain": "www.newsweek.com",
-        "publisher": "Newsweek",
-        "publisher_url": "https://www.newsweek.com",
-        "language": "",
-        "seendate": "20261117T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Czechia suspends government portals, digital ID service after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52VTlXeDBRN3VHSkxuaHBPNjdIT3M0UjlTWWpvczNZaW50aWhzN1FvQTFrdGdnNk5jb2xwaVNUSDlZczVjdXlvMXNfbVdyZjRMLU5tX092Rkd0OHFScF9CdW9lclJxQ2s5Y2c?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261130T133045Z",
-        "source": "GoogleNews"
       }
     ]
   },
   "events": [
     {
-      "title": "Carmel Catholic High School in Mundelein, Illinois, cancels classes Monday after cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1Roa3puNDh4RVhJODU3SkUybHE4eERHZkFOQ29pUGo2ZkxYcHZIbUJDbFlUemUxTUhsSTUtYVJONER6bDR2M2hfbzl3TWNDWkU4MVRIUC1mWDJOcmlpTkoydmV5eXdGMGY2WW5ZeWluUzZheU16NmhEVW1TUmh3dUtTb09QbUEtaW5PbFE0T2xjdw?oc=5",
-      "domain": "www.cbsnews.com",
-      "publisher": "CBS News",
-      "publisher_url": "https://www.cbsnews.com",
+      "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
+      "domain": "www.bloomberg.com",
+      "publisher": "Bloomberg",
+      "publisher_url": "https://www.bloomberg.com",
       "language": "",
-      "seendate": "20261205T234100Z",
+      "seendate": "20261206T121519Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "LG Energy Solution shuts down global IT systems after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FUUY2QV9mZUQwM01IZDE2Yl9RTi14RzFnVTI2TFh4NTExMlRFRkhKR3RjbHR0MjhpVGtha1F2c0lpcHpRMWZ6eEVmYWN0YnFvY3Q5c0Q5Zw?oc=5",
+      "domain": "www.koreaherald.com",
+      "publisher": "The Korea Herald",
+      "publisher_url": "https://www.koreaherald.com",
+      "language": "",
+      "seendate": "20261206T103047Z",
       "source": "GoogleNews"
     },
     {
@@ -552,13 +562,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
-      "domain": "www.npr.org",
-      "publisher": "NPR",
-      "publisher_url": "https://www.npr.org",
+      "title": "College Board experiences cyberattack affecting CSS, Vanderbilt to use alternatives for financial aid",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHZSc2JpNDZwalhGVWdUUmVrdTBFQi1iLTd3czZxR3piaW9KTmROM050elYxS19EN3VNN3paMHgzUkc0RGtkajZNenBnNGVnYXlka1BZTFkyRzhVVFVqWnJ4d0YwRjdRV04xVmZ4S2wwSG1QNzUxa0xRS2QtQ21fRFpwZXRRcnNNT1l3SGp3RWYwMUE2cFNvTXZ2OV9qbEc5YVZzRnRXbl9SN3ZtT2RXMy0wNWpKR2lRSnNURnkzX1pNS1ZFU0twSEVCQXNvdWZUbVotTmdfdXBNUQ?oc=5",
+      "domain": "vanderbilthustler.com",
+      "publisher": "The Vanderbilt Hustler",
+      "publisher_url": "https://vanderbilthustler.com",
       "language": "",
-      "seendate": "20261201T062151Z",
+      "seendate": "20261206T175140Z",
       "source": "GoogleNews"
     },
     {
@@ -572,23 +582,53 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTEydEVZazFIOTlVb3lXdi1nX1hkT1lNWVUybm5kNk00VUJSYXB4MThHZy04NWlHNE4yYnFUc1NQTTVYbmRReXAtanJRTlp2eHR4MGxhSThaY0E5VWFjTmdZc1JlelA1UF9KLWxibDdsUFAyYVFIZEVuNEZ2SVI1YXpDTVZ0c1RCejBiUjZGX3JxSWdSNzBMSWROSFY1cTZqRTFUX0ZfbW8xWlIySm8zbDYxekJGSFk?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5",
+      "domain": "www.npr.org",
+      "publisher": "NPR",
+      "publisher_url": "https://www.npr.org",
       "language": "",
-      "seendate": "20261203T113537Z",
+      "seendate": "20261201T062151Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Greece takes tax portal offline after cyberattack on government systems",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2Nab0JWNUVEdTk1OEpBY04xdU55S2dvSjZRUTRLS2c1eUJjM3R1T3BXMjBCYk5yd3ViOUZ6ZGZ4ZkhrUHQ4RXpKc09kUUdzdmdHSC1PcDU4czhpZ0RxckdPTm9xMTRPVXRyd1hUV3M3cHVQVVA2MmZsT09qZTQtekNpUDRiVjBmOXpJZ21ITU5JaHpvZThSNDYzbUJXZXo0NjduR3NFRTlmVnB5VjU1RmdWU0U4VlRCcHpYRmhGQWlOd9IBxwFBVV95cUxQZld4QkFBcjMwSnc5d3pTc1hiblE1OVgzRklRU2QzbjY4SU5MemxCYnc1a19UWllxc0xLRnltMDVnNkVKd21Kck00Nm1OcDlNbFFWQnBlNDY1bkYtODR6TU45Y05LcWxDWGYtT09WX2xacmQ0eGlXUjFXNTFfZ3FCTHBNY09QZEh6QWZRaFc0NF9VelZRU19vMTEwU1V1Y1AzTWhTblk0Sk03LUZ3ZGJRNlVidkxLUTNzUlZEc0F3TUFibi1iekFn?oc=5",
-      "domain": "securityaffairs.com",
-      "publisher": "Security Affairs",
-      "publisher_url": "https://securityaffairs.com",
+      "title": "Carmel Catholic High School in Mundelein, Illinois, cancels classes Monday after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1Roa3puNDh4RVhJODU3SkUybHE4eERHZkFOQ29pUGo2ZkxYcHZIbUJDbFlUemUxTUhsSTUtYVJONER6bDR2M2hfbzl3TWNDWkU4MVRIUC1mWDJOcmlpTkoydmV5eXdGMGY2WW5ZeWluUzZheU16NmhEVW1TUmh3dUtTb09QbUEtaW5PbFE0T2xjdw?oc=5",
+      "domain": "www.cbsnews.com",
+      "publisher": "CBS News",
+      "publisher_url": "https://www.cbsnews.com",
       "language": "",
-      "seendate": "20261206T062230Z",
+      "seendate": "20261205T234100Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRExQRkhRSWNDeXY2d19td1ZrYVhEMnFMMHJDNHpGUlFGSFlrSzU2aGJjMW40bkswSXV0UnpvMFhVSk8wN3RZOU82NUxXRWJzaFVDQ3lQXzZsOWMzdkxfZ1psOHVMRkdWQTZONEpTNVhlZ0VkVm96cDVkaDQwU20zNV91ek40VWdqQkx6dUFUNlpxZGZIQjIwWXhZQmNiU0FXQTBqLW4tQV9jV2hQ?oc=5",
+      "domain": "www.bleepingcomputer.com",
+      "publisher": "BleepingComputer",
+      "publisher_url": "https://www.bleepingcomputer.com",
+      "language": "",
+      "seendate": "20261206T183649Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Foxconn confirms cyberattack following threat actor breach claim",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGpfSF9QRTd0QUVJSjF4MnVKMG9zSkxnWnZWcU5vT3AwZEYtNjkyUFY0ZU9iQWVxWkFjTWpXNFFqdDFIVXA2SlZCMTdzc1lrbzNVUFlLLWJYdE82aU43NU5zOWlvdkxjQk9WaEVPbjRaQ0d6cnBXcUxFS3hZUWVETFRiazlmbVlySlpfR3hHVy1VRllFZmVZ?oc=5",
+      "domain": "www.cybersecuritydive.com",
+      "publisher": "Cybersecurity Dive",
+      "publisher_url": "https://www.cybersecuritydive.com",
+      "language": "",
+      "seendate": "20261203T160044Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Cobalt Introduces AI-Driven Continuous Pentesting to Reduce Vulnerability Exposure Windows",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmFoc2VZdFFadmFCVFJCN2NNV3FGejk2TXpZYXlJR0RQemJKelBmLTZUYkpCNFhtZzlWYVVEN3VrTF95VzRPUHFYamhaRkR6bVJHNUNQRmFkMVBrTUlSNEhfbkdHLVl1cmtERW1SWUZZRDI2MVc2NG04LXJWbEhiUWl3ckdIU2hpbWg5aTVZOFZWUEtHUFYwdk9EYVFMRUtCU0hoYmdLam1jNTl4a3ZsUElQdEdJelVfVE9tWjNKT1p0RW14aVREdjFB?oc=5",
+      "domain": "www.cybersecurity-insiders.com",
+      "publisher": "Cybersecurity Insiders",
+      "publisher_url": "https://www.cybersecurity-insiders.com",
+      "language": "",
+      "seendate": "20261206T163046Z",
       "source": "GoogleNews"
     },
     {
@@ -622,36 +662,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Cook County cyberattack news update: Odyssey system to be restored as Cook County court online portal remains offline",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMndXZENqMFhmWUdrRzgwcU44R1hlemozSzRsUzV6Y2o1OFEweUYzRmRMNjEyY21yMTlCTkVVVHRDdjNyUmJVdlpIQmltcEE4RlNBNTBLNWphVTc5aFVIaDZZbGFjTW1SbmN6b2FOTlVEZTJJNV9wMTRkMzh0R0E1czlOQ0JPaVBFV1ROMF9FN3VKM3ZhQkhsZTNRQ2dNb05NcWNTUlRmTzZJLU9VZ0NrbEczeDJ6VnBnZko0RXlYZlVmZEhuUFU3UVA4NDdfYU3SAdQBQVVfeXFMTmJ1WERjX1pQamN0eHViNDBTN08wRkxsaWo3WVN3blFWMmdNcGhfdUdNSTluWGlWUFNBa2hjNUFoLVEzQTFBemRfMFNTeHRJSnRGclhrLWZGblR5SkluQTQtWHROUEJwbmdqblMtUURCSTMxQ25CbVlVTkpQZTlZT0ZfMUM3T2xTd2RMb1M2RGZ4Zmd4a2pXd21DWFZSMzZOUl9CenVwUzRaR3dVVFJ3Y0FvVGN3b19zWEhTREhIaXB6dWpyeWRBazhMb3hKQzBWXzhyRVQ?oc=5",
-      "domain": "abc7chicago.com",
-      "publisher": "ABC7 Chicago",
-      "publisher_url": "https://abc7chicago.com",
-      "language": "",
-      "seendate": "20261205T141725Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Foxconn confirms cyberattack following threat actor breach claim",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGpfSF9QRTd0QUVJSjF4MnVKMG9zSkxnWnZWcU5vT3AwZEYtNjkyUFY0ZU9iQWVxWkFjTWpXNFFqdDFIVXA2SlZCMTdzc1lrbzNVUFlLLWJYdE82aU43NU5zOWlvdkxjQk9WaEVPbjRaQ0d6cnBXcUxFS3hZUWVETFRiazlmbVlySlpfR3hHVy1VRllFZmVZ?oc=5",
-      "domain": "www.cybersecuritydive.com",
-      "publisher": "Cybersecurity Dive",
-      "publisher_url": "https://www.cybersecuritydive.com",
-      "language": "",
-      "seendate": "20261203T160044Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Carmel High School cancels classes Monday amid cyberattack probe",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGdiM25hSXhpNzdDdHN0by1pRVNqQ3B6bHVRdWVSNkFacVFzZW5Xd1cxYkN0ZTZWanBZc1pQamltczhQOXdwVHhaUElqNElmT2pST19HVkhQcG12SVZmaUc2X08tRnA0LWI0ZVptQ1BJMXRHblBNTnp5c1RnNmdDTGtobkpJV3FFZ2pGNHp0X3BVUTlIak5HeVFxdnM0ZXNhNzdMaWJrT0xHNTQ?oc=5",
-      "domain": "www.chicagotribune.com",
-      "publisher": "Chicago Tribune",
-      "publisher_url": "https://www.chicagotribune.com",
-      "language": "",
-      "seendate": "20261205T195304Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5",
       "domain": "therecord.media",
@@ -662,23 +672,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
-      "domain": "www.anthropic.com",
-      "publisher": "Anthropic",
-      "publisher_url": "https://www.anthropic.com",
+      "title": "Cyberattack Impacting Cook County Court System Was ‘Ransomware Issue,’ Clerk Says",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmxvUnBHLXRia3ozWDlRQmVYdzFiMVlNRnFpRXdkb2pGTkY1N09CcFBWXzhVQjdHQWZaM0pvdUNDY2pqTnlWWnB0czhJWUlsbG1XWTBQdHVwdHJ6ZVAybHhudm40WWRDbEM3OTZYNmc0dExRR2ZONmNoRzVQMy1EQVUtWXF0cy1DaElIemdUdkVFdUJ5TWhrTk84T2V4N3VvajdOVTlpbzBkdldxam42Tw?oc=5",
+      "domain": "news.wttw.com",
+      "publisher": "WTTW News",
+      "publisher_url": "https://news.wttw.com",
       "language": "",
-      "seendate": "20261130T172246Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Greek authorities investigate cyberattack on government information systems",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZk9MU2NFUXdGWTFBWF9YY2lMTmpBLW9oU2w3dG1PTGtBRFp4SUo1eUlSQk1zTWhiU1Q1aG9NVER0M3ZQWUg0bUczLW9yaVBsWUctVGc2T29MdktlVFljS09sbEVGRWVYc2JWZDNpNVhMRms3ZU9BaVZEWE43LXo0VGVGSVJfcll3ekliQXVkellnaVh1b0JDdUx3eWptUU5remlqQUMwaDU4RXN0Z2VuUUVpSk9LUQ?oc=5",
-      "domain": "www.aa.com.tr",
-      "publisher": "Anadolu Ajansı",
-      "publisher_url": "https://www.aa.com.tr",
-      "language": "",
-      "seendate": "20261205T165155Z",
+      "seendate": "20261202T004900Z",
       "source": "GoogleNews"
     }
   ],
