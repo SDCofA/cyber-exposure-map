@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-11T15:52:29.084384+00:00",
+    "generated": "2026-12-12T09:56:53.083132+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,61 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "36"
+      "value": "37"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Critical NemesIIS vulnerability in IIS and ASP.NET: What you need to know",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2hPX1cwVWhNUGpqdDJjMWxsSHlhTmpfT2JEZ3QzVTNaRjM2NVo3X2RJMmhQUFZkaTFJZGU1Sk1jSFRoNEJucGNZQXBQTkprNko3UzlCTkxXcTNzXzhDQl96SEpWRjhHQ2F5OFlDWEw0aG5rcHVkSG1PME5zaHBrSzN5VlA4WlJ1MVpzWkFocmVNX0lZTHlaNUZvbXhJS1BMeHpkMllMSjRHTlktQldF?oc=5",
+        "domain": "www.acronis.com",
+        "publisher": "Acronis",
+        "publisher_url": "https://www.acronis.com",
+        "language": "",
+        "seendate": "20261212T012547Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Microsoft discloses another vulnerability in widely used besieged system",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
+        "language": "",
+        "seendate": "20261211T171112Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Maryland issues state of emergency for unemployment cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmc5M0Z3TDUwZm9zc2xhZjV1ZGZrQ1F1SUhMc1dBWFN1UjhVZlduX3BzbTR1WWNjcmtIRG9MTjI3cUxLcFVpVWdRbjZOakhIVkU1cUpMc3FlWks1QlJMWjEyd2kzS1NIUVpJcW5jMUpIb3ZTM0tjOFhuNFJZZmxEYTM4bHA1dnhSUU53R2l6NjRJTzFzWjFQeXZmbnU2Q2s?oc=5",
+        "domain": "www.wbaltv.com",
+        "publisher": "WBAL-TV",
+        "publisher_url": "https://www.wbaltv.com",
+        "language": "",
+        "seendate": "20261212T041100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
+        "domain": "unit42.paloaltonetworks.com",
+        "publisher": "Unit 42",
+        "publisher_url": "https://unit42.paloaltonetworks.com",
+        "language": "",
+        "seendate": "20261211T184640Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVo1MGp2aXRMUDFWdDVORUhhZkFvS29yRE1xN2c0TV9SN0U0dkNReU5CaFlraDdDOGMxb3VYOENtcVlxWlRzOU5LUnI1dHlRQVZ5ank1RFAxWDMyY3hWMmg3YTNLa2lhNGlud09TT2J4TG9HN25fQndqREZEUFM1NjlGSzNtZ2dTUTVKSmtQcUlqTFl4T2JDUmYtSHphOG9Rc3c?oc=5",
+        "domain": "www.nytimes.com",
+        "publisher": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "language": "",
+        "seendate": "20261211T195348Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5",
@@ -39,83 +89,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "Alaska state government payment system taken down amid multi-state cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejlHTWlXdDZoaDdFOU1DS2V0NGNrc0lTU0R2U1Z3V0JvUWprYm4tMk1HQ3BMaXF0SFMyUXFVd3IzaDN6ZHFxZEt6Y082SDJ5b2x1SzdtRl80a1l1LWJIeHphc3NBZHdRQmVNS0RORVUzQjR1Z05XaXBkREZwTWh2TU00bFFLU0lfWG4wYzBvYXlsN2hfMmVrX25KcC1IdkdiUkdCZ0lKczE2RnZrbVRkdU05U3lEZw?oc=5",
+        "domain": "alaskabeacon.com",
+        "publisher": "Alaska Beacon",
+        "publisher_url": "https://alaskabeacon.com",
         "language": "",
-        "seendate": "20261211T141422Z",
+        "seendate": "20261212T001824Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Microsoft Releases Update to Address CVE-2026-105519",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHdXVhUEl6S1IwLVNtWDhVcHNDWkJzUURBa1EyS2o0MXFETGZobDhtS1A0VDVMaFY5MWZXSzlPM2g4dFFoc3hNa1VkUDNfS19yVHdDNTNLMnhGMkNES1Jsaktobzc4OWxJZU1BRVFvdHI0dE0?oc=5",
-        "domain": "blog.talosintelligence.com",
-        "publisher": "Cisco Talos Blog",
-        "publisher_url": "https://blog.talosintelligence.com",
+        "title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWkwRHhYQ3FlNHlQZkR2YUlfVHlhU1J6MVhKQVZpSGRLUTFOdnBSc3VVYnYzVTJaWms2eUtUQlF3N2JCRzFURHV4T3hseXVtZ2JSOWxjRmx6a05YN0ppSTNTS245TExzU01vajdhVUxuZDA0NGItLS1YbWduaGxNSFlyeHFKZU4teWNUdEt3V2RLeFF4SlFIUEI2Q1NfM1huWElrSzZKZ05lMWVYdXZHRmZNRVo4WHVIRkYtcjVfMzc?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
         "language": "",
-        "seendate": "20261211T013341Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDdtNWQ1V19TWFRrUHFHa2ZmX3FaOUJfUHFVRXEwckU4T2lRUXByUnExaUxVSHZndXVhdVR3UHdZQnBJWUdWQWFDTmVBeEVrOC1tUlhpbnR5SmVJcGtVMVZGcExORy10OHpGbm5SLUxaMC1ac28tZUlENnJvUEUtQURqU1N4S3A3LXk4U29WTQ?oc=5",
-        "domain": "www.helpnetsecurity.com",
-        "publisher": "Help Net Security",
-        "publisher_url": "https://www.helpnetsecurity.com",
-        "language": "",
-        "seendate": "20261211T103049Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldOTFVaOURoeXVyNUhLeUVRaGdzRk9la0plZFN1WWFueFZ6V2pMeFJEWElGanNRRi1wc3Y5MU8wUUo3dTJJQzdiTFJXN2FDYlgySFlZaVR2U1JNNGV4amNDQ09aRUJETWVNcGxFM1hSVTlzWE9PMThZcTFPRGZkWVdJZw?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
-        "language": "",
-        "seendate": "20261211T050300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
-        "domain": "unit42.paloaltonetworks.com",
-        "publisher": "Unit 42",
-        "publisher_url": "https://unit42.paloaltonetworks.com",
-        "language": "",
-        "seendate": "20261210T182915Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
-        "domain": "arstechnica.com",
-        "publisher": "Ars Technica",
-        "publisher_url": "https://arstechnica.com",
-        "language": "",
-        "seendate": "20261210T210253Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFM4U2xQQU1NOURrZW13THVULUhUSUE5T0xzNmFTU0h3SnZqdEVtbkFRYnVJaFh1a2xGWWhnSG5mTWJGbTdsWHhRVkR1R0ZGQzZtQjhNLXM4Ti15aTlZLXJtbkN3aTgtZWsxcUdSRTRuQzZnWjRMbFFra3pIQTRFVy00VnV6SEtOVUhKY19QS1FLQUQtSEFNSWZ0UDkyb0N6dnpGYU94VEw4eVV0U3J5RA?oc=5",
-        "domain": "www.acronis.com",
-        "publisher": "Acronis",
-        "publisher_url": "https://www.acronis.com",
-        "language": "",
-        "seendate": "20261211T004218Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYmJhRFJ2aERCYzRweUZfeXZ2U1FIdG5Rc1duaHBzWXpPV0lnTXhUZXhxMHVqSHUxakFMYkJVaEUzeXdCRHQ5TUJBUnd5MVU4WXJnMU1NaFdQdExrd2VPbjcyWHNGX1lnR3ZFQ2lodTJ1VWNNVmFFc0FzSEFSZ3BZYkZPVTFsWHVKb1pv0gGQAUFVX3lxTFBxZjRuOHJLUW9wYXU1ekxqYndLOFJicFd1UmZTdW9nZXpLSGtOU2NwaVk1VXc1ZkhiLVRlS1RNWl9WdVpYbHhfb0gtWWZmVDE4RjlIZUpQWk9Gb0JQUHFZTTJPdTRPYXJCUl9jTVZwTGtiZ0pxM1J5aXROMHBobThraVRIang0VkszZ1ppRnY3OA?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261211T121528Z",
+        "seendate": "20261212T030000Z",
         "source": "GoogleNews"
       },
       {
@@ -129,53 +119,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "CVE-2026-142748: ASP.NET Remote Code Execution Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BiRVQxb2xKSElBMHdnQjBoRVZmZ1FUbnJLS1lTaXFIUVlDcl9GYjBsbnJvTXkyU2g4QnFXTVZ1Z3dTb3lLbG9kTW1vYndaMWtSc2dXZGYxSG1WVkdVaF9yQk83akNEVldEY05rVkpER0ViSHdiZnFpNWFBU1hBWERrcFFRVkhXcVVMY2hUY1dXNUFuTjRjVA?oc=5",
-        "domain": "www.wiz.io",
-        "publisher": "wiz.io",
-        "publisher_url": "https://www.wiz.io",
+        "title": "Woolworths Shelves Thin Out as Stores Feel Cyberattack Effects",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlRvN3c4a0tkSkZoY0JCbUtTYVRxRmNnWmRlWE42Z2l2UWxUTlNpb204WVVibTRtRnJYcHJ2cGdGeXU1VThIazliQkxmU3JIWUEtQ2pwMG9UVEp6aU5sb015WHhCY3lVRzZrY0xKeWNYb1pkZ2Z5MjNhNy05Q3RORS1heEJ4dmZKM1R2aWVLMEgyQjRKQnJsN3Z5N2F5cDZpOTF3dUpOa0hIRXY1LTZXeWlSaw?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg",
+        "publisher_url": "https://www.bloomberg.com",
         "language": "",
-        "seendate": "20261209T115505Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YREtGTl9rYlFTbWJ3OHdVLWxTa0ZncG5ZWFFFNC1HMXhFT1FGeGJmNC1DUFE0c2l5eFkzRW9DQm5uTEpNRnA3QjNsYUtXTmdQR2tTUTJHcFc3NW5lM05id2oyRUF4VXJyaXFQQjIweE9Kdw?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261211T113940Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1BnNlozWVJ4am1mU28tdHg4T000Rk16eGFOd1NFWjdRMXZLaFAyQTVScF9QNENJdjlaSUFwenlFNXYwS2RIdFg3cXBmbkQ4WFdsQjNYMEFfeFd0Mm9XeGV6Y0VUUzNWWkpZU3l1cnRGRV9RNFM4aE0zcTEtTHNSNnhuTms2X3MzMVNXUkRxZUpfcFhJTzJTZkxQX1NwSVBnOTl2NEhZMy04SGM1aHNURUNzUkRtUDNqeDI2VXlUSXlhZkVydHlJZ0VkdHZid0VzclE?oc=5",
-        "domain": "www.rapid7.com",
-        "publisher": "Rapid7",
-        "publisher_url": "https://www.rapid7.com",
-        "language": "",
-        "seendate": "20261209T110343Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft NemesIIS Attacks Underway—Security Experts Urge Immediate Updates",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUJIZDNYaUY0SkV3Z0dyakdkcndaUkhFYWxPWGg0UjdFdjhhRmhvNm9rUEdaTEN4ZGhiRGMwUkJiLUdCSDRVZnN1MF93RmFJMHN6Z2VNQmVmUlBjTFY2R2dKLTNBM0hvcGl2NmpPMWlmSUxCUEU5dGFHcXc5NkpnZGplRi05dzYxRWRQYjhoZ2l2RTF6MlJPdEZ6T2RGdW9oNnA1NVF5Z28zMFUxNFF0SkJEaGhzYXAtY2NFVkN3?oc=5",
-        "domain": "www.forbes.com",
-        "publisher": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "language": "",
-        "seendate": "20261211T134000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "South Portland targeted by cybercriminal group in attempted ransomware attack",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUZPaTQwYUZJMGltRkQwWjN4RkJIa0cyVm1pLTVrenpFM2dIYklCZHdqemNPeHdURE9PMkVPcDZ1RTRQTlE5eVhtSUg4cDVvNGJDMTlWajFRZ1ZZY1R1ZWFRMVZkOWNrVVd4X1dBTHViUFV0YTUyNDNmdnFEc01ZT0J2cy1wZ3NtQm1LVFloa1U5cmVqaVZyOWFxdnNHMHpTb0hkcktLSWZndzBsNXp4T1dHMlJlNlRma0lncDgzWHBzWUpGNFplZlpJcU9oc2JiZjJDYjhrTVkwdWxQZ3NEMWFMRnZpQQ?oc=5",
-        "domain": "wgme.com",
-        "publisher": "WGME",
-        "publisher_url": "https://wgme.com",
-        "language": "",
-        "seendate": "20261211T135016Z",
+        "seendate": "20261212T035600Z",
         "source": "GoogleNews"
       },
       {
@@ -189,173 +139,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
-        "domain": "www.cybersecuritydive.com",
-        "publisher": "Cybersecurity Dive",
-        "publisher_url": "https://www.cybersecuritydive.com",
+        "title": "CVE-2026-142748: ASP.NET Remote Code Execution Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BiRVQxb2xKSElBMHdnQjBoRVZmZ1FUbnJLS1lTaXFIUVlDcl9GYjBsbnJvTXkyU2g4QnFXTVZ1Z3dTb3lLbG9kTW1vYndaMWtSc2dXZGYxSG1WVkdVaF9yQk83akNEVldEY05rVkpER0ViSHdiZnFpNWFBU1hBWERrcFFRVkhXcVVMY2hUY1dXNUFuTjRjVA?oc=5",
+        "domain": "www.wiz.io",
+        "publisher": "wiz.io",
+        "publisher_url": "https://www.wiz.io",
         "language": "",
-        "seendate": "20261209T165934Z",
+        "seendate": "20261209T115505Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
         "language": "",
-        "seendate": "20261211T133104Z",
+        "seendate": "20261212T030600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1JGT1pnTU5DVkxaVHFhR3B5WUk1bTBZNVNUaS1uSTJGMHBad0lUV2k5UG4yYWtqeVpyNmlFaE00R0JfWi1nM0dqSHl2UWRNMWo1dHRLUXJKbXp6dHdyZmdPV3pQQ0kyNVlJRnpWYmt2MWtzTTAza0pDMExqTnR0T3c3cEFJcDVCa0JTV25jeTZrUzRCdkI3Y2pNONIBoAFBVV95cUxOYWIxX3AxRHBoSEFkdmJZR3BkTXJtWEtDTk13OEJhQ1pYak9LRHZGYkZhY1F1RzhVQTRxcW0wbUhrRmxRS2ZSd3ROV0JKc2xSTDlIUmt2dFVpSm92N0V4ZE0zSTcxX0lLRGRoeGMxY0lnWFNCLU1WY2dUMlRnMHJhMWRtUktzcjNlUHNJcWljR3R5dUxNSWRJS1NlTzFZeXlo?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
+        "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5",
+        "domain": "apnews.com",
+        "publisher": "AP News",
+        "publisher_url": "https://apnews.com",
         "language": "",
-        "seendate": "20261211T104205Z",
+        "seendate": "20261211T185700Z",
         "source": "GoogleNews"
       },
       {
-        "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ4TUpXUDMzX3JxYnhsN3RSbDRlYTh6bkx2YnVUMUFjYUNlYmtTOGktUmxrNFlyVk9QTXJWN3laQi1iOEpSVDZqS3JSeXd4UEZRa2I5LXhldEJ2d1BGSmJSU0lwQmowcFMyOHl0RkdjaFJSRDgwNXItX1c3MjBHUkRCY0pIbXNKMDdFZmF30gGTAUFVX3lxTE1MSmZLdHR0ejBGYWlUUC1HM1Uza0tTUGFEWTdlemp3bG1lMXVqYXhIcnlpdmxwSkliS2l5SXR6aDhlTmVHX2dFQW9NcXRXT2dXUUx0cEtZQ1hzbURZNUxHYUhRMG9fbUlubnBkX252R1FwNzROdVNyVmxwT3RrWndnTU1CWWpqUlBGNVduVEZzMVl0TQ?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261211T133250Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNzN4eTh3VDdJbU5WanRUX0F4UE1hZzB2TW9NZjBDanR2VUg2Q24wTVo1M1FFOEFIdEV1MWJJWWh0TmxwbEhoYk04TWd5NFhESmo2SzJLZ01GMTZQUG4waF9KYzJJZXZnc0VWSENnRVVNSWFCdHdEeFN2alJDdw?oc=5",
+        "title": "Microsoft Releases Update to Address CVE-2026-105519",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHdXVhUEl6S1IwLVNtWDhVcHNDWkJzUURBa1EyS2o0MXFETGZobDhtS1A0VDVMaFY5MWZXSzlPM2g4dFFoc3hNa1VkUDNfS19yVHdDNTNLMnhGMkNES1Jsaktobzc4OWxJZU1BRVFvdHI0dE0?oc=5",
         "domain": "blog.talosintelligence.com",
         "publisher": "Cisco Talos Blog",
         "publisher_url": "https://blog.talosintelligence.com",
         "language": "",
-        "seendate": "20261210T002356Z",
+        "seendate": "20261211T013341Z",
         "source": "GoogleNews"
       },
       {
-        "title": "112 New Jersey residents had personal info compromised in cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjFzVFJVbjN3Wmg1VFdrOUo2QXYxX295bDVOVXVIMzNCVTNVY3ctSEdnODZkY0E1V2RtbWhJN295QUxLbDNBVjAycFp2c2F2eHFEU1lRN2RZUHA0Xy03NFJmSGxIM01FZU1fdkZ6a0R6VDE4TGNNMXhiQ3laQ2hhaW1TR2xYZHRFOWhuczFEM3ZSU1pSel95NE9GWkpWZ2s?oc=5",
-        "domain": "6abc.com",
-        "publisher": "6abc Philadelphia",
-        "publisher_url": "https://6abc.com",
+        "title": "Exploited Vulnerability Forces Microsoft to Release ‘Emergency Update.’ Here’s What’s at Stake",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDNwQ2doT3NsUl9SSktpTDZVaExuSU1HNjJ0MDZkSU8xY2o4WU5wcFFmNXpLLTV1aHVEWVV3MUhldlhYWEV4NVNOOUFhTHZ0SzZkbjA2S0hhNk1hUTlKQXRqZVZMN0tfTXJuUEVuLVZ5T3paclZRNzVuem1JRy1HRFdUUmQ2SjA0dGNGc2FqTlcwQzYwSnNWS1RYUHR6NXpRZ1RKZ2hnV25IS0VQbEZjNkZZYTBidW5aRXk5elV5NlhrQm5xYkRUQ01NUQ?oc=5",
+        "domain": "www.inc.com",
+        "publisher": "Inc.com",
+        "publisher_url": "https://www.inc.com",
         "language": "",
-        "seendate": "20261211T020725Z",
+        "seendate": "20261211T193838Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Unemployment insurance websites down in several states after suspected cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
-        "domain": "www.nbcnews.com",
-        "publisher": "NBC News",
-        "publisher_url": "https://www.nbcnews.com",
+        "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261210T152919Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3BJOUs0QjZVeHRKemU1QnRPbk5iaWVRQ0ZBVlJ5Q0p1N09yZzJMcFNHbzBLS0VfR1FJZ3R3OHVvdjNMNkc2eUZPRzdWS190UUxNTWQxck1GV1g5MTFyRWVkM1BxbDlaMTVKWmMzaWRBdS1CcnNmNHFvVVRkRlphNTlWVkkwbGEwalZB?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "language": "",
-        "seendate": "20261210T142800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Maryland's unemployment portal goes offline in nationwide cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONk9ZaHJEMDVBV2xEbHhUSWNqOUhYZlVBZXZQUUc5YXJ1ZlFtUmM2Ukk1NjhVVjNBRmJ3MjViQWozREpBa3BfQTRicTJsWDVVM3ViVHFoUnFCN2xGbzMtTXc5MzNMamQ2bW1iT1hXOWZydHBndVJuaVpnZUh6NGNTTVQxdlE4VUJmQlRlbjMzRFFlZF8tYmQ5QVdJVQ?oc=5",
-        "domain": "www.wbaltv.com",
-        "publisher": "WBAL-TV",
-        "publisher_url": "https://www.wbaltv.com",
-        "language": "",
-        "seendate": "20261211T000900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261209T190508Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "401(k) cyberattack locks millions out of Principal Financial accounts",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakhmTmtkNUZYem1qLVYxdE03SnpNQzdtOUJCMUNfbG9EVll3WjhpeC1GTXBnalJjcWpieVplc1JBZkQtOU9KNUptYUhsanU2Zlg5WXV2V3JWZzB6SER5QjNVcnJqR052azhnZ2NWMG03UTBhSUtRSzF1X1F1NjlnR2FabHo2M19DcWE5RnlGUDBpT0FaUGtHZC1fcjV5ckFuU3pUZVduamVaWTdYamp2TnlKTE1XSEtzS2hIdnJ0ZzNfOTk3UjNKTTdSUEtTdw?oc=5",
-        "domain": "www.insurancebusinessmag.com",
-        "publisher": "Insurance Business",
-        "publisher_url": "https://www.insurancebusinessmag.com",
-        "language": "",
-        "seendate": "20261211T142926Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft .NET Framework vulnerability (CVE-2026-142748) dubbed ‘NemesIIS’ disclosed",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnF1dGJwMmVSaHp0eGJXUmF5Q0Q5alpma2VCV2FxaURTRHFtOFVJejloNWt5aUVhTjdIbzVTN2Z4Rm51OXc1SjFEU0VSb1Y4LXVoM0p3bXlHaUtmb2pzV2M3SVVMZmNicFpkd0Q1OVNPQWp6VlZfNXl3ZlRJUWVCTW0yWkRVMEJycGp4eA?oc=5",
-        "domain": "www.sophos.com",
-        "publisher": "Sophos",
-        "publisher_url": "https://www.sophos.com",
-        "language": "",
-        "seendate": "20261209T073521Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQzNFMXNrZFZSN2NuMVUzR3dVU0RHZ2V0R1IzOElCNEpGUE83c3ZJSVAydFF6ckZwRnFuUXVPUFNhX3hIWGFaQzdUeVlLUEJ4Y3MtRUF6ZVF0WldvQjU0THRwcktBVWZpVVU1YUpFUFVPNGhvZGRtX0NnWjE1Z1c4RWViZE12RFptQWNnS3ltazZXeFM2?oc=5",
-        "domain": "www.akamai.com",
-        "publisher": "Akamai",
-        "publisher_url": "https://www.akamai.com",
-        "language": "",
-        "seendate": "20261208T212844Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical NemesIIS vulnerability in IIS and ASP.NET: What you need to know",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2hPX1cwVWhNUGpqdDJjMWxsSHlhTmpfT2JEZ3QzVTNaRjM2NVo3X2RJMmhQUFZkaTFJZGU1Sk1jSFRoNEJucGNZQXBQTkprNko3UzlCTkxXcTNzXzhDQl96SEpWRjhHQ2F5OFlDWEw0aG5rcHVkSG1PME5zaHBrSzN5VlA4WlJ1MVpzWkFocmVNX0lZTHlaNUZvbXhJS1BMeHpkMllMSjRHTlktQldF?oc=5",
-        "domain": "www.acronis.com",
-        "publisher": "Acronis",
-        "publisher_url": "https://www.acronis.com",
-        "language": "",
-        "seendate": "20261209T230419Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261209T114147Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "MAJOR CYBERATTACK: A hacker says he got into immigration systems in six countries and exposed passport details of world leaders and celebrities.",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUhNVEdoWHpPX3FVdEE2WVAza2pRZWFjQkhOdi04aFp1NGExMHF3R3hLWEFzS3RfYXQ1RlRQNTRaZERMcE5waFo5TGtyOUJtWm1KSHBfbHp6RVdXVE41cXNMR3VsZWJOcGhBblhVNjRfbm9fdXBBOWNrM3J2OUJPdWhQWGZhSG03Y25ndzF1aEpfWkJULXNKRURNMDZlMGxTQjlRTjR4R1VuNDA4UVItc1NqZkRBUnh4WnFkQ3F2dEZ3ZmNpY01zWm14T1YzNVNaZ0ZNQ19qbmpmZw?oc=5",
-        "domain": "www.facebook.com",
-        "publisher": "Facebook",
-        "publisher_url": "https://www.facebook.com",
-        "language": "",
-        "seendate": "20261211T141518Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NraFhRenA1MXVZdGQwNG9VTHlnVlFlX2tVWHY3VmpzdHYxOFNyT0YxVVc5Z1VEaWo2VjcyMzVZZ1NITVpEUzVoZ0tObk5xUU1OOWYwSEloOUpkZzZPQnhuVy1sUkhPUjJUNXNGRlRETE83RGZ3OHlIeVFwcHBQSjNSRW51SUJwcC10ZTAzSQ?oc=5",
-        "domain": "www.nytimes.com",
-        "publisher": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "language": "",
-        "seendate": "20261210T190820Z",
+        "seendate": "20261211T141422Z",
         "source": "GoogleNews"
       },
       {
@@ -369,33 +209,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Principal Financial Group cyberattack locks millions out of 401(k) accounts for ninth day",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR253X2tfU1Q1VjRpS0dpX2FSd3NkU1g3WEluLVRUbGFzLVBDeFhVMy03eTdwZUxXb3RJd2huUFdrcDhic0hFYzdhc0l2bjRham9iLUtWNTJxYXRMTFB5M1dmSks1X0hSLWpsY3hKYndLc19qWEZ4YXZXWE5PTVFDemF5dk5wQUhja05rRXRrUk1OTEVaZi1QZThXSFIwYW16ei1ab3kza1ZKc3AyVTVsSzg5bHpyVGx0YWVzZUJtODdPVFFIR05yODRKOHJzM2xuWFlUTml5UDJqUTd3dGc?oc=5",
-        "domain": "www.investmentnews.com",
-        "publisher": "InvestmentNews",
-        "publisher_url": "https://www.investmentnews.com",
+        "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261211T112627Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft emergency security update: Windows vulnerability CVE-2026-105519",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQk5lQnRBV0V6VURweVZTN2ZlbktacGNiTks1VE0wMWU2bGNnYjhnNEY5eE5BZTZrNFdYVE9UdWFXd25paVlKTGNZMzFCdThpZXFIejh5dXdfbnhQdWJmS2E5VWVVM21od1dBdVlGck1GVTRYOVl6dmQxakE2a29paXlWNm81c1BuLUxXdVNPY3daZm1TUWExWEQyRjl1clNMN2c?oc=5",
-        "domain": "beinsure.com",
-        "publisher": "Beinsure",
-        "publisher_url": "https://beinsure.com",
-        "language": "",
-        "seendate": "20261211T120609Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJPMVQ2bkE1WG5lMkRURmI0RDRLcDBYS3U4WGswTk9xVWlRdktHc3ptYnB2cHc4WjkwamF2bDJSS3UtVFBMRUs5Q0YwQ2FVZzNNdEZma2lNMlZMMThsSXpFXzdJSGVBQXB4QUE3cHRoeEtXZTRnTkY1Szh1bHI1SExrbVJQQ3h3R2hCejI4T2Vsd9IBlwFBVV95cUxQMzR1a2hnVVZtVFA2Nzh3U09aMEYwc0J3VXN4aGxRbklmeE0xTi10eUlOc1dwc0w5WkVaVmxJZWw0R3JhNi01MTd5S1BZajNOakt2TjBWQktXOGI1RWdQM05KcE0yNlFHZThBZHFyajhhSWd0dGd2UGJqbHhzQzRsQ28wRkxaa3pFY2pDbnlmVl9lcU96cWNR?oc=5",
-        "domain": "abcnews.com",
-        "publisher": "ABC News - Breaking News, Latest News and Videos",
-        "publisher_url": "https://abcnews.com",
-        "language": "",
-        "seendate": "20261210T160854Z",
+        "seendate": "20261211T133104Z",
         "source": "GoogleNews"
       },
       {
@@ -409,13 +229,183 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3VTVjFBWkNhVW05cGZLR1pLQUxrQzh5bVk2MVUtbTJUcHJqYnV5bDY5cS1Wc1JOdlY0M0RHWk11blRuZjNjWkVpOFBVVlZnZ2tXVWVGaDBZNDg1TU9leDU2M1NEOGlTcXFyell0bGhRM2JPYkFqWHdWaFN1ZXpQbm5LZVFkZW9jM3dWQ9IBkgFBVV95cUxPNThVMmpSSFp0ZExDMjlWSDhTSTBkV2pCdXJiOUFhYjhQTW14alU4ZXl6b2pTUXZQbTk0MnRJSDMzeTNsZXVHWnk5SDIxRlNaeWw1ZWdyLWtNNV9LMHMyOGktOWNPTHViTzVvRXFxX1BHR24xdnI4bmh1UXhiVTVubUttZXh2YllKejJLMmVzRDJYUQ?oc=5",
+        "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDdtNWQ1V19TWFRrUHFHa2ZmX3FaOUJfUHFVRXEwckU4T2lRUXByUnExaUxVSHZndXVhdVR3UHdZQnBJWUdWQWFDTmVBeEVrOC1tUlhpbnR5SmVJcGtVMVZGcExORy10OHpGbm5SLUxaMC1ac28tZUlENnJvUEUtQURqU1N4S3A3LXk4U29WTQ?oc=5",
+        "domain": "www.helpnetsecurity.com",
+        "publisher": "Help Net Security",
+        "publisher_url": "https://www.helpnetsecurity.com",
+        "language": "",
+        "seendate": "20261211T103049Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1BnNlozWVJ4am1mU28tdHg4T000Rk16eGFOd1NFWjdRMXZLaFAyQTVScF9QNENJdjlaSUFwenlFNXYwS2RIdFg3cXBmbkQ4WFdsQjNYMEFfeFd0Mm9XeGV6Y0VUUzNWWkpZU3l1cnRGRV9RNFM4aE0zcTEtTHNSNnhuTms2X3MzMVNXUkRxZUpfcFhJTzJTZkxQX1NwSVBnOTl2NEhZMy04SGM1aHNURUNzUkRtUDNqeDI2VXlUSXlhZkVydHlJZ0VkdHZid0VzclE?oc=5",
+        "domain": "www.rapid7.com",
+        "publisher": "Rapid7",
+        "publisher_url": "https://www.rapid7.com",
+        "language": "",
+        "seendate": "20261209T110343Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Maryland responds to cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWFPWUlSUk9LMTBQOFlFelJIRlRJcU9ScUJrNHVZOVViZFV0N20zUXJGckdLVFhoajlyMjJ2T093Zmp2ZXlDeEdHeC1TWWhrS1NrWGZpVDAwa01zdXZ3eGg0S2h3Zk1XV3pmcko1Zlk0TVk0aTdqcFdwaG1nNXNJd3k3b2Q0U2wt?oc=5",
+        "domain": "www.arkansasonline.com",
+        "publisher": "The Arkansas Democrat-Gazette",
+        "publisher_url": "https://www.arkansasonline.com",
+        "language": "",
+        "seendate": "20261212T092700Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Arizona cybersecurity chief says cyberattack attempts on the state are constant",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2JHcU1aNnVGeGJWNmFEbnUzcm9yY2pmamVueklrbnRRR0hRVWw0LU5zMG9jWEQ4RnpIVEMwQm0zbXpHX3ZsSUpYSGw2WjdoR2FrQlVKMjloNy1JeWkzRW54QzRadnpnZU9Ndkl6TWp4b0N6NkpfakdoUVBjTERnbVRWeDl6Q3ZsVjlLakpKUGo5Q2xWaE5HU20zUU8xUkp3VEVKNjYtdV91bmNZTnfSAcIBQVVfeXFMTi1WeURkdXNaUkdpRVNhVzBPMnhGSV8ySDVwNEotUFFJQWNyMWhPN0pnSWU5RFd4VU9iZFM5bFZSaGR1UmNlaHA0Vk9rdURvT3NkRUJkQUd3LXZIeGxQUHpkUy1WUUxQRXlZX2YzT3dmZ2VnNzQ5eWo0ZkJXUEZNdnFCUXl5X3YyeTJMVXgzMzV1NUVaYmdZWnJ0ZlRlZ0h2UkJ0RHk5UGY2NkNoUnVBSm5HRVQybzhyOHdXWTdVMFJiSFE?oc=5",
+        "domain": "www.azfamily.com",
+        "publisher": "AZ Family",
+        "publisher_url": "https://www.azfamily.com",
+        "language": "",
+        "seendate": "20261212T052600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
+        "domain": "arstechnica.com",
+        "publisher": "Ars Technica",
+        "publisher_url": "https://arstechnica.com",
+        "language": "",
+        "seendate": "20261210T210253Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state’s unemployment system",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2NTUk5XMlNSUlc3N3U4ZDdDN0VwYlcxdk1iYkRHaFkyVnFENWRDbWZ6dTVNenlEZDRYZUluSVNsZzZoTERqOE9QN1Yyb0VNbHdfZFBnamJEUU9vd0c4NEt1Zm9FcWFPazUzZV9JbnczRi0yckFNV1N4V3M1Nnk2WGd2WG5NYjJDbFhRdnhpQmludlNVSFNrT0pJdUVpM053QlJoVzlJcXZiRWV1amJ5SXhtLU1TbmU5cF9UWEtQOG81N3Vk?oc=5",
+        "domain": "statescoop.com",
+        "publisher": "StateScoop",
+        "publisher_url": "https://statescoop.com",
+        "language": "",
+        "seendate": "20261211T221051Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNzN4eTh3VDdJbU5WanRUX0F4UE1hZzB2TW9NZjBDanR2VUg2Q24wTVo1M1FFOEFIdEV1MWJJWWh0TmxwbEhoYk04TWd5NFhESmo2SzJLZ01GMTZQUG4waF9KYzJJZXZnc0VWSENnRVVNSWFCdHdEeFN2alJDdw?oc=5",
+        "domain": "blog.talosintelligence.com",
+        "publisher": "Cisco Talos Blog",
+        "publisher_url": "https://blog.talosintelligence.com",
+        "language": "",
+        "seendate": "20261210T002356Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
+        "language": "",
+        "seendate": "20261209T165934Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFM4U2xQQU1NOURrZW13THVULUhUSUE5T0xzNmFTU0h3SnZqdEVtbkFRYnVJaFh1a2xGWWhnSG5mTWJGbTdsWHhRVkR1R0ZGQzZtQjhNLXM4Ti15aTlZLXJtbkN3aTgtZWsxcUdSRTRuQzZnWjRMbFFra3pIQTRFVy00VnV6SEtOVUhKY19QS1FLQUQtSEFNSWZ0UDkyb0N6dnpGYU94VEw4eVV0U3J5RA?oc=5",
+        "domain": "www.acronis.com",
+        "publisher": "Acronis",
+        "publisher_url": "https://www.acronis.com",
+        "language": "",
+        "seendate": "20261211T004218Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Vite vulnerability (CVE-2026-140097) in active exploitation",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBObGpFX19ST2QzaFUxY3NkR0lyOWhZUmduUTdWUnZvRFNzdFA1SzZqeGlpekJ1Zy1EblYyOWQzcmgxUHpxMmE5M2lPUVVxMUYybElESm5pbmdKLU15d19QOWxlTHVUQkN1QXFXWEFEbURPX2ZDal9XYg?oc=5",
+        "domain": "www.sophos.com",
+        "publisher": "Sophos",
+        "publisher_url": "https://www.sophos.com",
+        "language": "",
+        "seendate": "20261212T044209Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1JGT1pnTU5DVkxaVHFhR3B5WUk1bTBZNVNUaS1uSTJGMHBad0lUV2k5UG4yYWtqeVpyNmlFaE00R0JfWi1nM0dqSHl2UWRNMWo1dHRLUXJKbXp6dHdyZmdPV3pQQ0kyNVlJRnpWYmt2MWtzTTAza0pDMExqTnR0T3c3cEFJcDVCa0JTV25jeTZrUzRCdkI3Y2pNONIBoAFBVV95cUxOYWIxX3AxRHBoSEFkdmJZR3BkTXJtWEtDTk13OEJhQ1pYak9LRHZGYkZhY1F1RzhVQTRxcW0wbUhrRmxRS2ZSd3ROV0JKc2xSTDlIUmt2dFVpSm92N0V4ZE0zSTcxX0lLRGRoeGMxY0lnWFNCLU1WY2dUMlRnMHJhMWRtUktzcjNlUHNJcWljR3R5dUxNSWRJS1NlTzFZeXlo?oc=5",
         "domain": "www.securityweek.com",
         "publisher": "SecurityWeek",
         "publisher_url": "https://www.securityweek.com",
         "language": "",
-        "seendate": "20261210T113254Z",
+        "seendate": "20261211T104205Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "LADWP shuts down billing website after attempted cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHBFeDZyQURaUUY3Zl9KRTlVQm45WWVUZWFMcHVjNkY5bnd3bWQ5U1NNQ192cEY4MlRHN3VsRXp2Z0MyOHBZU3pXN29YUnppRnJuN0xFdFpEWmpTdTRuV0k5aTItcVpab1Iwby1Od2ZVUE5CYWZGNEFoWGhFajZCWVJjUlpocjhfT25aT2k2QmNyc3FqUV9XTTlDUE1GcC1UdlRXMGVzb2hybVpjQTlSSDhB?oc=5",
+        "domain": "www.latimes.com",
+        "publisher": "Los Angeles Times",
+        "publisher_url": "https://www.latimes.com",
+        "language": "",
+        "seendate": "20261211T235833Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261209T190508Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQzNFMXNrZFZSN2NuMVUzR3dVU0RHZ2V0R1IzOElCNEpGUE83c3ZJSVAydFF6ckZwRnFuUXVPUFNhX3hIWGFaQzdUeVlLUEJ4Y3MtRUF6ZVF0WldvQjU0THRwcktBVWZpVVU1YUpFUFVPNGhvZGRtX0NnWjE1Z1c4RWViZE12RFptQWNnS3ltazZXeFM2?oc=5",
+        "domain": "www.akamai.com",
+        "publisher": "Akamai",
+        "publisher_url": "https://www.akamai.com",
+        "language": "",
+        "seendate": "20261208T212844Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa1lPRzd4UXM3SEhlbk50NFVDcVgzUWtCeUFoTERCZGZTUmc1SE0yTUpPLWtYQlRsWGJqTEZFVlVZcjFxNEJfYmNFeWI1RVNvX004UzNPRGFuXzZtR3JYanp2aWNRcURFWjVKZ1ludy1lQURhWm16WFBJdHI0bW1XNjRwODlkbzg1WlNNOEJOaGxkREpZ?oc=5",
+        "domain": "www.darkreading.com",
+        "publisher": "Dark Reading",
+        "publisher_url": "https://www.darkreading.com",
+        "language": "",
+        "seendate": "20261211T212131Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Microsoft .NET Framework vulnerability (CVE-2026-142748) dubbed ‘NemesIIS’ disclosed",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnF1dGJwMmVSaHp0eGJXUmF5Q0Q5alpma2VCV2FxaURTRHFtOFVJejloNWt5aUVhTjdIbzVTN2Z4Rm51OXc1SjFEU0VSb1Y4LXVoM0p3bXlHaUtmb2pzV2M3SVVMZmNicFpkd0Q1OVNPQWp6VlZfNXl3ZlRJUWVCTW0yWkRVMEJycGp4eA?oc=5",
+        "domain": "www.sophos.com",
+        "publisher": "Sophos",
+        "publisher_url": "https://www.sophos.com",
+        "language": "",
+        "seendate": "20261209T073521Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldOTFVaOURoeXVyNUhLeUVRaGdzRk9la0plZFN1WWFueFZ6V2pMeFJEWElGanNRRi1wc3Y5MU8wUUo3dTJJQzdiTFJXN2FDYlgySFlZaVR2U1JNNGV4amNDQ09aRUJETWVNcGxFM1hSVTlzWE9PMThZcTFPRGZkWVdJZw?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261211T050300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "401(k) cyberattack locks millions out of Principal Financial accounts",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakhmTmtkNUZYem1qLVYxdE03SnpNQzdtOUJCMUNfbG9EVll3WjhpeC1GTXBnalJjcWpieVplc1JBZkQtOU9KNUptYUhsanU2Zlg5WXV2V3JWZzB6SER5QjNVcnJqR052azhnZ2NWMG03UTBhSUtRSzF1X1F1NjlnR2FabHo2M19DcWE5RnlGUDBpT0FaUGtHZC1fcjV5ckFuU3pUZVduamVaWTdYamp2TnlKTE1XSEtzS2hIdnJ0ZzNfOTk3UjNKTTdSUEtTdw?oc=5",
+        "domain": "www.insurancebusinessmag.com",
+        "publisher": "Insurance Business",
+        "publisher_url": "https://www.insurancebusinessmag.com",
+        "language": "",
+        "seendate": "20261211T142926Z",
         "source": "GoogleNews"
       },
       {
@@ -429,33 +419,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Microsoft Confirms Critical New Windows Attack—Emergency Update Issued",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3V5Wm1jS3pfd211eXR1dWFZWkMzQ3dJRUFDVXg0V1h3ZFh1amk5amZOalJEYmZGYlZZM1VkbmI4b0o2aFpGMG5nMDI4XzZhWUNnbm9mMUN3ajkwNW5BX0oySHdwWGljeTRvTmdua0EwQjlGV3FJTmlPSDVXMlBtSmdWd1l0MlJzakRIdjFNRFBITk1FWk56OEdVZF9nazNFSUVDbmszRnkwd1RoT1c3emczT0V3blAwTHRDSEREN0U?oc=5",
-        "domain": "www.forbes.com",
-        "publisher": "Forbes",
-        "publisher_url": "https://www.forbes.com",
+        "title": "Dec 10 Advisory: Microsoft IIS Path Equivalence Remote Code Execution [CVE-2026-105519]",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GZ0JHWThGanZ6aURDZ2s0eHlnRTFJNTlBZHVfWlNNVEI2TG95NzJGbUtCdUZ5TmZZeUtmc0VBdFRpSkt4d1NTR1Y4b2lCNVNfSUs5ZGNDVQ?oc=5",
+        "domain": "censys.com",
+        "publisher": "censys.com",
+        "publisher_url": "https://censys.com",
         "language": "",
-        "seendate": "20261211T123115Z",
+        "seendate": "20261210T225043Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack disrupts major financial company",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tZkh5ZTB2d1R4eVhWV2RZeWJIWkNoeklRWGZNMjRYbXVYMktZN0wtVjk3cUFkU3BXdzJvd2FmcXhYdlVWRkZndFlKaUVPOWZxYVNRMWIxTm9CUVVmaTBXR3FVamptTGctM2FPaFJIb2lxa01LR2puLWwtYlBwZ9IBgwFBVV95cUxNaDBETC1UYTJIbHhMWEVkU0ZkOGlSRS1SRHpVLXRMVXhLRzByeWN0OFY3RVA1b25kY19IM3VLdlNhbHMwV05ScHZUaFY3ZnFXNUZWbHAtczhFUjgtUDFOY2pXeVQ1RUpiQXNkelJodzFhQzIydjBucXdvNnFMcEdJV2ZYYw?oc=5",
-        "domain": "www.foxnews.com",
-        "publisher": "Fox News",
-        "publisher_url": "https://www.foxnews.com",
+        "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3BJOUs0QjZVeHRKemU1QnRPbk5iaWVRQ0ZBVlJ5Q0p1N09yZzJMcFNHbzBLS0VfR1FJZ3R3OHVvdjNMNkc2eUZPRzdWS190UUxNTWQxck1GV1g5MTFyRWVkM1BxbDlaMTVKWmMzaWRBdS1CcnNmNHFvVVRkRlphNTlWVkkwbGEwalZB?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
         "language": "",
-        "seendate": "20261211T104349Z",
+        "seendate": "20261210T142800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Emperador Ransomware Attack Spills From One Company to Another",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3puMHU4c3N2amk1VE5kWndpc093cmRaNHUzWkFwMnNBMERscjU2MzF6UG0zOHR6OVNHVUc2M2ZWNmJiay1Nd2ppRElfSjF4THhTTE14TW5vcTc3UDBqSmhTU2FZSy1UcktEZ0FVMXltWUhIaWpyRi1TMUNmakxtSEhJeldna2dvRTZYRHc3bXItR2hoOTlGalNFU2lKZlJpVlpOMg?oc=5",
-        "domain": "www.darkreading.com",
-        "publisher": "Dark Reading",
-        "publisher_url": "https://www.darkreading.com",
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
         "language": "",
-        "seendate": "20261210T165023Z",
+        "seendate": "20261209T114147Z",
         "source": "GoogleNews"
       },
       {
@@ -469,68 +459,128 @@
         "source": "GoogleNews"
       },
       {
-        "title": "'NemesIIS' Vulnerability Threat: Here’s What To Know",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ25tUEhDZ3dZQUdkWFFjVWRxNmlMbkpMQkpqUi1HdnVCeUhBMFFjZW1iWFFMdUQ2MGpLaWJoMkhDbHlpeGlZUWoyY2lSZHZBTVV5N1lNSmw2TEtBTjBhUWJlVFZ1WlBndTRpcndfWi1iUkxOZF8tenpaTlR3S3ZFOG9ieUs3UGc2TFFyQk5RSlMxZw?oc=5",
-        "domain": "www.crn.com",
-        "publisher": "CRN",
-        "publisher_url": "https://www.crn.com",
-        "language": "",
-        "seendate": "20261209T234000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261210T180930Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYl9ocXltcFVnWDBLQU5wdEV5S0VxaHVWZTJlM2hzLTNaSDF5R1k2ZUxiNzFvbGMwRXRKR3VXdXNDdmpraS1oejk2YVJPLWRtbjVTSzFOaUQ0MGZSdkxWbkxjeFgyTzh5OVk3V2dyQ3pOTnVPVnIwOEpuN19Objh1M01lY1h0bEtKNTZhWlZNeEdrUk5NVC1V0gGcAUFVX3lxTFA0Z1VkYllDYm5LM0VhbFUzN283Qzlpd0dwRVJoQnRfQU5FUFZXSm9rcDZIR1ZxTWpoZWhFNjA2aVBMa184WmZIU1JyXzN4bVFKOTR2QklGZmJaazlmOWFpeVozbVdDUGhXSDNKWUZ1ajFWMEE3LXFUZUVCMnVhNGhjdThfM1J2ZXNreFprUm5hTEthNUYwemQ3RWs5ZA?oc=5",
+        "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3VTVjFBWkNhVW05cGZLR1pLQUxrQzh5bVk2MVUtbTJUcHJqYnV5bDY5cS1Wc1JOdlY0M0RHWk11blRuZjNjWkVpOFBVVlZnZ2tXVWVGaDBZNDg1TU9leDU2M1NEOGlTcXFyell0bGhRM2JPYkFqWHdWaFN1ZXpQbm5LZVFkZW9jM3dWQ9IBkgFBVV95cUxPNThVMmpSSFp0ZExDMjlWSDhTSTBkV2pCdXJiOUFhYjhQTW14alU4ZXl6b2pTUXZQbTk0MnRJSDMzeTNsZXVHWnk5SDIxRlNaeWw1ZWdyLWtNNV9LMHMyOGktOWNPTHViTzVvRXFxX1BHR24xdnI4bmh1UXhiVTVubUttZXh2YllKejJLMmVzRDJYUQ?oc=5",
         "domain": "www.securityweek.com",
         "publisher": "SecurityWeek",
         "publisher_url": "https://www.securityweek.com",
         "language": "",
-        "seendate": "20261211T085638Z",
+        "seendate": "20261210T113254Z",
         "source": "GoogleNews"
       },
       {
-        "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxYXBlZFNzclAybzBkelExNnNQNjhzUDZ0RGk4ZGVrNTFtcXV5UGtuaS1UeHRmeFM3RThWZ2tyVlVJYlZ3NlVDdjNyaFNxN0dBWGpleWhnbER5MWJTNzBxd3dYNTZNamltZ19RSzFvTjJtbzF3X1c5MGZiTGQzUQ?oc=5",
+        "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
+        "domain": "www.nbcnews.com",
+        "publisher": "NBC News",
+        "publisher_url": "https://www.nbcnews.com",
+        "language": "",
+        "seendate": "20261210T152919Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJPMVQ2bkE1WG5lMkRURmI0RDRLcDBYS3U4WGswTk9xVWlRdktHc3ptYnB2cHc4WjkwamF2bDJSS3UtVFBMRUs5Q0YwQ2FVZzNNdEZma2lNMlZMMThsSXpFXzdJSGVBQXB4QUE3cHRoeEtXZTRnTkY1Szh1bHI1SExrbVJQQ3h3R2hCejI4T2Vsdw?oc=5",
+        "domain": "abcnews.com",
+        "publisher": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
+        "language": "",
+        "seendate": "20261210T160854Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzZ4TUpXUDMzX3JxYnhsN3RSbDRlYTh6bkx2YnVUMUFjYUNlYmtTOGktUmxrNFlyVk9QTXJWN3laQi1iOEpSVDZqS3JSeXd4UEZRa2I5LXhldEJ2d1BGSmJSU0lwQmowcFMyOHl0RkdjaFJSRDgwNXItX1c3MjBHUkRCY0pIbXNKMDdFZmF30gGTAUFVX3lxTE1MSmZLdHR0ejBGYWlUUC1HM1Uza0tTUGFEWTdlemp3bG1lMXVqYXhIcnlpdmxwSkliS2l5SXR6aDhlTmVHX2dFQW9NcXRXT2dXUUx0cEtZQ1hzbURZNUxHYUhRMG9fbUlubnBkX252R1FwNzROdVNyVmxwT3RrWndnTU1CWWpqUlBGNVduVEZzMVl0TQ?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
+        "language": "",
+        "seendate": "20261211T133250Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Kansas Department of Labor grapples with suspected AI-enabled cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlpjTXA4S0J6SHZJVXNjdC1QMmxCWnA3U3BOYXduYmtORzdiSHM2dnQxX0FXa1JSVFJlOE5XQTI4M1lvc3NaVkFkTlNSM3dqclhKR3AwLXVFV1NRT0tJUDlVYTN0QURGYm9CSmhob2ZCZi0wYmlCR01kTGRRY0lBNmpmUHNuWW1HRXBHSzNfQXFZb0lxYlhNVVRWd0tqZjNkTXpHNDBmdE50VGxVY3hVejNobw?oc=5",
+        "domain": "kansasreflector.com",
+        "publisher": "Kansas Reflector",
+        "publisher_url": "https://kansasreflector.com",
+        "language": "",
+        "seendate": "20261211T184925Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZDZYX2dZVVphanNvSUx1cFVWVlJGV3diMWIxVGdlNDk5QlJYbFF5OWxnWlktank3eUc1eHRUVUZmMTZITlNObTRSM2ZPcERzUGdEYVVBa3pYR1hCSXhWZUw2My01MmZjdTQzUmkwaDFpQUdEY2o1ZC1nYlEzYzRKampB?oc=5",
         "domain": "thehackernews.com",
         "publisher": "The Hacker News",
         "publisher_url": "https://thehackernews.com",
         "language": "",
-        "seendate": "20261210T062500Z",
+        "seendate": "20261211T164100Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUxfZ01rZklURUFXNmlsZHBpczVDcW9ZT0lTWEdiTlp3WVd3bzB5MEVCNmR2TjFieDdiME9PRGdLQkdhN1BVVjZvb0pzeXdveG5GQmU0TmxTb1hoSDBFUE41N1NkM1p5dXE3enh6VHdIVGFxRFNkZ1B4bTNRVEN5bURvMUNPQmFVQ3V2eGNEa3NOSDJtRzVOcEFZNTNRdWE4eFIxS0VJSWxndEJyWG5HWkhESnp4alpGWUR3RUtZd9IBxAFBVV95cUxObTE0T2x0OGJzU2JYZGZtNW9SVFo3bkZmRTBQQXdLVG1malRoc0JlX0gyTFZFU2Q0R3pmdkVXaE1kSVdJdndzWDFpSTZFUjlqcExlQlFBZDZmOWZnN2h0V1lfQjZIQ3ROUDdHdURjNTU0X3hQYndGME53TXR3NmVpOE1KRmhCemxoMW9iRjNzRlg5dW9YSUg5Vi1NYkl5Yk9HNmRhUjNZUDQ5RHF5UXQ5VjRGb0F3US1qN01sUGFBZU5BRlpx?oc=5",
-        "domain": "www.cnbc.com",
-        "publisher": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
+        "title": "Läderach cyberattack exposes data of around 36K customers",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeEdSQ0YxTGNhYVlmV3VQZUlXTExSaUU0dmNmLVlqVDI3QWM5UmNCaTh3VlJPZV9Mb0JZUVgtNlQ0Tk04TVhsbFhsTzlmVnhJVDB3dm1ZYjk3dGM3WnlCWGlYQVZPSjlLQkcxMzdac0kwemdCRlppRjREaHV6ZkJMNXEtcw?oc=5",
+        "domain": "beinsure.com",
+        "publisher": "Beinsure",
+        "publisher_url": "https://beinsure.com",
         "language": "",
-        "seendate": "20261210T050228Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5",
-        "domain": "securelist.com",
-        "publisher": "Securelist",
-        "publisher_url": "https://securelist.com",
-        "language": "",
-        "seendate": "20261210T140031Z",
+        "seendate": "20261211T235903Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Critical NemesIIS vulnerability in IIS and ASP.NET: What you need to know",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2hPX1cwVWhNUGpqdDJjMWxsSHlhTmpfT2JEZ3QzVTNaRjM2NVo3X2RJMmhQUFZkaTFJZGU1Sk1jSFRoNEJucGNZQXBQTkprNko3UzlCTkxXcTNzXzhDQl96SEpWRjhHQ2F5OFlDWEw0aG5rcHVkSG1PME5zaHBrSzN5VlA4WlJ1MVpzWkFocmVNX0lZTHlaNUZvbXhJS1BMeHpkMllMSjRHTlktQldF?oc=5",
+      "domain": "www.acronis.com",
+      "publisher": "Acronis",
+      "publisher_url": "https://www.acronis.com",
+      "language": "",
+      "seendate": "20261212T012547Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Microsoft discloses another vulnerability in widely used besieged system",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9od2xYNm9Qd2dFM0x3d0F3Z0ZHcGRpMlNyQ3AzSDJma3JBYTlxYzhXQnVBRGdIbmlsVU5kTExLc2Mzb2hoQmhpSTZHZnVpMHQxM05pZE1UMUY4dWJEZV85RVhQRFdRb1dBOEZhc001emVWMW9GeW42Nm1OZzBjbXNiN01sSW8zRmJzRl9Vd0lIeUtn?oc=5",
+      "domain": "www.cybersecuritydive.com",
+      "publisher": "Cybersecurity Dive",
+      "publisher_url": "https://www.cybersecuritydive.com",
+      "language": "",
+      "seendate": "20261211T171112Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Maryland issues state of emergency for unemployment cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmc5M0Z3TDUwZm9zc2xhZjV1ZGZrQ1F1SUhMc1dBWFN1UjhVZlduX3BzbTR1WWNjcmtIRG9MTjI3cUxLcFVpVWdRbjZOakhIVkU1cUpMc3FlWks1QlJMWjEyd2kzS1NIUVpJcW5jMUpIb3ZTM0tjOFhuNFJZZmxEYTM4bHA1dnhSUU53R2l6NjRJTzFzWjFQeXZmbnU2Q2s?oc=5",
+      "domain": "www.wbaltv.com",
+      "publisher": "WBAL-TV",
+      "publisher_url": "https://www.wbaltv.com",
+      "language": "",
+      "seendate": "20261212T041100Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
+      "domain": "unit42.paloaltonetworks.com",
+      "publisher": "Unit 42",
+      "publisher_url": "https://unit42.paloaltonetworks.com",
+      "language": "",
+      "seendate": "20261211T184640Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVo1MGp2aXRMUDFWdDVORUhhZkFvS29yRE1xN2c0TV9SN0U0dkNReU5CaFlraDdDOGMxb3VYOENtcVlxWlRzOU5LUnI1dHlRQVZ5ank1RFAxWDMyY3hWMmg3YTNLa2lhNGlud09TT2J4TG9HN25fQndqREZEUFM1NjlGSzNtZ2dTUTVKSmtQcUlqTFl4T2JDUmYtSHphOG9Rc3c?oc=5",
+      "domain": "www.nytimes.com",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "language": "",
+      "seendate": "20261211T195348Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5",
@@ -542,83 +592,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
+      "title": "Alaska state government payment system taken down amid multi-state cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPejlHTWlXdDZoaDdFOU1DS2V0NGNrc0lTU0R2U1Z3V0JvUWprYm4tMk1HQ3BMaXF0SFMyUXFVd3IzaDN6ZHFxZEt6Y082SDJ5b2x1SzdtRl80a1l1LWJIeHphc3NBZHdRQmVNS0RORVUzQjR1Z05XaXBkREZwTWh2TU00bFFLU0lfWG4wYzBvYXlsN2hfMmVrX25KcC1IdkdiUkdCZ0lKczE2RnZrbVRkdU05U3lEZw?oc=5",
+      "domain": "alaskabeacon.com",
+      "publisher": "Alaska Beacon",
+      "publisher_url": "https://alaskabeacon.com",
       "language": "",
-      "seendate": "20261211T141422Z",
+      "seendate": "20261212T001824Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Microsoft Releases Update to Address CVE-2026-105519",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHdXVhUEl6S1IwLVNtWDhVcHNDWkJzUURBa1EyS2o0MXFETGZobDhtS1A0VDVMaFY5MWZXSzlPM2g4dFFoc3hNa1VkUDNfS19yVHdDNTNLMnhGMkNES1Jsaktobzc4OWxJZU1BRVFvdHI0dE0?oc=5",
-      "domain": "blog.talosintelligence.com",
-      "publisher": "Cisco Talos Blog",
-      "publisher_url": "https://blog.talosintelligence.com",
+      "title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWkwRHhYQ3FlNHlQZkR2YUlfVHlhU1J6MVhKQVZpSGRLUTFOdnBSc3VVYnYzVTJaWms2eUtUQlF3N2JCRzFURHV4T3hseXVtZ2JSOWxjRmx6a05YN0ppSTNTS245TExzU01vajdhVUxuZDA0NGItLS1YbWduaGxNSFlyeHFKZU4teWNUdEt3V2RLeFF4SlFIUEI2Q1NfM1huWElrSzZKZ05lMWVYdXZHRmZNRVo4WHVIRkYtcjVfMzc?oc=5",
+      "domain": "www.wsj.com",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
       "language": "",
-      "seendate": "20261211T013341Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDdtNWQ1V19TWFRrUHFHa2ZmX3FaOUJfUHFVRXEwckU4T2lRUXByUnExaUxVSHZndXVhdVR3UHdZQnBJWUdWQWFDTmVBeEVrOC1tUlhpbnR5SmVJcGtVMVZGcExORy10OHpGbm5SLUxaMC1ac28tZUlENnJvUEUtQURqU1N4S3A3LXk4U29WTQ?oc=5",
-      "domain": "www.helpnetsecurity.com",
-      "publisher": "Help Net Security",
-      "publisher_url": "https://www.helpnetsecurity.com",
-      "language": "",
-      "seendate": "20261211T103049Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldOTFVaOURoeXVyNUhLeUVRaGdzRk9la0plZFN1WWFueFZ6V2pMeFJEWElGanNRRi1wc3Y5MU8wUUo3dTJJQzdiTFJXN2FDYlgySFlZaVR2U1JNNGV4amNDQ09aRUJETWVNcGxFM1hSVTlzWE9PMThZcTFPRGZkWVdJZw?oc=5",
-      "domain": "thehackernews.com",
-      "publisher": "The Hacker News",
-      "publisher_url": "https://thehackernews.com",
-      "language": "",
-      "seendate": "20261211T050300Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
-      "domain": "unit42.paloaltonetworks.com",
-      "publisher": "Unit 42",
-      "publisher_url": "https://unit42.paloaltonetworks.com",
-      "language": "",
-      "seendate": "20261210T182915Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
-      "domain": "arstechnica.com",
-      "publisher": "Ars Technica",
-      "publisher_url": "https://arstechnica.com",
-      "language": "",
-      "seendate": "20261210T210253Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFM4U2xQQU1NOURrZW13THVULUhUSUE5T0xzNmFTU0h3SnZqdEVtbkFRYnVJaFh1a2xGWWhnSG5mTWJGbTdsWHhRVkR1R0ZGQzZtQjhNLXM4Ti15aTlZLXJtbkN3aTgtZWsxcUdSRTRuQzZnWjRMbFFra3pIQTRFVy00VnV6SEtOVUhKY19QS1FLQUQtSEFNSWZ0UDkyb0N6dnpGYU94VEw4eVV0U3J5RA?oc=5",
-      "domain": "www.acronis.com",
-      "publisher": "Acronis",
-      "publisher_url": "https://www.acronis.com",
-      "language": "",
-      "seendate": "20261211T004218Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYmJhRFJ2aERCYzRweUZfeXZ2U1FIdG5Rc1duaHBzWXpPV0lnTXhUZXhxMHVqSHUxakFMYkJVaEUzeXdCRHQ5TUJBUnd5MVU4WXJnMU1NaFdQdExrd2VPbjcyWHNGX1lnR3ZFQ2lodTJ1VWNNVmFFc0FzSEFSZ3BZYkZPVTFsWHVKb1pv0gGQAUFVX3lxTFBxZjRuOHJLUW9wYXU1ekxqYndLOFJicFd1UmZTdW9nZXpLSGtOU2NwaVk1VXc1ZkhiLVRlS1RNWl9WdVpYbHhfb0gtWWZmVDE4RjlIZUpQWk9Gb0JQUHFZTTJPdTRPYXJCUl9jTVZwTGtiZ0pxM1J5aXROMHBobThraVRIang0VkszZ1ppRnY3OA?oc=5",
-      "domain": "www.securityweek.com",
-      "publisher": "SecurityWeek",
-      "publisher_url": "https://www.securityweek.com",
-      "language": "",
-      "seendate": "20261211T121528Z",
+      "seendate": "20261212T030000Z",
       "source": "GoogleNews"
     },
     {
@@ -632,6 +622,26 @@
       "source": "GoogleNews"
     },
     {
+      "title": "Woolworths Shelves Thin Out as Stores Feel Cyberattack Effects",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlRvN3c4a0tkSkZoY0JCbUtTYVRxRmNnWmRlWE42Z2l2UWxUTlNpb204WVVibTRtRnJYcHJ2cGdGeXU1VThIazliQkxmU3JIWUEtQ2pwMG9UVEp6aU5sb015WHhCY3lVRzZrY0xKeWNYb1pkZ2Z5MjNhNy05Q3RORS1heEJ4dmZKM1R2aWVLMEgyQjRKQnJsN3Z5N2F5cDZpOTF3dUpOa0hIRXY1LTZXeWlSaw?oc=5",
+      "domain": "www.bloomberg.com",
+      "publisher": "Bloomberg",
+      "publisher_url": "https://www.bloomberg.com",
+      "language": "",
+      "seendate": "20261212T035600Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "CVE-2026-105519: Microsoft IIS Zero-Day RCE Vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOHh3YWV1d1I2YURwOHpzOGc3LVhod0ljZV9nNHhPanp1dzF0dkFWbUs3Mm9nWTFYcmpMaWFLNkRTcUJoNkhxU0hPbHkwdVlwemlEV05tczR0TEp4d1dnMDVyVFBBTHVfVHloOGNEOFozYm1HUG9kZE1IXzc2aUFvbTJMSVROX1FsOWhHeGpCNVpsY1lwTGZqSlF0dWhKbmR2bkMwRUVFZXpCd1NaVW1OenhMUTRDLWFJaFdNUllyZk1adVhTS2JF?oc=5",
+      "domain": "socprime.com",
+      "publisher": "SOC Prime",
+      "publisher_url": "https://socprime.com",
+      "language": "",
+      "seendate": "20261211T151238Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "CVE-2026-142748: ASP.NET Remote Code Execution Vulnerability",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BiRVQxb2xKSElBMHdnQjBoRVZmZ1FUbnJLS1lTaXFIUVlDcl9GYjBsbnJvTXkyU2g4QnFXTVZ1Z3dTb3lLbG9kTW1vYndaMWtSc2dXZGYxSG1WVkdVaF9yQk83akNEVldEY05rVkpER0ViSHdiZnFpNWFBU1hBWERrcFFRVkhXcVVMY2hUY1dXNUFuTjRjVA?oc=5",
       "domain": "www.wiz.io",
@@ -642,43 +652,33 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YREtGTl9rYlFTbWJ3OHdVLWxTa0ZncG5ZWFFFNC1HMXhFT1FGeGJmNC1DUFE0c2l5eFkzRW9DQm5uTEpNRnA3QjNsYUtXTmdQR2tTUTJHcFc3NW5lM05id2oyRUF4VXJyaXFQQjIweE9Kdw?oc=5",
-      "domain": "therecord.media",
-      "publisher": "The Record from Recorded Future News",
-      "publisher_url": "https://therecord.media",
+      "title": "Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
+      "domain": "www.cnn.com",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
       "language": "",
-      "seendate": "20261211T113940Z",
+      "seendate": "20261212T030600Z",
       "source": "GoogleNews"
     },
     {
-      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1BnNlozWVJ4am1mU28tdHg4T000Rk16eGFOd1NFWjdRMXZLaFAyQTVScF9QNENJdjlaSUFwenlFNXYwS2RIdFg3cXBmbkQ4WFdsQjNYMEFfeFd0Mm9XeGV6Y0VUUzNWWkpZU3l1cnRGRV9RNFM4aE0zcTEtTHNSNnhuTms2X3MzMVNXUkRxZUpfcFhJTzJTZkxQX1NwSVBnOTl2NEhZMy04SGM1aHNURUNzUkRtUDNqeDI2VXlUSXlhZkVydHlJZ0VkdHZid0VzclE?oc=5",
-      "domain": "www.rapid7.com",
-      "publisher": "Rapid7",
-      "publisher_url": "https://www.rapid7.com",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5",
+      "domain": "apnews.com",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
       "language": "",
-      "seendate": "20261209T110343Z",
+      "seendate": "20261211T185700Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Microsoft NemesIIS Attacks Underway—Security Experts Urge Immediate Updates",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUJIZDNYaUY0SkV3Z0dyakdkcndaUkhFYWxPWGg0UjdFdjhhRmhvNm9rUEdaTEN4ZGhiRGMwUkJiLUdCSDRVZnN1MF93RmFJMHN6Z2VNQmVmUlBjTFY2R2dKLTNBM0hvcGl2NmpPMWlmSUxCUEU5dGFHcXc5NkpnZGplRi05dzYxRWRQYjhoZ2l2RTF6MlJPdEZ6T2RGdW9oNnA1NVF5Z28zMFUxNFF0SkJEaGhzYXAtY2NFVkN3?oc=5",
-      "domain": "www.forbes.com",
-      "publisher": "Forbes",
-      "publisher_url": "https://www.forbes.com",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHdXVhUEl6S1IwLVNtWDhVcHNDWkJzUURBa1EyS2o0MXFETGZobDhtS1A0VDVMaFY5MWZXSzlPM2g4dFFoc3hNa1VkUDNfS19yVHdDNTNLMnhGMkNES1Jsaktobzc4OWxJZU1BRVFvdHI0dE0?oc=5",
+      "domain": "blog.talosintelligence.com",
+      "publisher": "Cisco Talos Blog",
+      "publisher_url": "https://blog.talosintelligence.com",
       "language": "",
-      "seendate": "20261211T134000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "South Portland targeted by cybercriminal group in attempted ransomware attack",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeUZPaTQwYUZJMGltRkQwWjN4RkJIa0cyVm1pLTVrenpFM2dIYklCZHdqemNPeHdURE9PMkVPcDZ1RTRQTlE5eVhtSUg4cDVvNGJDMTlWajFRZ1ZZY1R1ZWFRMVZkOWNrVVd4X1dBTHViUFV0YTUyNDNmdnFEc01ZT0J2cy1wZ3NtQm1LVFloa1U5cmVqaVZyOWFxdnNHMHpTb0hkcktLSWZndzBsNXp4T1dHMlJlNlRma0lncDgzWHBzWUpGNFplZlpJcU9oc2JiZjJDYjhrTVkwdWxQZ3NEMWFMRnZpQQ?oc=5",
-      "domain": "wgme.com",
-      "publisher": "WGME",
-      "publisher_url": "https://wgme.com",
-      "language": "",
-      "seendate": "20261211T135016Z",
+      "seendate": "20261211T013341Z",
       "source": "GoogleNews"
     }
   ],
