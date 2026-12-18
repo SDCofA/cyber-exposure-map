@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-18T13:27:41.005799+00:00",
+    "generated": "2026-12-18T22:29:20.426105+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,7 +23,7 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "32"
+      "value": "42"
     }
   ],
   "live_data": {
@@ -35,37 +35,67 @@
         "publisher": "CT.GOV-Connecticut's Official State Website (.gov)",
         "publisher_url": "https://portal.ct.gov",
         "language": "",
-        "seendate": "20261218T105710Z",
+        "seendate": "20261218T210601Z",
         "source": "GoogleNews"
       },
       {
-        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
+        "title": "City, county officials identify source of cyberattack causing metro outages",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNczhJOHVRazk3WGxuN3JCRTR1YmQ4Nk5DY1kzUy1aMW4xejhzdjAtVjFCdG90WUEtUkhwVTdsV2pwWWgtYVZVdjZSNVZEdzlCbHZNbEc1ajNXUS1aV0lqd2x5VzFIYXFUUk9Fcm9NQzJzWm40UUhJaUVONGtzVVhBam01ZGRzc2kxLVNveQ?oc=5",
+        "domain": "www.ketv.com",
+        "publisher": "KETV",
+        "publisher_url": "https://www.ketv.com",
         "language": "",
-        "seendate": "20261218T052100Z",
+        "seendate": "20261218T161200Z",
         "source": "GoogleNews"
       },
       {
-        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
+        "domain": "www.ox.security",
+        "publisher": "OX Security",
+        "publisher_url": "https://www.ox.security",
         "language": "",
-        "seendate": "20261217T220556Z",
+        "seendate": "20261218T114125Z",
         "source": "GoogleNews"
       },
       {
-        "title": "CVE-2026-131524 & CVE-2026-142383: Cisco and Fortinet",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNVNMVlNkaE44bFBIR1RDS3A4UmdXek9PR0hDTUpuWDFOWEpZQ1ZJOVh4cnhmTklrOUh6cUxpUlVaRTlTeXNfbU44ZEppd3FncGJxZjlfcm11SjNXMDZLUkpvY2Y1NUVHVTNLZjlzcDRtM3RCeUYwUDBVVQ?oc=5",
-        "domain": "socprime.com",
-        "publisher": "SOC Prime",
-        "publisher_url": "https://socprime.com",
+        "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlhRNVBUN2ZGOFU2ZlcxVFpsR3prUUdIaE1GQV9YdlJNY1FOLVZCdDFkNGkzR2ZlLXZCWldKYktXZ0Y5NlhGU0s4UjZlVENKVWxzUnFMRS1ESE5kTi1GR3JMZnRPX1g3dTlYMFFmNURuM2hQZ2kyOC1abjFUaXh3N3VxR2NCbHd2UWh0dHlOOTIxN1RMZkxEcHhOcXdtSnh1R3J0QWdJRWtabWt1WHc?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
         "language": "",
-        "seendate": "20261217T180840Z",
+        "seendate": "20261218T165445Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Customer Data in 2 State Health Exchanges Was 'Exposed' After Cyberattack Hit Tech Vendor",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSnh6eUdWdkZNdHpfMnByQ29KQUtrZEhTUU9tb0ZQbUJlNi1PQlM3ZDRtUGdvVzFUYUJUUVotZnhYa3RDeldJSzQwbzhyLVBOZmo5LU9GVll5VDEtaTFvbFNHVDRidG9mdlFuTTJ2OElOMDJCbjRlYlJ5anNlWjBlRTUwenlwMndVQmFPLUJQWlJnTm9LSm0ybjhJQ2t6M2V0em1VUlNFT0pXdEpZQnZ6dEVQT2pab1ZETXR4Uks4WHFKRHoxemVRSWU5UnVzRlBwUDhjUg?oc=5",
+        "domain": "www.usnews.com",
+        "publisher": "U.S. News & World Report",
+        "publisher_url": "https://www.usnews.com",
+        "language": "",
+        "seendate": "20261218T210800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Omaha-Douglas County cyberattack: Attempts made on UNO systems",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0hRWUprYlBZUnN1aXJ4LUhGTHhVMlJUVlJVNU5CN3Y0MUw2VWlSM1Mzbi1hMXJ3NUd1cndqTzhCaVV1dEpYTmdyN0hfdl8xeVJPUXgyTVJlcENjc0lWLUNGUTlYbmRzYVV2UGE1UG44WmtkYU9CZllhV244SE9NNkh5ZWhZaWJJZ0JFMVA1MVlxYnZ5LUE?oc=5",
+        "domain": "www.wowt.com",
+        "publisher": "WOWT",
+        "publisher_url": "https://www.wowt.com",
+        "language": "",
+        "seendate": "20261218T213600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Watch an AI simulated cyberattack on US National Security",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZERRaGZxbjM4aGtEM1l6VjJOSmd4RzBWMjJFaDlULUJIazk0WlpYendGYVY3NDJXQ2Ewa1JqVzhnU2xERWRUYlU2VVZzYUdsa3dndnBSQzg0RmFFOUdXcUlFa09vaFNoU1lBVm82N2lqRGcwRjRlSmk1aVA0c3hZTEl2Z3c5dV80TnlKYVVDT0F0VUh1aUltMERPZUl3dw?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "language": "",
+        "seendate": "20261218T161400Z",
         "source": "GoogleNews"
       },
       {
@@ -79,13 +109,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlpRnJHWkhhZ18wNGlCTHNKakpsRU5IS3N1VHRPWmpQREYtRzVqdUpzeUxBd3h2bnMyREhTOUxnZi1Yejg1TllTWlgxcHNpVmh2THU2OTc2UE9jRFVtdWZwVWxGeTY3MDRLZ1pKSnJUc1premNWT0dObFYySjctY2NiVHdaLUpmQ19maUh0RmVSTDctNVdGMFlvYzVuYVE3R1plRHRwclJIRENiVUZGX20yMjZSR2tPdFp5VUd1YTc?oc=5",
-        "domain": "blog.qualys.com",
-        "publisher": "Qualys",
-        "publisher_url": "https://blog.qualys.com",
+        "title": "Cook County Circuit Court clerk's case management system restored after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGVRVkhIczc0dkJrOWpHcFczS09IcG44ZmFlU0dQZWVSeURneEdOdTEzUldiMjdkdkV2Sl9yR18xVTJXNndyM3phN1laY1NfNVhBdndUT0FvcnhCVmVBTmI0MHZMTG00cFlLSldaZTV2M05lTHBFNHJDSzFKOFAwT2VWTlJVNnBucTFZWFRpYkJSYUZibXpHRFZMdExvNWFjVjRUTXluYjF3cWpkbXo4blFSZzA?oc=5",
+        "domain": "www.cbsnews.com",
+        "publisher": "CBS News",
+        "publisher_url": "https://www.cbsnews.com",
         "language": "",
-        "seendate": "20261218T091145Z",
+        "seendate": "20261218T184257Z",
         "source": "GoogleNews"
       },
       {
@@ -96,6 +126,26 @@
         "publisher_url": "https://www.securityweek.com",
         "language": "",
         "seendate": "20261218T114157Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlpRnJHWkhhZ18wNGlCTHNKakpsRU5IS3N1VHRPWmpQREYtRzVqdUpzeUxBd3h2bnMyREhTOUxnZi1Yejg1TllTWlgxcHNpVmh2THU2OTc2UE9jRFVtdWZwVWxGeTY3MDRLZ1pKSnJUc1premNWT0dObFYySjctY2NiVHdaLUpmQ19maUh0RmVSTDctNVdGMFlvYzVuYVE3R1plRHRwclJIRENiVUZGX20yMjZSR2tPdFp5VUd1YTc?oc=5",
+        "domain": "blog.qualys.com",
+        "publisher": "Qualys",
+        "publisher_url": "https://blog.qualys.com",
+        "language": "",
+        "seendate": "20261218T123917Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261218T052100Z",
         "source": "GoogleNews"
       },
       {
@@ -119,113 +169,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVBQ1c5LV9udURDdjQwS1pPclIyZm41bi1uX3gteUQtcG16RVJXdFJveU5uS1ROTHg3WGFCNS1FNUczNDhiRlhKbk4wUWthQURRMU96R2E4WlVXdzNzRzVIYzlLaHpfQXJtVzRQcDVZTUl2QjVVTEZxZnVNNFE2S3M3S0Q3TFF5bEVsdnFNY21SdExVV2IwN0hic0lVR2Q4ZFA0emRNemVUM2V6UTU1WVpDNk5UYVlKQWRaYVFB?oc=5",
-        "domain": "www.euronews.com",
-        "publisher": "Euronews.com",
-        "publisher_url": "https://www.euronews.com",
+        "title": "New unemployment verification options available amid cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVdMbWpmQzdqSDE3VVVYTnYwYTVMUTdmeE56X3RuWWpXZWJHYmdDbE56T3hpVVdqRkpOU1JQVWJlQ2E1am1DbXU0a0g5NGM3dkd1NVRHamhTR2hlRWZlTjZISklUZHpXMk1jbTFybVFEQ09ZejE2UzNDOWI4RV9CVF9XNzJITDNJZ3JyUTd5WmxGdHhSQ09FeGg1YTBlOEtQ?oc=5",
+        "domain": "www.wbaltv.com",
+        "publisher": "WBAL-TV",
+        "publisher_url": "https://www.wbaltv.com",
         "language": "",
-        "seendate": "20261218T072014Z",
+        "seendate": "20261218T211500Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Officials identify security flaw behind cyberattack that disrupted Omaha, Douglas County services",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHR5SS1NMC1oWmVhQTVUVE5XdU85ZFRFS1VHNG9LWmJYeFBPeUFCNUp4ZU81YmgzRUswRTFfS2c4R3ZnTFMwMzFHN0l5OUNrZGVMa2J5VVUtYU4za3g0VHRBSE9Md2hjT3JmeGNGM0s1Yjk5aER0VUV5X1g4Q1dTWFRMa0NFaUZCYTNBWl9FRkdKVjZyRXNKY3VTNU1hT2tpdDhUc0dUTlNOYUhQb2JJWXlVWThGaUFlVnhOX195d0s1LVJ2bWdVRTJva0xVbG15WlRv?oc=5",
-        "domain": "www.3newsnow.com",
-        "publisher": "KMTV 3 News Now Omaha",
-        "publisher_url": "https://www.3newsnow.com",
+        "title": "Maryland launches workaround for unemployment claims amid cyberattack outage",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTW5VeUU5M3lMUzlxQXNqV1J3Q0dvS2tsV091QnViNXlfRmdGdVczamlKVlliaEUwUldFeVNTQ0lqTnFHZS05M2l2QnR4T1BfNnpCcmtKbmRTN2gtNUZOdmtpVG00SlRHSk5ZNEktbVpoeThTN2d3TzRzYXMzeHE2OElIWlBRcFo1RTk4NmFGWVg1d2wxaTRNeXRhR0NpTGJDbnRLQlNpVUpadkVOSnNfeA?oc=5",
+        "domain": "wtop.com",
+        "publisher": "WTOP News",
+        "publisher_url": "https://wtop.com",
         "language": "",
-        "seendate": "20261218T101910Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
-        "domain": "www.ox.security",
-        "publisher": "OX Security",
-        "publisher_url": "https://www.ox.security",
-        "language": "",
-        "seendate": "20261218T114125Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-        "domain": "www.cybersecuritydive.com",
-        "publisher": "Cybersecurity Dive",
-        "publisher_url": "https://www.cybersecuritydive.com",
-        "language": "",
-        "seendate": "20261215T173926Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
-        "domain": "www.bleepingcomputer.com",
-        "publisher": "BleepingComputer",
-        "publisher_url": "https://www.bleepingcomputer.com",
-        "language": "",
-        "seendate": "20261218T112448Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdENicXY5ajlCYVpqOEw5UmRrV0p5bF9Yb2JjYzJjWHV4THpXakhvTWJhZHdpOVFfMHFGbm9fVXFvbzA2OVRXMzRTYUJQdFhMaHA5akh6N0FjdERDTUNNTElubVdhU0k5Q3hxVHdOaGdzd0txMWJoM1hCWDU0SFB2dDg2Y2MwZw?oc=5",
-        "domain": "ca.finance.yahoo.com",
-        "publisher": "Yahoo! Finance Canada",
-        "publisher_url": "https://ca.finance.yahoo.com",
-        "language": "",
-        "seendate": "20261218T024031Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261217T171524Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8talhXaUhUcXBGdHRkVVVwSXp0dlJzZE8wbFdFeFdHakFFMXlreUJRcUFPTzAxMDRtY3d3TXMwVGw3Wjhsd0NRem91SE5uOGZaWWQ5RTluSjVBd1hzWEtEVHJuNlRoX1EzQmxqMURGX2x3bkhqa3hHRmNEbW9UR3c?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
-        "language": "",
-        "seendate": "20261218T052100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-145930: Dirty Wrap Linux Kernel Vulnerability Enables Root Privilege Escalation and Container Escape",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5",
-        "domain": "socprime.com",
-        "publisher": "SOC Prime",
-        "publisher_url": "https://socprime.com",
-        "language": "",
-        "seendate": "20261217T180841Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-127507: Critical Oracle24Shell RCE Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlpxMElqUmtFaXRxaEJCYjFZMHIwYmRJNXR2eXBpZE1RS05SbkhuMzhBb2M2QldiS3RIWXRIb3JOOXQ3TE16NkxSVnV5eGRUb3F3RGhmUUxKTW5VU3dhWDM4UFJpWGl1R0gzMDFJQ3lPUFhPNGlSNFFDMkhXd1JVbFVMajE0QktNb0FZ?oc=5",
-        "domain": "socprime.com",
-        "publisher": "SOC Prime",
-        "publisher_url": "https://socprime.com",
-        "language": "",
-        "seendate": "20261217T180841Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1R6VlR0Z1dMcEJVMkhJNzVIT0VaTkJmdTZ2TUVXc1d0eUFVNGt4XzVRU0lqSHRUNGEyeFJVaTUwVzRHdzNGNUktRmcxcFJCNVVtaGl6ZEhBVExrN2RhOUVQbnh5bWxfVnpWY0dId1Njc2ZYQmxJYm9vOUFNYUdjXzI4MUY?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
-        "language": "",
-        "seendate": "20261218T051800Z",
+        "seendate": "20261218T193936Z",
         "source": "GoogleNews"
       },
       {
@@ -239,6 +199,36 @@
         "source": "GoogleNews"
       },
       {
+        "title": "MD creates alternative filing system for unemployment claimants after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVlhRlJYU0lnTHJ0cW1lVkhSUmkzWjFpTm85eU84b0pvTV81V2xjTFBzV2h5eW9XZVJIOHNZZmNFR2VOejVLV0dpdDcwNl8xWS11dHluU0RmenVoalc1cmdGNFhEcTlQRV9IMlliaVZGbUlPbG5CYU9ETkh1bjloWUNlVVREdk45OUE?oc=5",
+        "domain": "thedailyrecord.com",
+        "publisher": "Maryland Daily Record",
+        "publisher_url": "https://thedailyrecord.com",
+        "language": "",
+        "seendate": "20261218T165813Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
+        "domain": "www.cybersecuritydive.com",
+        "publisher": "Cybersecurity Dive",
+        "publisher_url": "https://www.cybersecuritydive.com",
+        "language": "",
+        "seendate": "20261215T173926Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8talhXaUhUcXBGdHRkVVVwSXp0dlJzZE8wbFdFeFdHakFFMXlreUJRcUFPTzAxMDRtY3d3TXMwVGw3Wjhsd0NRem91SE5uOGZaWWQ5RTluSjVBd1hzWEtEVHJuNlRoX1EzQmxqMURGX2x3bkhqa3hHRmNEbW9UR3c?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261218T052100Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5",
         "domain": "nebraskapublicmedia.org",
@@ -249,33 +239,73 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Omaha officials say system vulnerability allowed attackers into city, county networks",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGJvZFhxR3lxVkpKNHhVZGFKcWpRNHNtb0JoSUxJV2JYWnFMeXg3M1VWUUZYTm1TV0RFUk9mLUxCS1lheEJNdUVLWVlvcXc5VkRVaVlCdHM3WWdLZmFBdEl1Z1kyOGZyTHoxS2d6VXk0WkttMzhwNnpWUnpyMDdQNVZtdlpQWS1mOEVsTmloMlJXWDN1ZVFob2lKT1NVZnBvRWIxQWlweTlRSC1GMFZ5aENIWUFMZmd0Ml9mWW1jdDZwc3U2MXNpU2RtbUpfbFFkZmZQbmp3?oc=5",
-        "domain": "nebraskapublicmedia.org",
-        "publisher": "Nebraska Public Media",
-        "publisher_url": "https://nebraskapublicmedia.org",
+        "title": "macOS 27.3 update includes fix for scary Keychain master key vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUFQM0dVTy1tYnI2SkZnMFQtQk5DN2hES3NXR2RCd0lKcVp0b1YweGNuZEtsaF9udzg2alQ3Rm9uLUZmbmIwM2Y1OGcyNENyZzNtYTB1MUZVZHZZelZGVVBkWEFrZmFiZkFBSTJ6Vi1wM0Zob0RWdTZzY0xfUU8zVHRJV2VQU29FVXVKN2Zsb1JNcG5RN1pSNDJocUlBRGR5NWRLeXNmU2wwT3ZsR1QwM2RPT3h5Sm96eUVxeg?oc=5",
+        "domain": "www.macworld.com",
+        "publisher": "Macworld",
+        "publisher_url": "https://www.macworld.com",
         "language": "",
-        "seendate": "20261217T225642Z",
+        "seendate": "20261218T182725Z",
         "source": "GoogleNews"
       },
       {
-        "title": "HHS orders Kentucky radiology practice to pay fine, make corrections following cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd0FkbWdFcEpRYmJLYjFFblNQb2dVQkEzbEFtaDdiNXFvN2dXbU1VU0pFejlHUHVyT3J4MDdKN09pZy1idUJJNG95Zm43ZHpucURfamwzeTdmcTNlczFyTTAybFg2T2liM1B0czNmeGI2b1M2XzVIUDVPSGd4YW9YMzlpaGJ0VXRJU19vYWR0UWx2RVdwdEpzZVNpMGYzN3JoY3didDU2elFHVTZOR3h1X1d5S1lfenJTSGNnNFQ3d1VSSVl1NTJDRVFIb0ZtM0lXYWlCUF9CNGhPQllCeWVTZlIxczJ1VnR4MV9GLUpUQTZhcnlmYkE?oc=5",
-        "domain": "radiologybusiness.com",
-        "publisher": "Radiology Business",
-        "publisher_url": "https://radiologybusiness.com",
+        "title": "CVE-2026-131524 & CVE-2026-142383: Cisco and Fortinet",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNVNMVlNkaE44bFBIR1RDS3A4UmdXek9PR0hDTUpuWDFOWEpZQ1ZJOVh4cnhmTklrOUh6cUxpUlVaRTlTeXNfbU44ZEppd3FncGJxZjlfcm11SjNXMDZLUkpvY2Y1NUVHVTNLZjlzcDRtM3RCeUYwUDBVVQ?oc=5",
+        "domain": "socprime.com",
+        "publisher": "SOC Prime",
+        "publisher_url": "https://socprime.com",
         "language": "",
-        "seendate": "20261218T123641Z",
+        "seendate": "20261217T180840Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Omaha cyberattack linked to others targeting state and local governments",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVBJTjRzU1M0LXZoUEJDZG56QUVNVHluUWh3bDNmcDlBSld6Yk5kT1pXYTN4S3JwbEhmUDgwX1U5a2F4WmhVSVg1Zk02V2RpaUtybWVHd0J3UHU3WFRFYW8xX3dYc3lwblVDcUlDQmRtQnlmZW9TUzZ4aXZ5SXBpcjFOOUNIUkVlTlVYV3I2NkJhclg0TWV0UXY3NV96WGV4VklLck5YUUpvZ2NyT1NLMDNsRQ?oc=5",
-        "domain": "nebraskaexaminer.com",
-        "publisher": "Nebraska Examiner",
-        "publisher_url": "https://nebraskaexaminer.com",
+        "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVBQ1c5LV9udURDdjQwS1pPclIyZm41bi1uX3gteUQtcG16RVJXdFJveU5uS1ROTHg3WGFCNS1FNUczNDhiRlhKbk4wUWthQURRMU96R2E4WlVXdzNzRzVIYzlLaHpfQXJtVzRQcDVZTUl2QjVVTEZxZnVNNFE2S3M3S0Q3TFF5bEVsdnFNY21SdExVV2IwN0hic0lVR2Q4ZFA0emRNemVUM2V6UTU1WVpDNk5UYVlKQWRaYVFB?oc=5",
+        "domain": "www.euronews.com",
+        "publisher": "Euronews",
+        "publisher_url": "https://www.euronews.com",
         "language": "",
-        "seendate": "20261218T002115Z",
+        "seendate": "20261218T072014Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261217T171524Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Critical Cisco Vulnerability Under Active Exploitation",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80VEZYeEJibWNHMlhtVktJaW56TTZqQ3NWTXczYWQ5a3ZGbFNPTEFGTUI3VlFaSWRDNk5OV3BDQmo4dU5lOEg4Y1VHa1Fmb05DdjYzTU1yLWFuVGpmZV9UTDUzRy1JcHlNWXJ4VHJTUWNMSmpCN2RONTE2TU4?oc=5",
+        "domain": "www.infosecurity-magazine.com",
+        "publisher": "Infosecurity Magazine",
+        "publisher_url": "https://www.infosecurity-magazine.com",
+        "language": "",
+        "seendate": "20261218T131500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzN3SHU0X1A1X3RrSHlXbnhQUzl0elpjMF9yZG9fcW5ZLURUdXFseDJNX1pmeHJMS21rTkhYTHhJZ2p0OHAtZEw1NVFuUGNjRFFqU2Y5azZyZm9wZl9zdnFzRGhva2hFRzB3X1hKZVNnY0hpZmtVTHhqdUJGREw0TzM2cHg?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261218T085600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGVOekpaaVBWY3lSSElJa0JPS1RMRFVmR3VlSEE3dDdVNVB6cmlSeWxYWFliS1N0cERUd241R2hmRW9TaUo2SkFEenVZSXRlRld3Um03SjEyNDhZZk5GekdGTlMwQ3FNd1FFWm4tSGZnbVpFaDNEYm5naGFhUFUwQjc0QTB1SzZoc1FwRnVVWjk?oc=5",
+        "domain": "techcrunch.com",
+        "publisher": "TechCrunch",
+        "publisher_url": "https://techcrunch.com",
+        "language": "",
+        "seendate": "20261215T204947Z",
         "source": "GoogleNews"
       },
       {
@@ -289,13 +319,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "A new kind of cyberattack is targeting coding agents",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGVOekpaaVBWY3lSSElJa0JPS1RMRFVmR3VlSEE3dDdVNVB6cmlSeWxYWFliS1N0cERUd241R2hmRW9TaUo2SkFEenVZSXRlRld3Um03SjEyNDhZZk5GekdGTlMwQ3FNd1FFWm4tSGZnbVpFaDNEYm5naGFhUFUwQjc0QTB1SzZoc1FwRnVVWjk?oc=5",
-        "domain": "techcrunch.com",
-        "publisher": "TechCrunch",
-        "publisher_url": "https://techcrunch.com",
+        "title": "Belgium Tax Authority Cyberattack Exposes Personal Data of 600K Citizens",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkV5THE0UmI4VU1sTXhQVllMUjZrU3VrME9ENkdDU0tDU3FpeWhXZU5hVTM1cjJKZHpnUHEyQ2tBYzJVRUVWMEJIaWJVWDk0OV9EQ2szMkJDYzZjaU9OcVNLZ1lldjlFOWJuZmpzRElSOTB3MkdUQ0lvUWpfcmR2VzdEUVFKdTNTYzM2T056QmFweEJXUU5kUkkxRnBSLUZO?oc=5",
+        "domain": "beinsure.com",
+        "publisher": "Beinsure",
+        "publisher_url": "https://beinsure.com",
         "language": "",
-        "seendate": "20261215T204947Z",
+        "seendate": "20261218T195937Z",
         "source": "GoogleNews"
       },
       {
@@ -319,6 +349,66 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Christmas chaos in Australia as cyberattack hits supermarket giant",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1FJRG1waXlvb1dYSWlHRGtrUkZpa01FdV83UHRfWkphS0lUWmVibkZTeEY2dWVSNGdqZTdyd05RdVNVMmpCczBZLUhuWi1CeXpsNXBwY1BrSk1zSHdUMFdxZjg3NnhHbTNqMjZyQkgtbm9OOGVEdEJQUHk1aVdnU2RRLUF3c0tzZ18yQUxORVQ1eHRZcEVFdGFYRVpXMTdfODU2NlNB?oc=5",
+        "domain": "www.dw.com",
+        "publisher": "DW.com",
+        "publisher_url": "https://www.dw.com",
+        "language": "",
+        "seendate": "20261218T162103Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack will delay payments to Wyoming vendors and contractors — but not state workers",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzB6b09TQWtpajhZcThfcU5oeWJQT1htekI5NVdlb1ptb0M1cHlWWDBwZEZZMGdIRW1GUU1zNHNEaEV4MkM1VUZ5bTI2ZXdOeHBTVHJ1TVpZRHN4Zm43cWRTZW5EOEZ0Q0djNXdxakM3emFJQWtjVHR4MnMtWTU3b2p3Q3l6QWxhMVhMV3NjaU00dWpEbWxtUjMzSTVwNU9nRUUxeGQyMjJCblZDVnZibVN5emR1RndJbGVDcGN2MmdKWEVRZmpYdlVHY21GdTQ?oc=5",
+        "domain": "oilcity.news",
+        "publisher": "Oil City News",
+        "publisher_url": "https://oilcity.news",
+        "language": "",
+        "seendate": "20261218T143500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFVNUGRIcGNUUllVMi1RT1RqVDdURjBmV0VhWWhqS21JY01mUkZPWW1iam1GanJRTDFibDQwVHdQNnZZYVo4bThMRndJN1ZPOU1BRGZCVk1KbzhRR2VOUVZQZ3ZHOU1hMFMyeFI1bnBvQVdxSXpXZVdINmFJWE5wOUtuOFFYa0pwRGJ3Mk1oNWRVdw?oc=5",
+        "domain": "www.helpnetsecurity.com",
+        "publisher": "Help Net Security",
+        "publisher_url": "https://www.helpnetsecurity.com",
+        "language": "",
+        "seendate": "20261218T130258Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Maryland restores most unemployment benefits as cyberattack recovery continues",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNmdHem1GeWs1VFl6TmpiX0tOTTBvRHhYVmlDVmRKZDZGaTRfVHVNX1NRc0gzUnViTkxaSC1pb3RDcGhpNkNOcVl6blhZWHVheWZ0VUZHSXU5RlJ5SU9FWEVsbTNtbXhDVjQ3ZVBNdG9RS2lwckNQc29QRmNGdi1kcElzTjlvbHNvYzh2dTZCUFdqUjY0QlF1S3pBMHByT2d6czZ2M3hJckFWa041RXktTG9mcXF1Tm5qd3BsX0JEcTdTRFE?oc=5",
+        "domain": "www.thebanner.com",
+        "publisher": "The Baltimore Banner",
+        "publisher_url": "https://www.thebanner.com",
+        "language": "",
+        "seendate": "20261218T163200Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
+        "domain": "www.bleepingcomputer.com",
+        "publisher": "BleepingComputer",
+        "publisher_url": "https://www.bleepingcomputer.com",
+        "language": "",
+        "seendate": "20261218T112448Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "HHS orders Kentucky radiology practice to pay fine, make corrections following cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd0FkbWdFcEpRYmJLYjFFblNQb2dVQkEzbEFtaDdiNXFvN2dXbU1VU0pFejlHUHVyT3J4MDdKN09pZy1idUJJNG95Zm43ZHpucURfamwzeTdmcTNlczFyTTAybFg2T2liM1B0czNmeGI2b1M2XzVIUDVPSGd4YW9YMzlpaGJ0VXRJU19vYWR0UWx2RVdwdEpzZVNpMGYzN3JoY3didDU2elFHVTZOR3h1X1d5S1lfenJTSGNnNFQ3d1VSSVl1NTJDRVFIb0ZtM0lXYWlCUF9CNGhPQllCeWVTZlIxczJ1VnR4MV9GLUpUQTZhcnlmYkE?oc=5",
+        "domain": "radiologybusiness.com",
+        "publisher": "Radiology Business",
+        "publisher_url": "https://radiologybusiness.com",
+        "language": "",
+        "seendate": "20261218T123641Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
         "domain": "www.forbes.com",
@@ -329,23 +419,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US Jails Russian Hacker for 100 Months Over Cyberattack Plot Targeting Ukraine and the West",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYVFqNk1feEdMNDNnZEJ4Y2ZmVmtyYnFVNldrMWlRRFRiN1NlOEU1bXZ6MnVKdUhWT1NTa3kwSFNJeWtXQkZiYkNwLWdhenZFTG1yMFJEU0hleTMzYWtabGpLRldQVmJjdFJvQmJDdGhBZ3REVEJHSVZOX2JHT1B0VEFHaHJ2VDJFSG9XU1FpdHZuLS1wd08ta3ZoUFZ4NEZvTE5LeWJXY2hGMURyeXlDUEpuRVVGWU1MT1hVeURSREZMejFqUHNMaQ?oc=5",
-        "domain": "united24media.com",
-        "publisher": "UNITED24 Media",
-        "publisher_url": "https://united24media.com",
+        "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1R6VlR0Z1dMcEJVMkhJNzVIT0VaTkJmdTZ2TUVXc1d0eUFVNGt4XzVRU0lqSHRUNGEyeFJVaTUwVzRHdzNGNUktRmcxcFJCNVVtaGl6ZEhBVExrN2RhOUVQbnh5bWxfVnpWY0dId1Njc2ZYQmxJYm9vOUFNYUdjXzI4MUY?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
         "language": "",
-        "seendate": "20261218T100432Z",
+        "seendate": "20261218T051800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Ransomware group ‘Akira’ targeted in global operation",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
-        "domain": "www.europol.europa.eu",
-        "publisher": "Europol",
-        "publisher_url": "https://www.europol.europa.eu",
+        "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261214T140548Z",
+        "seendate": "20261217T220556Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Data of 600,000 Belgians stolen in cyberattack on federal finance department",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWjdjMlVjLUVDWDJmX1NwNndnYVNfeVBUb1hEakl3b0RTN0xKVlJCdVJkbTdyUjFBcmIxdWhTdWVDbTdtRGgtWENHa0xmb0oyaG9BV3A2U2pPajQ5TTRaY0I1a1pzeUpnOFBoN0lsTTl5QVlvMlVhMUhWd3hmS0EyU3pObXhaRVZJVTRsZllfUHgzaVJpamVJSnhLQTR3UGNBbnNQZ0xGSjRVMkZuaTJYRmhCdlJOcnM?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "language": "",
+        "seendate": "20261218T172702Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Xanadu Rallies Amid Banks' AI Cyberattack Warnings",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjdYeXpsNlhLQVk4QlVMSHdWSG90YTdVSEZ4OEVEQm1oRXRmWXZULUtOVUpsVjJjUW1uTWlFQWdJeHoyNU5ON2kyeWZzVU8tRlBneXhJTUpvZFY0cDZfN3pxZjE4elFHU2xoS3k2cW9QTnFEei1uS0hWVW92ZVdZa0lZZzdFUy1DS0ViSjZDYVBOVV9LR0xMV19wMVBIdE9Lblk1QlhhMjF2eG5MUnVZ?oc=5",
+        "domain": "www.benzinga.com",
+        "publisher": "Benzinga",
+        "publisher_url": "https://www.benzinga.com",
+        "language": "",
+        "seendate": "20261218T192337Z",
         "source": "GoogleNews"
       },
       {
@@ -359,13 +469,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "City, county officials identify source of cyberattack causing metro outages",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNczhJOHVRazk3WGxuN3JCRTR1YmQ4Nk5DY1kzUy1aMW4xejhzdjAtVjFCdG90WUEtUkhwVTdsV2pwWWgtYVZVdjZSNVZEdzlCbHZNbEc1ajNXUS1aV0lqd2x5VzFIYXFUUk9Fcm9NQzJzWm40UUhJaUVONGtzVVhBam01ZGRzc2kxLVNveQ?oc=5",
-        "domain": "www.ketv.com",
-        "publisher": "KETV",
-        "publisher_url": "https://www.ketv.com",
+        "title": "Ransomware group ‘Akira’ targeted in global operation",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
+        "domain": "www.europol.europa.eu",
+        "publisher": "Europol",
+        "publisher_url": "https://www.europol.europa.eu",
         "language": "",
-        "seendate": "20261217T232200Z",
+        "seendate": "20261214T140548Z",
         "source": "GoogleNews"
       },
       {
@@ -379,153 +489,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Critical Cisco Vulnerability Under Active Exploitation",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80VEZYeEJibWNHMlhtVktJaW56TTZqQ3NWTXczYWQ5a3ZGbFNPTEFGTUI3VlFaSWRDNk5OV3BDQmo4dU5lOEg4Y1VHa1Fmb05DdjYzTU1yLWFuVGpmZV9UTDUzRy1JcHlNWXJ4VHJTUWNMSmpCN2RONTE2TU4?oc=5",
-        "domain": "www.infosecurity-magazine.com",
-        "publisher": "Infosecurity Magazine",
-        "publisher_url": "https://www.infosecurity-magazine.com",
+        "title": "Personal information surfaces on dark web following East Greenwich ransomware attack",
+        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSmZQNEM1Y0hFaEE3MEYyaVJoMEhBX0Nnb2V0eXlCWE1zajJCbk80VDBkNmpvMGVMWHNENFdEckl0eDhfSzBSeXc3QzhYSm1QSkc3aUFER3ktTkFtdFZlUjRjTF9rRzRNcTJqYXdiRmRDdThIT1hoLXZpWThOeUloVVQ0Z21JMi15WDBRN3V4VVlDWENfbWZRLUVIUTM3eWRZSjJJOGFDbklsSVQzTzlSTy1XaDRkblh2TW9tLUtGZkJEbjFXVE9kcWJtcmtzWFY4cjJUTkpxMFpPVFcxUHJhTkd2ajFac1lLczQxZEx4S3JGaWtYeTJiR0RxTHNVWVJEWjVkdzBjMGIxdHRWTXd3NEZzZV96YUZvWjJtaFktQjc4R3ZmYW1mYks2NWJ5MGxTd0JiaWJnRmtybV9wUUlTOW9tbHJ6bmpSWU5BaGdDN3ZCVDkt?oc=5",
+        "domain": "turnto10.com",
+        "publisher": "WJAR",
+        "publisher_url": "https://turnto10.com",
         "language": "",
-        "seendate": "20261218T131500Z",
+        "seendate": "20261218T222634Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "Senate Leaders Seek Grace From Bills For Those Missing Unemployment Payments Following Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXUzQXQydGl4OVNVRFBwOWRINjV2aTNRYnBSdUZKeWM0RzQ4SkQwSF9JYjBJWkFDcEZMNVptWC1MM0pEQUZ4WnRzdHI4U2kyTmcwRVBBRV9ydjZ3XzVzT0hkaXFKOUpncE9WMmJZZWg3dnNfWWxEWXBMdzVuMk02QnBIbm5mYXhCN0pGakpIQm9IWWtXMDB6RVY1TlZJTHQ2dDZ4VGpuTmkxS2MtczJXdXR5UnMzOS0teV9tc29mZTc1b0JQcVBwM2JnNXhpUlVD?oc=5",
+        "domain": "ctnewsjunkie.com",
+        "publisher": "CT News Junkie",
+        "publisher_url": "https://ctnewsjunkie.com",
         "language": "",
-        "seendate": "20261217T030800Z",
+        "seendate": "20261218T140000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Local companies navigate the unknown on property deeds during metro cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81bVZWSU52TS0zRzFFOG9TWXBpN0JHRm9ZaU1xOXVqUmg0VDdfaHhXajV1M0t0eVVJOU95X3NsOGZCLVU4YXp1X3g0d1BZaGNwbHp5U2xKWjVBY3kxbFF3bUdLT0xNNlFTS0dMOVBmTnlVa2o0b0piZ0cwbTBQakk?oc=5",
-        "domain": "www.ketv.com",
-        "publisher": "KETV",
-        "publisher_url": "https://www.ketv.com",
+        "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdENicXY5ajlCYVpqOEw5UmRrV0p5bF9Yb2JjYzJjWHV4THpXakhvTWJhZHdpOVFfMHFGbm9fVXFvbzA2OVRXMzRTYUJQdFhMaHA5akh6N0FjdERDTUNNTElubVdhU0k5Q3hxVHdOaGdzd0txMWJoM1hCWDU0SFB2dDg2Y2MwZw?oc=5",
+        "domain": "ca.finance.yahoo.com",
+        "publisher": "Yahoo! Finance Canada",
+        "publisher_url": "https://ca.finance.yahoo.com",
         "language": "",
-        "seendate": "20261218T011800Z",
+        "seendate": "20261218T024031Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjZHSl9BVU82YkdRUHRNYTRTYlNhZGdWSjVNckZFVHZkNkpqZFNibnVhLVhxUXpsS2MzS01lbnFudGgtb1U4VldHbFIwUUlJZWpqc05DbEpRRnJuYjl0b0oxeV9HbDN6WlFGeWQxbjNseFFZU19jOHV3Wk5WaXlNMnM2dEt2TU1NS3lHVWpRUm9fODNOSDVvU1NZMEdqdFMtWkhHZzVkQ2Y3aWdCZ1hpcA?oc=5",
-        "domain": "www.bleepingcomputer.com",
-        "publisher": "BleepingComputer",
-        "publisher_url": "https://www.bleepingcomputer.com",
+        "title": "A Security Adds AI Testing for Vulnerability Prioritization",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZjJXLUhBUm9sQlJjQ2N4cDBNSXA4ZElBUE5ZTWhxbXItLURPSmZ1S0ZNcU5iS0NaRGF3SW02MHgwREZsNENHT1V4NDM0cGxQUHRlVU9scFowVGhKMk42dEFWTHlxbGdzU3RUOEw1aTZNb0p4RDFfZ1p2TVdUcmVZOUZYcmlRc09TcmU4SHZpaXFUSUZRanM3clNVVnVONHc5RWl6RUVnVlFKVU5VbS1Z?oc=5",
+        "domain": "securitytoday.com",
+        "publisher": "Security Today",
+        "publisher_url": "https://securitytoday.com",
         "language": "",
-        "seendate": "20261217T013434Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYd1FncENvSm1wZGpzV0N4UGVDeE85dlZQWmVDSHhPY1BiQ0plOFMwc3IxUEtpWEtMOFoyd0J6U2JqeDN3OFZNZWRjNGYtb1BWcDdhb2ZiM08xZ0ItXzdlN0FBQ3dvZw?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261217T180110Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0hsYjdSRkVvdVRKNEQ4aF9TUkpJRGVjaVR5dFZEV2xCZ240aEd6ZGVXcE52YlE0UG5XMEMwV1B4NWRVNXlKVXNmekJRNDRJclFCekRFRTRsZGhFQU5kN2gyRE1JVE9lQldGX0RvZ3dEQThreEZVOUwwMG91MWtMQi1DekZfSkxLQnRoRVhpTl9EQXR3b2kxaTR3bjJDbmJWWV9PS2lueWo2V0XSAbABQVVfeXFMUENyNzNEQlZ5bVVOWmJwRC1vY1FMRFpnRE1nQ2VUaDFmY0l5X1lCWGRXV3c4ZU9LV3RVODFsV2NuUlJsOUtyTkNENURocnhkN3pScmtVV2Etb2VrZl91eGNpYVpfanB2Z1JHLVl4NXg5TmFEZ21RYmlscEdzMlRJRFVIU2hua1VQSEFTUlFTY0Q2RnY3QjRIb2xBWEd6cWxjeU42OFZXZ1JrWnh5MDk5cWg?oc=5",
-        "domain": "www.cnbc.com",
-        "publisher": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
-        "language": "",
-        "seendate": "20261212T120001Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CT expects to restore unemployment system by Tuesday after cyberattack compromised 66,000 accounts",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMGwwRk9iay1hVUlnNGQwVkQ5dHBTOXQtZ3dyTHVSeVlGSXhheENrZ3dtaEZYV2ZtQmRlUTFQcnBsaWJkNVhOaTRoRGVtelpTLU5Sb0NnNDRoRmRSOUtoTmhna2xNVzNOUzY5SmNMWkpCZnNZT2pyV21LVE9mWk1tdkQ4ZkJCVk9HTVJ1bXBoNDk2TG9CZ3FUeVZPQjBwaDVqN19JUWRMS0doTWd3R2lyQjJvdTF6NUFqWXdTSExELTRQTkdMTTdhcm4wMUhHTE5k?oc=5",
-        "domain": "hartfordbusiness.com",
-        "publisher": "Hartford Business Journal",
-        "publisher_url": "https://hartfordbusiness.com",
-        "language": "",
-        "seendate": "20261218T112256Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTE2TFNMTld4M2VBZEhXTDBLYW1BMFBMU3BYTldyTmEtcVNNSWxjTWVHX0phRGc5Z3NjTHlydmNTSnlPckJ5ZFJYQmdpcUk5bTh3ckstNlgyR2pfQW9mR0doRDZGQzBlNjU1b1pfcWU3ZEVEY29fZWEwVVVFSmhscWFaakw3Z1ZqcVlOaXMxdjM2RV9K0gGaAUFVX3lxTE1HcE5ic1RqZVRkQ0NSXy05d3R3VXh6OGFFMS1PZEN4dEVqSlY4N3BiSm51WUxXOUpockN3RnVYSEpkdENNVkFJMWVsR0xWNWR6MXNsYzFsZFFaU2lsUHNjN0tVSWhKY09FS0gzMEZKbl9NQVhuTVRrUEVHdGlzOUhlWWk5WFYtb3ZqQzFfbTBIWnhOcDdQYVdnTXc?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261214T133005Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "SAP NetWeaver AS ABAP vulnerability (CVE-2026-120017) in active exploitation",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBINmdmUXc5ZC1jY0pHZjRiMDYyeXY0dEZLRzFpWUdPbUxmVGlTblNPSkthOVZGNjdxQXdWUk4tWFVEZGJtWmwtX2dfVTZwNjJtNzB2clV1QlF1dC1kYVZLancydFpuX1Q2TS1VaFRNOVpqVjY5bHJDQQ?oc=5",
-        "domain": "www.sophos.com",
-        "publisher": "Sophos",
-        "publisher_url": "https://www.sophos.com",
-        "language": "",
-        "seendate": "20261216T195029Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSW5wbU9jVDZDQUVOVGFNSWFZV01UTzNlSXZuUVE1ajZuWGlZb2FKRlRaanFrNnRGNnBBU2pFUkVlSTJJT1VxUXZ0M1pyZ0hITWpTaGtzTVFXa1lncVRhSDF3ZEo4ZVN1bGR0bEc5Y1JiZjBMTURtMmtKUlNtR1pxUkJoNlY?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
-        "language": "",
-        "seendate": "20261217T194800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Department of State takes multiple computer systems offline amid cyberattack concerns",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0dmVKMWp3OG5nLUR5Z1lLanZUbmctUG84MElfRGpmdzNGZmVld2tHekhSdkhqTHk3NnhHa3ZramtLWVFmSmVkYjExaTBMMEoxYURnbzBad0g?oc=5",
-        "domain": "www.trtworld.com",
-        "publisher": "TRT World",
-        "publisher_url": "https://www.trtworld.com",
-        "language": "",
-        "seendate": "20261218T052849Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2hZUERpWjZ4RGZBbkJDQ1ZRNTZoSGRuZi1vanVNd3N0Qnh2ZS13SWR2S1B2WUxZOENoTFhxdUI5UjU1NTJGbWE2OFBvd2VFUXpsa0p4MkJOYUhvbUliZGZUZ3BDOFVqNlE2WXBNcUZqWl9LRXNPVmZHQjQyTzRaZ1ZmY1czS1hPMHhZWUotZ2c4SWZzVnpHdlpVenLSAaIBQVVfeXFMTWRoMjd6dlM5X1lnMHF0MTZMSHNjelFYa09FTTU0azA3a3MtLUxwMGJ6a2ZoMFRQeEFrNDIxRWZWNGNrS3RhWjE5NXVmZ0FnTzJYN0JBS1BKTFJOU1ZpS0ZOakd4dXVNY3JUamlUS0hxV1JEWFo3OUgxbTRLdThEWjRxWWk1MUVtRWdaSUc1LTRJY0dkV0hWTnZoeTJERjBNc1FR?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261217T123451Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
-        "domain": "www.bleepingcomputer.com",
-        "publisher": "BleepingComputer",
-        "publisher_url": "https://www.bleepingcomputer.com",
-        "language": "",
-        "seendate": "20261216T082914Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Source of Omaha, Douglas County cyberattack identified",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TWkJnXzlpelJyX1pidUo3Tk1qbFdBekw0YXVuV01kUHBxSWUxYU92cWNRN1ZTRGdoZl9kV3BkX3NVcXJFaTRyMFhOeVdyZ1dfdjhTZFVWdWQ4eU0yOE83dTNNdUdyc3pJa1NQTV9fb1EwZDJKSElv?oc=5",
-        "domain": "www.wowt.com",
-        "publisher": "WOWT",
-        "publisher_url": "https://www.wowt.com",
-        "language": "",
-        "seendate": "20261217T191100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The Justice Department Was Targeted In An AI-Powered Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHZXeGhfM1V1YnBwTnFaSVlWMGUySkg1RmZmNTFucHVRclMyeHdxY3Jzc2NuYkdRTTZTZEd4TXJUa2pPVHltTU5XMzdMcFBKMDl1LTlGck5SRU9wRXFkVF9NejJmWGtOQVdkaWIwN05TUmJSZ0FUd0VxLXV4YUxwSE9kVVVfWHhEaEZwcw?oc=5",
-        "domain": "www.engadget.com",
-        "publisher": "Engadget",
-        "publisher_url": "https://www.engadget.com",
-        "language": "",
-        "seendate": "20261217T013900Z",
+        "seendate": "20261218T190649Z",
         "source": "GoogleNews"
       }
     ]
@@ -538,37 +538,67 @@
       "publisher": "CT.GOV-Connecticut's Official State Website (.gov)",
       "publisher_url": "https://portal.ct.gov",
       "language": "",
-      "seendate": "20261218T105710Z",
+      "seendate": "20261218T210601Z",
       "source": "GoogleNews"
     },
     {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5",
-      "domain": "thehackernews.com",
-      "publisher": "The Hacker News",
-      "publisher_url": "https://thehackernews.com",
+      "title": "City, county officials identify source of cyberattack causing metro outages",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNczhJOHVRazk3WGxuN3JCRTR1YmQ4Nk5DY1kzUy1aMW4xejhzdjAtVjFCdG90WUEtUkhwVTdsV2pwWWgtYVZVdjZSNVZEdzlCbHZNbEc1ajNXUS1aV0lqd2x5VzFIYXFUUk9Fcm9NQzJzWm40UUhJaUVONGtzVVhBam01ZGRzc2kxLVNveQ?oc=5",
+      "domain": "www.ketv.com",
+      "publisher": "KETV",
+      "publisher_url": "https://www.ketv.com",
       "language": "",
-      "seendate": "20261218T052100Z",
+      "seendate": "20261218T161200Z",
       "source": "GoogleNews"
     },
     {
-      "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
+      "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
+      "domain": "www.ox.security",
+      "publisher": "OX Security",
+      "publisher_url": "https://www.ox.security",
       "language": "",
-      "seendate": "20261217T220556Z",
+      "seendate": "20261218T114125Z",
       "source": "GoogleNews"
     },
     {
-      "title": "CVE-2026-131524 & CVE-2026-142383: Cisco and Fortinet",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCNVNMVlNkaE44bFBIR1RDS3A4UmdXek9PR0hDTUpuWDFOWEpZQ1ZJOVh4cnhmTklrOUh6cUxpUlVaRTlTeXNfbU44ZEppd3FncGJxZjlfcm11SjNXMDZLUkpvY2Y1NUVHVTNLZjlzcDRtM3RCeUYwUDBVVQ?oc=5",
-      "domain": "socprime.com",
-      "publisher": "SOC Prime",
-      "publisher_url": "https://socprime.com",
+      "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlhRNVBUN2ZGOFU2ZlcxVFpsR3prUUdIaE1GQV9YdlJNY1FOLVZCdDFkNGkzR2ZlLXZCWldKYktXZ0Y5NlhGU0s4UjZlVENKVWxzUnFMRS1ESE5kTi1GR3JMZnRPX1g3dTlYMFFmNURuM2hQZ2kyOC1abjFUaXh3N3VxR2NCbHd2UWh0dHlOOTIxN1RMZkxEcHhOcXdtSnh1R3J0QWdJRWtabWt1WHc?oc=5",
+      "domain": "www.cybersecuritydive.com",
+      "publisher": "Cybersecurity Dive",
+      "publisher_url": "https://www.cybersecuritydive.com",
       "language": "",
-      "seendate": "20261217T180840Z",
+      "seendate": "20261218T165445Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Customer Data in 2 State Health Exchanges Was 'Exposed' After Cyberattack Hit Tech Vendor",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSnh6eUdWdkZNdHpfMnByQ29KQUtrZEhTUU9tb0ZQbUJlNi1PQlM3ZDRtUGdvVzFUYUJUUVotZnhYa3RDeldJSzQwbzhyLVBOZmo5LU9GVll5VDEtaTFvbFNHVDRidG9mdlFuTTJ2OElOMDJCbjRlYlJ5anNlWjBlRTUwenlwMndVQmFPLUJQWlJnTm9LSm0ybjhJQ2t6M2V0em1VUlNFT0pXdEpZQnZ6dEVQT2pab1ZETXR4Uks4WHFKRHoxemVRSWU5UnVzRlBwUDhjUg?oc=5",
+      "domain": "www.usnews.com",
+      "publisher": "U.S. News & World Report",
+      "publisher_url": "https://www.usnews.com",
+      "language": "",
+      "seendate": "20261218T210800Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Omaha-Douglas County cyberattack: Attempts made on UNO systems",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0hRWUprYlBZUnN1aXJ4LUhGTHhVMlJUVlJVNU5CN3Y0MUw2VWlSM1Mzbi1hMXJ3NUd1cndqTzhCaVV1dEpYTmdyN0hfdl8xeVJPUXgyTVJlcENjc0lWLUNGUTlYbmRzYVV2UGE1UG44WmtkYU9CZllhV244SE9NNkh5ZWhZaWJJZ0JFMVA1MVlxYnZ5LUE?oc=5",
+      "domain": "www.wowt.com",
+      "publisher": "WOWT",
+      "publisher_url": "https://www.wowt.com",
+      "language": "",
+      "seendate": "20261218T213600Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Watch an AI simulated cyberattack on US National Security",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZERRaGZxbjM4aGtEM1l6VjJOSmd4RzBWMjJFaDlULUJIazk0WlpYendGYVY3NDJXQ2Ewa1JqVzhnU2xERWRUYlU2VVZzYUdsa3dndnBSQzg0RmFFOUdXcUlFa09vaFNoU1lBVm82N2lqRGcwRjRlSmk1aVA0c3hZTEl2Z3c5dV80TnlKYVVDT0F0VUh1aUltMERPZUl3dw?oc=5",
+      "domain": "www.cnn.com",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "language": "",
+      "seendate": "20261218T161400Z",
       "source": "GoogleNews"
     },
     {
@@ -582,13 +612,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlpRnJHWkhhZ18wNGlCTHNKakpsRU5IS3N1VHRPWmpQREYtRzVqdUpzeUxBd3h2bnMyREhTOUxnZi1Yejg1TllTWlgxcHNpVmh2THU2OTc2UE9jRFVtdWZwVWxGeTY3MDRLZ1pKSnJUc1premNWT0dObFYySjctY2NiVHdaLUpmQ19maUh0RmVSTDctNVdGMFlvYzVuYVE3R1plRHRwclJIRENiVUZGX20yMjZSR2tPdFp5VUd1YTc?oc=5",
-      "domain": "blog.qualys.com",
-      "publisher": "Qualys",
-      "publisher_url": "https://blog.qualys.com",
+      "title": "Cook County Circuit Court clerk's case management system restored after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGVRVkhIczc0dkJrOWpHcFczS09IcG44ZmFlU0dQZWVSeURneEdOdTEzUldiMjdkdkV2Sl9yR18xVTJXNndyM3phN1laY1NfNVhBdndUT0FvcnhCVmVBTmI0MHZMTG00cFlLSldaZTV2M05lTHBFNHJDSzFKOFAwT2VWTlJVNnBucTFZWFRpYkJSYUZibXpHRFZMdExvNWFjVjRUTXluYjF3cWpkbXo4blFSZzA?oc=5",
+      "domain": "www.cbsnews.com",
+      "publisher": "CBS News",
+      "publisher_url": "https://www.cbsnews.com",
       "language": "",
-      "seendate": "20261218T091145Z",
+      "seendate": "20261218T184257Z",
       "source": "GoogleNews"
     },
     {
@@ -599,6 +629,26 @@
       "publisher_url": "https://www.securityweek.com",
       "language": "",
       "seendate": "20261218T114157Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlpRnJHWkhhZ18wNGlCTHNKakpsRU5IS3N1VHRPWmpQREYtRzVqdUpzeUxBd3h2bnMyREhTOUxnZi1Yejg1TllTWlgxcHNpVmh2THU2OTc2UE9jRFVtdWZwVWxGeTY3MDRLZ1pKSnJUc1premNWT0dObFYySjctY2NiVHdaLUpmQ19maUh0RmVSTDctNVdGMFlvYzVuYVE3R1plRHRwclJIRENiVUZGX20yMjZSR2tPdFp5VUd1YTc?oc=5",
+      "domain": "blog.qualys.com",
+      "publisher": "Qualys",
+      "publisher_url": "https://blog.qualys.com",
+      "language": "",
+      "seendate": "20261218T123917Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0LXJxUnphVmFIb0RXWVB3aFlqdkxWc0tIbHRBbHVLb2o0MTNJMHA3aGRtS1RBZTdBWlNqRzNzak5qQ1Fxb2lGSmdvWFpJOHhFalY2RWVjNVJYUE44Q3cweUtxYzRFeEd4VVEtU1o2RjNfdGw5YkE?oc=5",
+      "domain": "thehackernews.com",
+      "publisher": "The Hacker News",
+      "publisher_url": "https://thehackernews.com",
+      "language": "",
+      "seendate": "20261218T052100Z",
       "source": "GoogleNews"
     },
     {
@@ -622,63 +672,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVBQ1c5LV9udURDdjQwS1pPclIyZm41bi1uX3gteUQtcG16RVJXdFJveU5uS1ROTHg3WGFCNS1FNUczNDhiRlhKbk4wUWthQURRMU96R2E4WlVXdzNzRzVIYzlLaHpfQXJtVzRQcDVZTUl2QjVVTEZxZnVNNFE2S3M3S0Q3TFF5bEVsdnFNY21SdExVV2IwN0hic0lVR2Q4ZFA0emRNemVUM2V6UTU1WVpDNk5UYVlKQWRaYVFB?oc=5",
-      "domain": "www.euronews.com",
-      "publisher": "Euronews.com",
-      "publisher_url": "https://www.euronews.com",
+      "title": "New unemployment verification options available amid cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVdMbWpmQzdqSDE3VVVYTnYwYTVMUTdmeE56X3RuWWpXZWJHYmdDbE56T3hpVVdqRkpOU1JQVWJlQ2E1am1DbXU0a0g5NGM3dkd1NVRHamhTR2hlRWZlTjZISklUZHpXMk1jbTFybVFEQ09ZejE2UzNDOWI4RV9CVF9XNzJITDNJZ3JyUTd5WmxGdHhSQ09FeGg1YTBlOEtQ?oc=5",
+      "domain": "www.wbaltv.com",
+      "publisher": "WBAL-TV",
+      "publisher_url": "https://www.wbaltv.com",
       "language": "",
-      "seendate": "20261218T072014Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Officials identify security flaw behind cyberattack that disrupted Omaha, Douglas County services",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHR5SS1NMC1oWmVhQTVUVE5XdU85ZFRFS1VHNG9LWmJYeFBPeUFCNUp4ZU81YmgzRUswRTFfS2c4R3ZnTFMwMzFHN0l5OUNrZGVMa2J5VVUtYU4za3g0VHRBSE9Md2hjT3JmeGNGM0s1Yjk5aER0VUV5X1g4Q1dTWFRMa0NFaUZCYTNBWl9FRkdKVjZyRXNKY3VTNU1hT2tpdDhUc0dUTlNOYUhQb2JJWXlVWThGaUFlVnhOX195d0s1LVJ2bWdVRTJva0xVbG15WlRv?oc=5",
-      "domain": "www.3newsnow.com",
-      "publisher": "KMTV 3 News Now Omaha",
-      "publisher_url": "https://www.3newsnow.com",
-      "language": "",
-      "seendate": "20261218T101910Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "CVE-2026-143945: Critical JSON.parse() Flaw in Node.js 26 Opens Servers to Remote Code Execution",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVDdOaGlZQ0M5MzVTeE9XZnA4UV9zcFRWN2VoSDVjU2RDQ2hfOXZPWVU0TE44R1dYYzlfX2hqakVoVnY5Yms4cVNMQzZmYVpYVzJSdWlyYUtNdHF1ZmZ2eldDZ050RU10OTFwSFA3bGxpajUwSXRv?oc=5",
-      "domain": "www.ox.security",
-      "publisher": "OX Security",
-      "publisher_url": "https://www.ox.security",
-      "language": "",
-      "seendate": "20261218T114125Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
-      "domain": "www.cybersecuritydive.com",
-      "publisher": "Cybersecurity Dive",
-      "publisher_url": "https://www.cybersecuritydive.com",
-      "language": "",
-      "seendate": "20261215T173926Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
-      "domain": "www.bleepingcomputer.com",
-      "publisher": "BleepingComputer",
-      "publisher_url": "https://www.bleepingcomputer.com",
-      "language": "",
-      "seendate": "20261218T112448Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdENicXY5ajlCYVpqOEw5UmRrV0p5bF9Yb2JjYzJjWHV4THpXakhvTWJhZHdpOVFfMHFGbm9fVXFvbzA2OVRXMzRTYUJQdFhMaHA5akh6N0FjdERDTUNNTElubVdhU0k5Q3hxVHdOaGdzd0txMWJoM1hCWDU0SFB2dDg2Y2MwZw?oc=5",
-      "domain": "ca.finance.yahoo.com",
-      "publisher": "Yahoo! Finance Canada",
-      "publisher_url": "https://ca.finance.yahoo.com",
-      "language": "",
-      "seendate": "20261218T024031Z",
+      "seendate": "20261218T211500Z",
       "source": "GoogleNews"
     }
   ],
