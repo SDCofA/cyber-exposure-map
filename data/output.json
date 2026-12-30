@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "cyber-exposure-map",
-    "generated": "2026-12-29T20:30:12.118372+00:00",
+    "generated": "2026-12-30T07:24:16.004081+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,21 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "38"
+      "value": "35"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Google is the latest victim of a cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
+        "domain": "www.washingtonpost.com",
+        "publisher": "The Washington Post",
+        "publisher_url": "https://www.washingtonpost.com",
+        "language": "",
+        "seendate": "20261229T232602Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
@@ -36,6 +46,16 @@
         "publisher_url": "https://thehackernews.com",
         "language": "",
         "seendate": "20261229T161100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U of A hit by ‘sophisticated cyberattack,’ will take months to fully resolve, dean was told",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW5ydmYtY1RLQUt1M1lSSFdhLVl1MkgxbGk0cmh2dVZaSFRGY204UjJxVDV0UkpyNklYSjhzWlNLZ1RDbzRWZEVxSjBhWFJwQmdwbmJFUlZOSFBNRnJ3R3ljSl8tLXZMVGFCR25mSGlyOVd0QU8wQ25jNGpFclpWWGZVSlFHNDgwUml6MEZaVkJwQUN3RnhldUQwbkJRQQ?oc=5",
+        "domain": "tucson.com",
+        "publisher": "Arizona Daily Star",
+        "publisher_url": "https://tucson.com",
+        "language": "",
+        "seendate": "20261229T232515Z",
         "source": "GoogleNews"
       },
       {
@@ -49,33 +69,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2s1VTBxUGRvcDRPWXoxUnNGSUFMWnpWeV85VkpkT0lKVkdfVnMyeVVvLUZ2Q3FnQ2NacU5rTXJab2lSR0NnZUplV1gweDNmMDVmdkswaTJMSHNFVUdwUkRBY2ZSRFJ5QTJDWmd0VkpfU2Q1Y2ZnLTUyUm1RVE5Ib19od2VqNms3c3ZYSDlzS2UwZVdPOXE40gGcAUFVX3lxTE12TXNxMTVHOE8yRnJqdkZoTDNGWThzUHpIS053a0Z2ajNjY2pGSGp4eVh4aTI2cWhUV2dMV2tHTjUtNTRiZVJ5djBSTjRMUnczQTdyblNaQlFEdi1xSzNoLVdZWmxMTjg2QXp4cjNMTGxDQjAzdHhnV1lPQnQ2M1hJMDdBQWtsZklvSUZCRDU0UkZ6c3ZxSERGVGpNcg?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
+        "title": "What AI-driven ransomware threats mean for Florida's small businesses",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1ZhcGlkQVpqMXVQSzIyRlpiM0s2STh2d25Kc2h5dzR6bFdTZnBqcW1RUEI0RDRUUXRQZndnSWlMbVRCMzk0WG16QVJHRFlNd1RKYzRtS2hJbWVuRHRuODM0LU9nNTVSM3pmSzlhYkJqZF8wOUJnc1E3VDROeHpNT002eHpDOEpObEFLLWk1YmoxSDVwdUN0MWdSbVVpRnhaa2J1SGhkRzAzQ2kxTEEzSnVtbm5MQjRxN0JaNDZJS28zcWtpd3NLSGU0b2tadlFsQ25zNGc0VHRXVnpLNVdLUUtpU09xV1A2dTZkaQ?oc=5",
+        "domain": "mynews13.com",
+        "publisher": "Spectrum News 13",
+        "publisher_url": "https://mynews13.com",
         "language": "",
-        "seendate": "20261229T082246Z",
+        "seendate": "20261229T234500Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
         "domain": "www.cnbc.com",
         "publisher": "CNBC",
         "publisher_url": "https://www.cnbc.com",
         "language": "",
-        "seendate": "20261229T150438Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Google is the latest victim of a cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
-        "domain": "www.washingtonpost.com",
-        "publisher": "The Washington Post",
-        "publisher_url": "https://www.washingtonpost.com",
-        "language": "",
-        "seendate": "20261229T195923Z",
+        "seendate": "20261230T014200Z",
         "source": "GoogleNews"
       },
       {
@@ -89,13 +99,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Google says attacker stole code from 2 Gemini AI models in cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFJvbzFjZXVjSDVLUU9FSHVyd2RyOHZiN2x0ZXRfR2xMZ2pFYk5ueWthck9XMDI4Zi1tbmhnbE1uMVFsYXNCUFl2UDhRNmVhbFFpVXYzV2JKRWViMlhnUHBWWkNwbHRST1ItUzR6WkVwQ0dHdzIzUS1vbXRma044Z2VmOWZDallDVVhVM0FyeURDOHhKUUdnOUdCTE9hZGdhOUg5bWV6ZjJjT2RWSmc?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
+        "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMENyR0NVNGY2LXJ5dWlMRWdnOTAzN1RWdXJPc3E0dmlUTnpCaUR6U2xHbFhuRUlza2dlR3BScVVjTHJXVWtwYm1nbGNDcURNSVBIclFuUFFKdGZBMHE2dHR3ZndhWmx5cXdnMTd5aXBreGVPTW81Wm1IVlVRTV80cExuTkNsOE5XeDI5RzNpMHhFQdIBlwFBVV95cUxOZDBjMEx2TFBkTWFlWjluZVZLbDZCT2tBTnE2MXVlWGluWUY2T3BlTHhabS05aW1fVUg3TF9kTjJsWHIxTG1adk1qN21JeXByc0Q3S19lclJLVHFRd2hvalRQdTk5WERMbDNpdHJ0aHRodmtnc190ek5LVnRzdXNLUU13QkppbElKTDJ4UlBTWUxPcndXX0R3?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
         "language": "",
-        "seendate": "20261229T172044Z",
+        "seendate": "20261229T105000Z",
         "source": "GoogleNews"
       },
       {
@@ -109,33 +119,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmczOEZUMTNJbnRBeENjcngzdU1pbFlxTEJwMGhlMXNCck5yRTFvTzU1MzVLMkE2Rnl6NXdSdlY1Y044TFMySkFvSjdSdW9jTnNxNmRkT1ZJZlM5M2RxQk5ZcWJpWU9jOEM1QzJ3c2ZaNTVGWjB3M0tqUVk4VVJaRWN2aEhpN19rVEt2UEQzdUVTQVZTOWIxZHVOVzU1Zw?oc=5",
-        "domain": "tucson.com",
-        "publisher": "Arizona Daily Star",
-        "publisher_url": "https://tucson.com",
+        "title": "University of Arizona delays classes after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aWlVRERWSWNvRVFuQkVWbnVoUEtfdDZ2T1Z5Snh3VUE1SnVPZDJBM2NHaS05REg1MmNVZEktRTU1MFZJQTRVeVVUUC14MVZCY0NHa0xBR0Y5U01BYndLaTJBUE1zbWNP?oc=5",
+        "domain": "therecord.media",
+        "publisher": "The Record from Recorded Future News",
+        "publisher_url": "https://therecord.media",
         "language": "",
-        "seendate": "20261229T030446Z",
+        "seendate": "20261228T193116Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Eddie Willems: World’s First Known Recipient Of A Ransomware Attack (1989)",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3M2SFF4MkUyMVBrUUVyR05CS01LeVBhU2wtQ3NBNDBFR2t6SHA1dV9wcEtJbWVmMS0yNjhqV1NRcFB5c2hnUWFVaHJBNWNJNFlNamNWSDJfOGhWU2hEMUpudFRiN3gxRFJqeFo2b1F2Y3NkRWp4dDBuRTVIZlZVOWw0UEZHN1RkNVY3cjR4QXludFp2cTF3cGoybjV6V09JLXV4alYtUEY?oc=5",
-        "domain": "cybersecurityventures.com",
-        "publisher": "Cybercrime Magazine",
-        "publisher_url": "https://cybersecurityventures.com",
+        "title": "Embers Credit Union says they are prepared for a potential cyberattack on their institution",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdElEVVY4Z244WXRvbUhKNklDWGV2STZrbWs1UUQ2cHhvd0JpR1BTbHpPMndoWkZLWnZacklfTzU5RWFFendXWGp2X3ctb2xBc3BOektvT1gxQ0ktRUVheHhNNTJMeHhFNC1YREVrOHplNTlhMjZuZHBvb19yLVVLbHdpclBPSDhRWDZxM0NOTUJjeFlCVzdsa3NGa191UzJNdnlPRVRMWGg3Wmc4dnp3TXdYWG5mOFhXVDVsTmxMeE03WmRkYUVjcFAtOA?oc=5",
+        "domain": "www.uppermichiganssource.com",
+        "publisher": "Upper Michigan's Source",
+        "publisher_url": "https://www.uppermichiganssource.com",
         "language": "",
-        "seendate": "20261229T145430Z",
+        "seendate": "20261230T014900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Comcast, Dish billing vendor suffers AI-powered cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SXRIOGVHSlVMV2VUZ3lyRHd5ajZodHM1endqQWg0SU41UjA3ZGNjODlabzczRnR0S3V0cU9aQzQ5N1g5OXFGa29jeUdUU2hlVS1YRWZhUEVHV2JsZkFFWmZsN0s5Q2xUdVhVVnFNT1lPdjhNQmk4?oc=5",
-        "domain": "thedesk.net",
-        "publisher": "TheDesk.net",
-        "publisher_url": "https://thedesk.net",
+        "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
+        "domain": "hacked.com",
+        "publisher": "Hacked.com",
+        "publisher_url": "https://hacked.com",
         "language": "",
-        "seendate": "20261229T180159Z",
+        "seendate": "20261229T184712Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Orlando Health cyberattack delays medical procedure for Zellwood woman",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdllVVW1KNUlETVdTSGh4VzYtbWdIQlotbVZRSF9kMWV5cVRKN1gwQmQyTWdUT0lOSGdTTzd3dTBRZWNQTFZJNTR5Z1o3ckNVOGhXOXN4VWJJN2RObEZqcDdWdVZPRXZoZll0M2tYX2NJdVZCUmFzYmtPNWt1NVR0dU42ai0tLVFQMnRDNEx4UUlrODAzWXU3SHV2NGNRSWMxbGZ5Y3lEdFI4TVNqLVlJcUxKVTNhd3Bpc2dfLW4wcURibFFP0gHYAUFVX3lxTE9Fa0FmaDZZSnlyT1laNWlqNEZaNDZzWU5XVFRVVWl4Q1Yta091cEZLb3JvWFBnWjZMTHBhdkxWOW5MRHBvMGZ6aUd0bnEzNi1RR3ZtUUVnWmVfZVlTaVIwaEh3TUxaN2JKNEc5WS1YaGxjaUFZZndYYTBScDFCbXo2b1NGRHpXbFQyTHBCaHh0SFRJOFBMbjJsYTNVRUpYanUtbGxxWHN6NnRGQ1VtVmpnZ0haTTlTVWQtZVFmS21acXBDVXBIcEFMa2ZZVFlkWEtraHlmYXdyUw?oc=5",
+        "domain": "www.wftv.com",
+        "publisher": "WFTV",
+        "publisher_url": "https://www.wftv.com",
+        "language": "",
+        "seendate": "20261230T041600Z",
         "source": "GoogleNews"
       },
       {
@@ -149,53 +169,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Gemini 4 Code Stolen in Christmas Cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CT3pBdG5FbXdPUkVneG5nM3lCMi1GQnd2My1EVzd0SUNmdl9ldXhRTUVldzFVOXgyUzQteTFvQl9aSkJtZWI2bEw2Nk5STjdWUHUzMm40bUl0RnljZjJQREhyM29ZRk9lRGxQbGFkWHN2SDFDd3hSSg?oc=5",
-        "domain": "www.cnet.com",
-        "publisher": "CNET",
-        "publisher_url": "https://www.cnet.com",
+        "title": "Small Bergen County town says it was victim of cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkZ3NGczZWtKWGdlbVV4aGR3enJRTDJHaWNFcGpGTjlYZlpKY0E4TkpHeHFWMkdRT211b1dxelFqUUgzeFdBVFFJVk1QbXduQlJwNURUcFlGdVc4dUdqdkg0djZkam5QcWFiYVVMT2dTOHpaTlU2RHFXNkZjTHJ5bXhZMkhIWk5KdjJRQjJTWQ?oc=5",
+        "domain": "www.nj.com",
+        "publisher": "NJ.com",
+        "publisher_url": "https://www.nj.com",
         "language": "",
-        "seendate": "20261229T183430Z",
+        "seendate": "20261230T022000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "SUEZ suspends its French water customer websites after a cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVld3eGUwZldDdk9wanBWSXB4eUd6TUJoeVUyNXBLSHVQdV82dWZUY1hQZ3R5RXhQSk8yZTctNlVKN2x6V1VPVUdENTNWdDQxUllZRnRTNkR3QlZOUFhZbm42NFZON1FaQUFBbUh6RWNjUkx5VldodFM0aEQxejZtX19jczRuLUR6NmVRNXgzVjRRcnJxWF9YVzRYN1VlVjg3eVlNcGV2LUVFVzVabmVYN3l4aw?oc=5",
-        "domain": "smartwatermagazine.com",
-        "publisher": "Smart Water Magazine",
-        "publisher_url": "https://smartwatermagazine.com",
-        "language": "",
-        "seendate": "20261229T123409Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMENyR0NVNGY2LXJ5dWlMRWdnOTAzN1RWdXJPc3E0dmlUTnpCaUR6U2xHbFhuRUlza2dlR3BScVVjTHJXVWtwYm1nbGNDcURNSVBIclFuUFFKdGZBMHE2dHR3ZndhWmx5cXdnMTd5aXBreGVPTW81Wm1IVlVRTV80cExuTkNsOE5XeDI5RzNpMHhFQdIBlwFBVV95cUxOZDBjMEx2TFBkTWFlWjluZVZLbDZCT2tBTnE2MXVlWGluWUY2T3BlTHhabS05aW1fVUg3TF9kTjJsWHIxTG1adk1qN21JeXByc0Q3S19lclJLVHFRd2hvalRQdTk5WERMbDNpdHJ0aHRodmtnc190ek5LVnRzdXNLUU13QkppbElKTDJ4UlBTWUxPcndXX0R3?oc=5",
-        "domain": "www.securityweek.com",
-        "publisher": "SecurityWeek",
-        "publisher_url": "https://www.securityweek.com",
-        "language": "",
-        "seendate": "20261229T105000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
+        "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
         "domain": "www.cnbc.com",
         "publisher": "CNBC",
         "publisher_url": "https://www.cnbc.com",
         "language": "",
-        "seendate": "20261229T161144Z",
+        "seendate": "20261229T152600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOb25PN1BMbkR2aWthWWdtUXRFREJWdmNHSWZPazFhdGJVMDM3TlhoTEpkY3RrMXlUOV9hRmF6RllnMkVTV240NnZPNlJvQW9pM1hMenhOTUd0U0FTVVNrdEJ2Z3R1WFdtMDl3TXlxZWpxb0huMHlBZXJnNTRmRUU?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
+        "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2s1VTBxUGRvcDRPWXoxUnNGSUFMWnpWeV85VkpkT0lKVkdfVnMyeVVvLUZ2Q3FnQ2NacU5rTXJab2lSR0NnZUplV1gweDNmMDVmdkswaTJMSHNFVUdwUkRBY2ZSRFJ5QTJDWmd0VkpfU2Q1Y2ZnLTUyUm1RVE5Ib19od2VqNms3c3ZYSDlzS2UwZVdPOXE40gGcAUFVX3lxTE12TXNxMTVHOE8yRnJqdkZoTDNGWThzUHpIS053a0Z2ajNjY2pGSGp4eVh4aTI2cWhUV2dMV2tHTjUtNTRiZVJ5djBSTjRMUnczQTdyblNaQlFEdi1xSzNoLVdZWmxMTjg2QXp4cjNMTGxDQjAzdHhnV1lPQnQ2M1hJMDdBQWtsZklvSUZCRDU0UkZ6c3ZxSERGVGpNcg?oc=5",
+        "domain": "www.securityweek.com",
+        "publisher": "SecurityWeek",
+        "publisher_url": "https://www.securityweek.com",
         "language": "",
-        "seendate": "20261229T033600Z",
+        "seendate": "20261229T082246Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Slovak government office hit by cyberattack, basic services unaffected",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261229T194543Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Banner Health portal down amid denial it's related to U of A cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV25hLUVvZ041bnRRSnB3TjVlejk5SlM4YUpJRUNBZTg5TFFPOUZ4YURibW9jVVNqcGZTYU1wNFFhTHZEcTk3TTZra2J5SUdvNmZWMEZMd2NiQmJLTlJEX2VzeWdpcVN3alJHMEN2WlBVTmQtcWZjRy1MUjE4WXdJZVVjR0JDQU82Umt0eWZjSFBSa2s4UUNlVEFNODUtelYxX29MVzhn?oc=5",
+        "domain": "tucson.com",
+        "publisher": "Arizona Daily Star",
+        "publisher_url": "https://tucson.com",
+        "language": "",
+        "seendate": "20261230T002407Z",
         "source": "GoogleNews"
       },
       {
@@ -209,63 +229,93 @@
         "source": "GoogleNews"
       },
       {
-        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEVaOExHN2lZeG9TMVJnQmMyU2U3ZE82MV9FTks3SkdhS09NTEZOSmVKamRfM2YzNFNITnc4dWstcFM1eEgwc1hvdjNoNFhKRnl6WlRwNEthQUpKRHJ1d1M3b0ZUa3N6Uzd3em5YTjE2NGpublRVcFlfVXUzd2pfV29sbEM?oc=5",
-        "domain": "thehackernews.com",
-        "publisher": "The Hacker News",
-        "publisher_url": "https://thehackernews.com",
+        "title": "Major Cyberattack Avoided In Sussex County, Administrator Says",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTnhWS0FKYVBSX3NYNzZyVV8zdFhXVGRFQzNXT0p0ODlvWFZoeDVjMEI1cWJfWWVkY19NNFJobFlidzlZMmJDNW5zaDhhY3lXcXlFTGF2YUJzbTBPUXM2UnM2VVpqSVNtM2VlVmkycndtUlVIMkFzdG9ySDZKb25aem5xN01uQVJnTFMyOXIxOEctY0tUNGZNOUVXYTNNUkd4SDNMRVRHYTVZWTFuUXg1cDZSOHpuU2VkcW1NV2tSWFFmbXVpN1l5dTBwU0VTenpN?oc=5",
+        "domain": "www.tapinto.net",
+        "publisher": "TAPinto",
+        "publisher_url": "https://www.tapinto.net",
         "language": "",
-        "seendate": "20261229T124600Z",
+        "seendate": "20261230T021646Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Could see catastrophic cyberattack impact on large organization: SailPoint CEO",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWk0wNm45QllYWmdpb1JQM3FxXy1iOGxDTHY0VWZwVGpVSkplV252QUl5NTBfOTFndkJ6SzY1LU5TcWpOZ0tsbEI3SnRIcE1jYlBpUW1ZeGVDYTRzZVV5bllIM3otOEFOSVJRWldTSDNpU0dJQ0pOd3ZyRk9SRUduV2VXamd5V1dqU1c3VVg1MHZ5b2hPVnJJLVRnVm1IR0R4b1VRVi1URzJYanZmOHRQWXdQeXZqZHdSTmRpQg?oc=5",
-        "domain": "www.cnbc.com",
-        "publisher": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
+        "title": "Ridgewood reveals 'cyberattack' by 'threat actors' caused shutdown",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXN6QUpjaEFVWE1Wem9MNlV4WVNpZE85cDViRXBDVlpEakpkQVB3ZXU5NGY2cEU2TkhDTllpZmJWRG9BTlVzMzZ0c3NOdnRNbWpyLTg4VExxU01FaUtRTjJWLWpCRVdBNVhOakt1elY4U09oaVBOZ3Q4ckhjS0xBZ3pOWHM0UUlYZlpzNVhSTF8tYTBZUWd0UldCaDZwSDNIcWptcGZ4QTd0M2JUN1RaWHRlU3JqRlVLRXFxSDRXZUVsUzlTM2JKNTBpQmtDcFNTdGJCVFhKMko?oc=5",
+        "domain": "www.northjersey.com",
+        "publisher": "Bergen Record",
+        "publisher_url": "https://www.northjersey.com",
         "language": "",
-        "seendate": "20261229T131600Z",
+        "seendate": "20261229T223900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Online hacker group claims to attack Tennessee Aquarium with ransomware",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3ZLa0g0UVBKZjJqZmVlcElXcUFqaWNjOGl4R2JTR3JmSDB4Q0xWTWNqWXo5S015Z2VSMjV5LTUyemhJQnU1eG9Xc3JFYUZYU2NtSk5JbjhScnNBUDg0RkVYRDY1YkcyakxpQjUyeC13Sk0ybHVtUlBlZkpPMUo3VG1oakFXdzlvR0M2c3h4QTNyaGt1ZTVpaDlFZU9qbkJnNXk5SFByS1NXbktVdmcxTjNNUUxoOGZwdTJvNQ?oc=5",
-        "domain": "www.timesfreepress.com",
-        "publisher": "Chattanooga Times Free Press",
-        "publisher_url": "https://www.timesfreepress.com",
+        "title": "Apache Software Foundation Breach Traced to Syncope Demo Instance: Patch CVE-2026-149407 and Remove the CMD Bundle",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnF1cThLNTUzZ3ZCTFowWk8zWkJrcWtOVFhobl96T1IzTzRMcFNlVXJub1J0S3dKWW5pbzdTYVlHSzlnN0drNk9BNUFqZE9QLWp2WWdlQ0Z3NV9mVUJWcXJ2b3ZRM2lHVDV4eWp5WVA3NXZDOVByajk0bngtRE9fakVyaWVHdGJweEd6bzd3b2hqSzgwdG1lWkphck9EVnJLLWQ3NlZXZ2o?oc=5",
+        "domain": "www.rescana.com",
+        "publisher": "Rescana",
+        "publisher_url": "https://www.rescana.com",
         "language": "",
-        "seendate": "20261229T171519Z",
+        "seendate": "20261230T055238Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Village at Skyline Pines reports cyberattack, says no protected information was exposed",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWluaVNwazBaMmVQQW15VFB2UF9UeF9JLV9CMnlkOWo0VWVXZkZfMWgwcHBtaVVwNFF4MkVvUlc4a3F1RWJzek11Q0J4Mkt6YXlCd0pjRjJGSzVIUmlMSDZ1TjkwczJKbGtHZmVMTFE1VXN6MGFWbFp2bFRTMWEtNGR2UTZLWmZGX2t6Wkt2STJBc1cxYm5uOF9qaHhydkcxWF9MQlRycDFKUHV6enBmZUFoNm1yOUFadEHSAc4BQVVfeXFMT0xsUnVRLTh4Und1M1FLX1VNTzhnbnBwYjNWSmxDZzFCaGJEVVJORm5veEV1bksyaFRBbFNQOUVrdnp5X2JRenNDSGhQbm5FVmdJRE5iaGhZWF9iSTQzWmo5TXJpUFlURXEyOWs2VmxncGYwTWFKWENzek0tM3hrX2NyWHJIZFJfODU1T0J1cUlWY05wTlpwTEFhRWRBLWRmVWZrTXdrZ0x5MGtmZ1dnS2VVRExlanZSa2d6S2pScE1RZzNsdEhlUHI4dGFtX3c?oc=5",
-        "domain": "www.kotatv.com",
-        "publisher": "KOTA Territory News",
-        "publisher_url": "https://www.kotatv.com",
+        "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TdFFjZmt6cUNwdmlXNEpTblJqM0NPUE5TdVJyYTQ1VTBfdDRXMVpjdTdtNDdfQWFFRHQzVWhzUWNBS0ZEbEhWV1MxaC1TZzBtbGtES3hCNFZ0d1ZUNm13SkVZU2FzUVBG?oc=5",
+        "domain": "therecord.media",
+        "publisher": "The Record from Recorded Future News",
+        "publisher_url": "https://therecord.media",
         "language": "",
-        "seendate": "20261229T181000Z",
+        "seendate": "20261228T130614Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Czech Republic extends some immigration deadlines as cyberattack disrupts services",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUU9FRnBhQXQyMUdFdEdZbFk1a2hYSkFTWVNybGZpSE1mUFFXZTNkcnJ1R201Y1JueHJUSUx1OC1Tal9HSnpSRTZqRFppTXNvNDd0LW1USWU5MVZBN1Q3ZWpCb1ByZ0ZqMU9DTFRseDBEaHNTeTdMX1ZaY3hERzBQbFZTZUNhUWFtcG0zai1OZExmZ0pDdUV0UGZ4cUdyaHh4ZEVCVU8wWkFiT01YUXF1Rk5WRmNWdmFIOUxmZHlXQQ?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
+        "title": "Student data downloaded in Wilson County cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblVBeV9VZS11LU8weElJOXF6MDd6SHRjajkwY2RwQkJPQ2UwekhIY2p2a0JteWZTR3pueWRCcXFzdEFUU1hnSnVtaS00Ql9PUDItU0xHMkt0STYxSFlUZzFlMFdrV1FSdGx0bXR5UVZ3eV9iVUIyTkUyRUNVT1U1YkZYMnZWbmMyNVNNcWxGOVBpRXc?oc=5",
+        "domain": "www.wkrn.com",
+        "publisher": "WKRN News 2",
+        "publisher_url": "https://www.wkrn.com",
         "language": "",
-        "seendate": "20261229T160406Z",
+        "seendate": "20261230T040852Z",
         "source": "GoogleNews"
       },
       {
-        "title": "RI courts website, emails down due to cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEdsOWV5cXhRcUFFb0dIcVZkRU1ER2FRdmtuZ3IzMk5lUEhqMjVXT3dvQjIyazd6Zk1UU2Z6aUxVYTBrZXdYaThBTFdQQXdiVHBYcGZjdEZ5Wk45VTdsc3pyV1ZWZDY0N1lDTlVGMmszdnI0cWpkaFhMbzRzSFZWZ09pbUQ1TzB2WEhvMGVCTlpXZnJhZXc?oc=5",
-        "domain": "rhodeislandcurrent.com",
-        "publisher": "Rhode Island Current",
-        "publisher_url": "https://rhodeislandcurrent.com",
+        "title": "U of A plans to start spring semester on time despite cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1JRTG1mYVBoMFFISGZ1UFdFTkJseGdGb0F5dUZXemVqWk02Y05ELUpmODBLTjhzOU93dDJETDJ3eGJSbGFzUS1NekgwUVlxSl83Mk9wSUtydl9kY0U3UXFFZUU5emhZbkV4U291OG9TcWgzMWY5RnVQTF9FQjgybUFUdjhubU9weFY5QnFqdXVSRmdCMVl0VXVKU010Zw?oc=5",
+        "domain": "tucson.com",
+        "publisher": "Arizona Daily Star",
+        "publisher_url": "https://tucson.com",
         "language": "",
-        "seendate": "20261228T172254Z",
+        "seendate": "20261229T221022Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Four metro cities affected by cyberattack on software provider",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWxmMDdodGxiWnV6N0RrbGtOd0JrLWFrVTFtMEo5bFVJbldWREVnRi10c3o3eGkwM2tXRDVHQUhtX3JPcjJCZkYtWFBRTFVQdTFzeEhjMTZ3VWRNbUJEZ3ViaXlzVVR4anFRWWhDdTVuaXpGcFUxdTAyaWxsNlZ6SExMemNKU05RcW1PbHQ1clZWVDFoMi1sSEQtWmF0QdIBowFBVV95cUxQOTZqeDBuZ2VzYjRrNDhIS25GTnNJOFMxcmttRGJpU0RpOU1RQWlxZjdONEwyV2R3WWlLTXYzUnBKNlZZUkdKU2VQV3pUZFNLa2Q3M0RVSW5vTnpqWW9iQVZlc1hqWlVPdEpjOTFKQzRGUGZCVjhUZm45cmlWblBDWDVfZUZpeHl2dHhTUHpVMHdxUVlYS2Q2SktxeEcxVXM2N0xj?oc=5",
+        "domain": "who13.com",
+        "publisher": "WHO13.com",
+        "publisher_url": "https://who13.com",
+        "language": "",
+        "seendate": "20261230T003324Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyberattack disrupts Rhode Island court systems, delays filings",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQblpNOUtrZGx6ejJRQzFQUTkxamVYb3hDNHdUNzdjN0JNTEJCT1JSY1RYOU1ReG1jejZ4V0NBSFYxZDdNcWQwVnlEaTRXdDAxeXpjZUFVMlBITVNyNTdCVHhZT1ZoYU1KdTZ1UUFSOERVU1NkMl9NOWFVeGhzeWdsZXJRTUVyN3pCMld1NWdBTGxtSW1DSk5wM0sxNFlLZ01nOWNCUGFuUUs2UW14MzI0UmQxZ05JN0dGekZsd2NqcjhnUFR0V09YSksyckdxczk3OUhPZnl3QWs2VTdINUZnSHVBczYxVFVMY1pUQ19ndE1iU0k?oc=5",
+        "domain": "turnto10.com",
+        "publisher": "WJAR",
+        "publisher_url": "https://turnto10.com",
+        "language": "",
+        "seendate": "20261229T235927Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Citrix Endpoint Management Breach: CVE-2026-90436",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWtxdjZQUTNVYjN6RGxZVGRYaHQwMlNJVURZbWNkYzlMeUJJZ2Z1cTBKV05pSWVPUFFHdVBuamVGdndsaFJvNnFwUzlUZG4zZ25UOEZWdlhTRkJKYlRoUE5HUGktaTJjZjJ1ZW9kSXlMeWc5RW81akpVeW43NUEtb3lJakRCaWVIUGkzRzZMTUhSdVo5akRNWUh4aw?oc=5",
+        "domain": "shattered.io",
+        "publisher": "shattered.io",
+        "publisher_url": "https://shattered.io",
+        "language": "",
+        "seendate": "20261230T064047Z",
         "source": "GoogleNews"
       },
       {
@@ -279,6 +329,36 @@
         "source": "GoogleNews"
       },
       {
+        "title": "University of Arizona says it was part of widespread cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGRkZ053a1RnU01EQlgxcVNpWjhZeklRNkJBTjEwMWJ2SGVfWUhLSjREV1VKSVh6b1IxOUNhc3YyLUJUaUhGM3UwVDNWOTljeG16X1NBUDFualZSMkFNZVk2SnNTQTd0SHZTS2RIYVFab3pmZV93b21qMnNwXzRwTHRPSE9jZUNIZ2R3WWFqRVVkdlFOYVZ0bF8zajZqX3JPeHNEeEgtNFY2NmR3RjdpSGY4VHdNMEd1b2p4T3c1RWIyektvVWtV?oc=5",
+        "domain": "www.azcentral.com",
+        "publisher": "azcentral.com and The Arizona Republic",
+        "publisher_url": "https://www.azcentral.com",
+        "language": "",
+        "seendate": "20261230T033318Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Google says attacker stole code from 2 Gemini AI models in cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFJvbzFjZXVjSDVLUU9FSHVyd2RyOHZiN2x0ZXRfR2xMZ2pFYk5ueWthck9XMDI4Zi1tbmhnbE1uMVFsYXNCUFl2UDhRNmVhbFFpVXYzV2JKRWViMlhnUHBWWkNwbHRST1ItUzR6WkVwQ0dHdzIzUS1vbXRma044Z2VmOWZDallDVVhVM0FyeURDOHhKUUdnOUdCTE9hZGdhOUg5bWV6ZjJjT2RWSmc?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "language": "",
+        "seendate": "20261229T172044Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Town of Clarence warns employees of potential data breach following ransomware attack",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
+        "domain": "www.wkbw.com",
+        "publisher": "WKBW",
+        "publisher_url": "https://www.wkbw.com",
+        "language": "",
+        "seendate": "20261229T180200Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJmb3hXbTh5NXM4OVFaclJPZ0g1WTJqREt0M3htbW9KR1pSY1VqSk5lb1lxR1RqN295VnNPUlNPM3ZuOG45VXYzdW4tc0tWYWJDZEdoVjh6S2lsWGlZbTFmX1owbmZJLXZRdVZqdkRmRU9GUjNnNkFGa0JQNGVWV3E1eXJvUGNRRHN4eVV2TFpoeGdVai1yRjA4bXR5aUxacTBVX0dQZVozYVhHOW5ubNIBtgFBVV95cUxPR1pIeDBHNFR4Y0lZbjNTaU5feWNvaGxSM3dLWU9DSmh4VUtwcC0tcFpCUEFWcEVLa2RNallNM1BVVWVIQzdzMlh6Z3dwenF6R0JlWm9SYW1fQV9IbmU0WGF6TC04dnVpNld6U2FZS0NmQ0xRU0wtek95RzdjVG5oS2hPenZ2NElWMWVsbHRObWc1TUhqZFRaNGl4eFhzdWN5YzAyWlFjZEd2RVRSb256cko5dWNvZw?oc=5",
         "domain": "www.securityweek.com",
@@ -289,43 +369,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack on German email marketing firm may have exposed political parties’ subscriber data",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTk1zZ2RMdTBLQkRCZ25sVV9uc0o4STZLSk9CbHpHekN5cWJkSThtMWJqWWsxbXN4eG40UjB4Nmg1YWVsRDJZUzZCQjhrc3I0UW9JYWpjQmJXUzlZX2pDNkRWRnEtNG14aHU5QVdZVnJ5cU81NDZBcF9VWlJTZDZaM2Z3aHdhNnR3S2M4d0Racnp6YVN1Mnp2eWVGbjRBTmRub2xZeU5WRjVGLTdtRjM2NmtIT2xBZzJWc0ZvYlpoWWFjeDVET2xPdg?oc=5",
-        "domain": "aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://aa.com.tr",
+        "title": "Ridgewood Confirms Cyberattack, Village Computer Network And Email Remain Offline",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMzNOa2I5Ujg5R0lWZVNScUlHUnZUclRHY0pZVy1qcWVkTGdmVnZXSEtlaHR2QzhnMFNhWDRsTmJpMFc4SWc0RVFkTGJRUjRneDVaXzhSVGlXajRUUm5nQjNhc05GSFVGZHlHLWNydEZDb090RldWdUlUazdTSTZJb3FuR2VrSF9scGVGTURkY3JOOE8zMVpUdm1tcGVUazVvZTQ0amRUbjk0VFdBbmh5WXlxUndiYlMzYzlwb3V6OVdGM1ZXZDBveFdudDRuTWNKU2tlQTViX284RFZkUlpGOFMwbw?oc=5",
+        "domain": "www.tapinto.net",
+        "publisher": "TAPinto",
+        "publisher_url": "https://www.tapinto.net",
         "language": "",
-        "seendate": "20261229T195020Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "CVE-2026-19490 Mass Exploitation Hits 94 NetScaler Endpoints",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52RlFJWTd6YWtkMHVqcXJxbWxsVUtCaHk0bFdUZ1pqOG5FX3FJUFFLVkIyWEdXZDlEQmt3TWd5aVhKOTVvX2t3YTdfVWZheUlaRlZsenpBSEVPTG9STU0zX3A2S0dnUUdQbkxmRjdnMmV3ZXFjVXY0?oc=5",
-        "domain": "socradar.io",
-        "publisher": "SOCRadar",
-        "publisher_url": "https://socradar.io",
-        "language": "",
-        "seendate": "20261229T135729Z",
+        "seendate": "20261229T213121Z",
         "source": "GoogleNews"
       },
       {
         "title": "Ransomware Is Inevitable. A Healthcare Crisis Doesn’t Have to Be in 2027 -",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdvZXJyZC1HbTdOT3ZWSEtKcjNwZHpyUGg5OTJQYkhzeHFQWF9QdTVHWnlzengyWGwzYlQ3UlZuVjJvZXllM1VJeTVZd0M0WU9TUHZYczN5cXFtczRtekpfUFBrNVVDeE5wVDhUVmxIcWV0TTdEMEFZeTgwSFZxRWxIZFlyRm9kUl9XeXN1Y1NTS3lHMy13SEpPNWw4Tnlyd2c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGc5RGlJTUhnaVFQOGFsZ2k2Z25TWTExMG9aS0NZeHozRGM4SDhJOVRJcUd5RUtyczEtSV9ldXVYNmU4d2ttNl9BMnA4Sm9uUGNibGhDU1dnWWZmWHA2dXp2OXNQd1VlY2FVSm1DdEhyOGZUamdzVU81dE80SHlocUVLTVlodHRJakl5ajZsYlBGcjQ5MnZCejY0VnppMlpXRGc?oc=5",
         "domain": "hitconsultant.net",
         "publisher": "HIT Consultant",
         "publisher_url": "https://hitconsultant.net",
         "language": "",
-        "seendate": "20261229T195223Z",
+        "seendate": "20261230T055232Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Roblox Games Exposed Players to Alleged RCE Vulnerability",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmlERE51ekR4ZEVHbUNzRlhIZEpkMk01ZklmcXRWUVRkSlVVRGxKSkE5WjlzbUZOVnJLQThXOXdrM2dBdEZMVDRZQXdFbFB0NU83ZmZKWGl3NFJjSU93UGw4QzVZSUxqdE9lbzA3NWZ0M2FaNTlWMHpjRUZkc29XYm9WYjNQUUEtR2h4WF9DRnRJT1pTdHBv0gGcAUFVX3lxTE9IOEZHZkx5WVVwUlFxWVNMNEQtelFCQTMwWkpfamktbmpJb1RPLVlTTWpjMzFWV2V2WndyQjFwNzZsM3ZfVzBfVVc2X2FRU1VrYl95YjZWd3FoNlVCWXE0UXR4Y0p1Y1pyREhhb3NmMHBodFVrY3gtYWlpX2E2UzQzeUFpTEY4dzgwNkwwM1JYbzFDT1lNZnRMR0Y0Sw?oc=5",
-        "domain": "www.techpowerup.com",
-        "publisher": "TechPowerUp",
-        "publisher_url": "https://www.techpowerup.com",
+        "title": "RI courts website, emails down due to cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEdsOWV5cXhRcUFFb0dIcVZkRU1ER2FRdmtuZ3IzMk5lUEhqMjVXT3dvQjIyazd6Zk1UU2Z6aUxVYTBrZXdYaThBTFdQQXdiVHBYcGZjdEZ5Wk45VTdsc3pyV1ZWZDY0N1lDTlVGMmszdnI0cWpkaFhMbzRzSFZWZ09pbUQ1TzB2WEhvMGVCTlpXZnJhZXc?oc=5",
+        "domain": "rhodeislandcurrent.com",
+        "publisher": "Rhode Island Current",
+        "publisher_url": "https://rhodeislandcurrent.com",
         "language": "",
-        "seendate": "20261229T191247Z",
+        "seendate": "20261228T172254Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Connecticut unemployment cyberattack raises concerns about data security as system remains offline",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMEdqWktFa2dOdU9WS2YzdmNpaERNVkNQZ1V6RXVHSFN1TGh3ZWNrTGI0cWRpcTZfbXNpNGFoV0hzZzY2MzB1cVY1NEpBdndMa3lPVVBKNUNGSzFIMU9ReEowTy15N25FR3VKcDFtamY0NjBXU2E0S29ZRk83QWphSGtJcFpsM0RfaUppdngtNjNPUkJoMjY4ekx1My1hMnJqTnJtX1g1eDFJSF9NMVlfczFlMVB0ckJNNmF5ell2WkFuYzRia3RuUmRuV1dMSnlqd05aMzg4WUxFNlVFNU5vOW1uYm9lWEMxbGkxNnN1ZWh4TEdHQ0lBUlVYU3hNb2R4blVFV0h3dnE0bDJUdVZRd1pMNkZkNW5zLXZ4VEp6NUVsekNh?oc=5",
+        "domain": "www.fox61.com",
+        "publisher": "fox61.com",
+        "publisher_url": "https://www.fox61.com",
+        "language": "",
+        "seendate": "20261229T212400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Residents wait for CTDOL filing system to come back online following cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakZnN2czZkpoSmkyeGhHNDluUFI0Qm9GRkg4SE9QMkxCLVFKcDhhUW5teldvYnRiVjZHSWU3eFg3NnpsaWd3RTJSLVh1WnBJTllBY1Fhd01Pay1NdlBYWUNTMHZBOTNxanZzSVhOelF1V1dYTjBrU3VZeDV0aHEyZU5TUFJjSnpSQ1hCQ2w5bVB6cXZCWnU3VC1rNmxNS2JJemZvVy0tM3dTWkE4WXQxbFQ0c0haem9sbGJJ0gHAAUFVX3lxTE5yZU02SnlqeWZmbXhVRDBMdTNvMmlOdXhUWFMzbUFrN0ZGenJSQ1FZdEowTFBDS2ZZR2tEQloxVTFRa3Bmd0JlTG1ObGlXY0haLWl0Z2V6TmFvd095dlNZYkdpeXgxcElDRjhZMVBXcGp0SkZGc1plSXYtaUdKaXFiekZjMnpUM180THVGdVVXWUdLaTRiMy01ay1waVMwWjNKOHFob0VFRjE5ak1FdVpyN2VUSThCVE9wWGhwWXlLeQ?oc=5",
+        "domain": "www.wtnh.com",
+        "publisher": "WTNH.com",
+        "publisher_url": "https://www.wtnh.com",
+        "language": "",
+        "seendate": "20261229T223819Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmczOEZUMTNJbnRBeENjcngzdU1pbFlxTEJwMGhlMXNCck5yRTFvTzU1MzVLMkE2Rnl6NXdSdlY1Y044TFMySkFvSjdSdW9jTnNxNmRkT1ZJZlM5M2RxQk5ZcWJpWU9jOEM1QzJ3c2ZaNTVGWjB3M0tqUVk4VVJaRWN2aEhpN19rVEt2UEQzdUVTQVZTOWIxZHVOVzU1Zw?oc=5",
+        "domain": "tucson.com",
+        "publisher": "Arizona Daily Star",
+        "publisher_url": "https://tucson.com",
+        "language": "",
+        "seendate": "20261229T030446Z",
         "source": "GoogleNews"
       },
       {
@@ -339,13 +439,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Maine resumes unemployment benefits after cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmtOMHlCVWFtaUNBdGZyNkVsYzBla19nVF82b0psdUpSM0djcnR2SkgwX0I5eWFfZWdDNWwydFFVMkw0UTVIdkZoMVdHUGVrYUNVdTVQdEdVU2VKenBlaXlTM0xlM1hNcUoyeHFkZlM1d1BST05JRW5fOGJaVi1VNjgxb3V4Um5GRHJz?oc=5",
-        "domain": "mainebiz.biz",
-        "publisher": "Mainebiz",
-        "publisher_url": "https://mainebiz.biz",
+        "title": "U of A faculty chair urges steps to protect personal data after cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVB3NlI5VXBwdzF5eGdOdHJWZlNBZkZSci14U19PUTVxeHFHNklxQndGWGFYejZGYkxYekQ4UnJPem9sbVZBNm5MdmJsNGlXOUpFRHd4bDR3RjdkNWF5QUVTaGFEMzFmbmE3TzlVelRJUkFrR29jc0Q2cEo2cmpWREpreVEtbWQ0VDBZbFhlWE1mT3YwX2FRem9TX2pKQQ?oc=5",
+        "domain": "tucson.com",
+        "publisher": "Arizona Daily Star",
+        "publisher_url": "https://tucson.com",
         "language": "",
-        "seendate": "20261229T141257Z",
+        "seendate": "20261230T030522Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEVaOExHN2lZeG9TMVJnQmMyU2U3ZE82MV9FTks3SkdhS09NTEZOSmVKamRfM2YzNFNITnc4dWstcFM1eEgwc1hvdjNoNFhKRnl6WlRwNEthQUpKRHJ1d1M3b0ZUa3N6Uzd3em5YTjE2NGpublRVcFlfVXUzd2pfV29sbEM?oc=5",
+        "domain": "thehackernews.com",
+        "publisher": "The Hacker News",
+        "publisher_url": "https://thehackernews.com",
+        "language": "",
+        "seendate": "20261229T124600Z",
         "source": "GoogleNews"
       },
       {
@@ -359,93 +469,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUSGRIYkwzR2lMMVpDaV9Pd2JzNFNEUUwyT0tPdU1fcVdrZjA3am1oMktrejZKLXozbzZfOVZueGtWVU83LU5mNkNQME9rY3N2S05HMGtNbjFIb09xblF6MVdIaGFEb2UtUXhvdnktbDJHeXQwSC1PdXpkcTA?oc=5",
-        "domain": "www.theverge.com",
-        "publisher": "The Verge",
-        "publisher_url": "https://www.theverge.com",
+        "title": "Village Of Ridgewood Confirms Cyberattack Hit In December",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDhuRXFrZXpnbW84WlBacXVLSC1DbDFmS09kMnR2dzZpcHVDUzFMb2hSLW9xTEl5Y1NFbWViUFNpTEtTdktOSldXSnBMcFNJMDZKbDBrNkVqQmFzUGt5MzRxVGlLYUZsZ1RralcyT2x6TjY5V19zY3k4U3JoMEpIV0FvZ2Z3bmtrWXdkdHVPQ213cmtERWk3S0t4THAwYkNKal9VWFR4d2luX1p1N0ZaaHlid2xfcFd4RTBhZC13?oc=5",
+        "domain": "longisland.news12.com",
+        "publisher": "News12 | Long Island",
+        "publisher_url": "https://longisland.news12.com",
         "language": "",
-        "seendate": "20261228T154639Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5",
-        "domain": "www.bleepingcomputer.com",
-        "publisher": "BleepingComputer",
-        "publisher_url": "https://www.bleepingcomputer.com",
-        "language": "",
-        "seendate": "20261226T164938Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Banner Health portal down amid denial it's related to UA cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV25hLUVvZ041bnRRSnB3TjVlejk5SlM4YUpJRUNBZTg5TFFPOUZ4YURibW9jVVNqcGZTYU1wNFFhTHZEcTk3TTZra2J5SUdvNmZWMEZMd2NiQmJLTlJEX2VzeWdpcVN3alJHMEN2WlBVTmQtcWZjRy1MUjE4WXdJZVVjR0JDQU82Umt0eWZjSFBSa2s4UUNlVEFNODUtelYxX29MVzhn?oc=5",
-        "domain": "tucson.com",
-        "publisher": "Arizona Daily Star",
-        "publisher_url": "https://tucson.com",
-        "language": "",
-        "seendate": "20261229T200522Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Wyoming declares cyberattack emergency after personal information is taken",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGRTdVoxdjJlTFJKT0UyOS12SkoyekpreXYydHg4YV83MHNRc3pFSnUtQW1WWXYxX1VETHhMUHR2RkRRODNQdjVJMlBueUxPUnNkaTUxWTRxVHo5eXpnS185VlAtcWIxM1hrcUpBRzZOZXdRNjB4MnVmSFBMV2NxSWhyLXY2U01ybGs5OVIwbTVicHBYME1TT3g5YTZMNXZDQldkQUwtRUxtQ29Z?oc=5",
-        "domain": "kiowacountypress.net",
-        "publisher": "Kiowa County Press",
-        "publisher_url": "https://kiowacountypress.net",
-        "language": "",
-        "seendate": "20261229T154746Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
-        "domain": "www.microsoft.com",
-        "publisher": "Microsoft",
-        "publisher_url": "https://www.microsoft.com",
-        "language": "",
-        "seendate": "20261223T024308Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Potential Roblox RCE Vulnerability Could Put Windows Players at Risk",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZHpmOHRYbDk2UE5zc25Wdk5CdktiRmRwcnBONk5Uci1XLTlmTk5BRnJ4Z1FjWDU1SzlJTnd5a1NDMDhNZlZCY2VtaWNnM0xNZzJvR3Y3ZGpfaE5mRU5WOWZGbHpiZTF2VUdZeWdPS21EbHlUa29rVEJ6Q1F4MlhtYjVETmHSAYoBQVVfeXFMTlM2VVByclZtMHlLeUNQLVphUnZKRjZFNmM4a3BLbFE0LUpsQ2RLb25Wek5IVDlFRTF2RGpzemEyRE1iYXV1ZFI3ZGpfRUNnVC1Nam9aMlktQkpPb0RLbTRWRWpvMHh2cFdEbGxEVV93TW81LUZRMm9SdXd0am85bEE3V3JZX1VDTjBR?oc=5",
-        "domain": "beebom.com",
-        "publisher": "Beebom",
-        "publisher_url": "https://beebom.com",
-        "language": "",
-        "seendate": "20261229T142005Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Springer Nature Reels From Cyberattack, With Services Still Down Days Later",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDViNzd2TXhLelZ0YnNxdXpoS05xM1EyWVdZbHhJOUdLVFoxWlZYT1N4UEpDOWlfVDN0QllwYk0xaDZvSXNrTGgtRk1VQWJ0elBxYU9Nd2JjcndwZkpsUnNMamxpek9FWDNRWGJkR3B5T1Ftd1dIMHpERURrRXNFc3NuNTVHREJmV2lmd2xNeHdVZ29EOUU3NFd5VnlSNGUwNGY0WFFkUjI?oc=5",
-        "domain": "gizmodo.com",
-        "publisher": "Gizmodo",
-        "publisher_url": "https://gizmodo.com",
-        "language": "",
-        "seendate": "20261228T220043Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbkFKeUNpWmdCaFVLVEdGNGJMdzVsQ1pMLWVBWWI2Smc4RjEzTzVuS1ZndlFpVExQRDlWdHRLWlJhUWl4bUxiUnlyQ2FoMUYteWNNdWg0dmRiQ2NmcU5zREtMUy1VbWFfb1FxU0RWWEVRU3VTVkxnQUNTN3EwYU5wLU56Y0NkZnI0MzUydmxReEpHNUJTdUpGMktXZnZra0FqSVVOZHpNS0pkQkM0MTZSVk9wemJ1WnRsWlp1Z0JWYTlDY0x3Y09ZR3ZENmF1eERZeWVLR1hYVHcxUjMwZXJNWERTbGVwcFlpLWNJUFZXT1NrWjlpSW5qYw?oc=5",
-        "domain": "reliefweb.int",
-        "publisher": "ReliefWeb",
-        "publisher_url": "https://reliefweb.int",
-        "language": "",
-        "seendate": "20261229T134246Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNkNlJtdmxNclFWRDJ3dHBHVWtrY3Y5S0V5Sk85VG9fYXlaTVduWjhnbUZtRWIyajZEWk92QVd4Nm5BdE5kd2xfYnpoQ21EQVBQVV9POHZIOFNFNHhncF95ZVdTUng0TDFWZDRFSnR5cDA1X0hLQmxmb0xoM3dhZHFFT28wSXhTZFBoTlVhS19ReGkxajlaa3c0R1JJeHRVYzJ4N3p6OXJicDZvMDBJ?oc=5",
-        "domain": "techcrunch.com",
-        "publisher": "TechCrunch",
-        "publisher_url": "https://techcrunch.com",
-        "language": "",
-        "seendate": "20261227T171849Z",
+        "seendate": "20261230T041058Z",
         "source": "GoogleNews"
       },
       {
@@ -459,78 +489,58 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Baptist Health still recovering following ‘AI-enabled’ cyberattack |…",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXI0bTlhcGllUVZVY0R6b1RaeHpnZUEwbmVjZ0ZMdDlCTHV2TDZXOEs4QzRzamFtWVZ5S3RQSzlrQ0tLNUZIOXY3QURNRjZlTEVSM3hKQmFCUFpqc0VXVWZlZFMyS3E1bms4bWxrZ2NmM3ItdkkxQm1Yd19pSzFMNGREQU9EbjgzTlZZbkx2SFN0TEZqcWg1MWV6MA?oc=5",
-        "domain": "1819news.com",
-        "publisher": "1819 News",
-        "publisher_url": "https://1819news.com",
+        "title": "Woodstock utility customers' information accessed in cyberattack on city's software provider, online payments down",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnp1WS00ZjJlQVE2OTVTUUNNS2x5eEJrY0NlZDU4MFU3cjFZUW5TVU55WTVReDI2TjhCUmpDTVpSclphellyLU5HeEdUVkl0LWgzZjRDZVhuZGYxTXNCMUh1dHNfOThOQnMxQnh2Vi14RFpEZG1rNE5JeFhVWEd1OHhuT1k3NkNKZUhYazZnQUZUYzlRbnFWUWtBQS0zaG9rNVRTbVBLbHdVU3FUVktpQkliMWNwQ2xhNWJoVVpYN0gyN0w1MUhXSXMwR1F6cDFwZ0RGNTBoVE0tQzZ4S29MN25BUEFlZWlOOHVpSmhnQQ?oc=5",
+        "domain": "www.lakemchenryscanner.com",
+        "publisher": "Lake and McHenry County Scanner",
+        "publisher_url": "https://www.lakemchenryscanner.com",
         "language": "",
-        "seendate": "20261229T110709Z",
+        "seendate": "20261229T231508Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Winter classes resume at University of Arizona following cyberattack. But outages continue",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmJQek50RWszUjIzbXA2NHZnSk9uUUxURTl5UGhqRXNyZVQxOWFDandRSFdrMURIU1U1M3lkbVRjbGNXSXluUHJ3d2Nta3JUZmZFTU5QQWpOekhNb1JmMGw3d3RseU9teTRQNEZsbmxlTk02NGpGSzFZOHdiRWpyOXlVU1k1Y1RVdGsycUVTYV9IbkczYWpJZ3BmazNFdmFmVXFJQW5KUnRiMVNTYjE2RHBhU2FKLVNTa0hfbTQ2Yno3N3RZZ2hMd0c0aw?oc=5",
-        "domain": "www.kjzz.org",
-        "publisher": "KJZZ",
-        "publisher_url": "https://www.kjzz.org",
+        "title": "Tennessee Aquarium confirms attempted cyberattack, online hacker group takes credit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3ZLa0g0UVBKZjJqZmVlcElXcUFqaWNjOGl4R2JTR3JmSDB4Q0xWTWNqWXo5S015Z2VSMjV5LTUyemhJQnU1eG9Xc3JFYUZYU2NtSk5JbjhScnNBUDg0RkVYRDY1YkcyakxpQjUyeC13Sk0ybHVtUlBlZkpPMUo3VG1oakFXdzlvR0M2c3h4QTNyaGt1ZTVpaDlFZU9qbkJnNXk5SFByS1NXbktVdmcxTjNNUUxoOGZwdTJvNQ?oc=5",
+        "domain": "www.timesfreepress.com",
+        "publisher": "Chattanooga Times Free Press",
+        "publisher_url": "https://www.timesfreepress.com",
         "language": "",
-        "seendate": "20261229T164100Z",
+        "seendate": "20261229T171519Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Cyberattack disrupts Springer Nature, cutting off access to thousands of scientific journals",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1N4ZW5DSmVmLXV4aTJraFA3YWZJNi1sbDVFVWdCUWIwTEpZRXFSU2hKRDUtMERMT0ZZa25wa3A4Tl9JRlpqQTh3bmh5X3dGbHZvUHMxUWVqVENwRWw3ZVVldW5lS2cxWTVqdjRKTmZhcFc3NnZRd1B4ZUtFaVU1ZlczTkl0bGpGQjcxOGVjd2NBWGVXZ0c0eG9kdDdYX3lPem1SU0h3d1luVk5tbHh5bGN3R2U0cFFkQ184MVVxWm1jZ3k2RnpOMEZmWFV3ekFWNmZuaHM1bTc2aUk?oc=5",
-        "domain": "www.escudodigital.com",
-        "publisher": "Escudo Digital",
-        "publisher_url": "https://www.escudodigital.com",
+        "title": "Connecticut's online unemployment system is still down 2 weeks after cyberattack; what to know",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWFBPRzFkRlYySzd3eDlWbFVwQ3VNZ2dNNFZMMGJtZFRKQjJKcXVOWDFja1VuOEdsWUx4Slp1V1hqR1ZyZ0NocTBSQ0tQSGR4VmxwckNlR0N0RzZjeFVwa01ueXk4NWJKdUxtdWd5R2NkeTItRFo2T3ZON0ZOQjBvYlRQT2dvOTJrS1RmMko0My1helViMEg0cEhFUlRkWm5qZnhwUFdZTDR1QUFtQU1aRWItbmlXc1B6WmFoemNxSjVjaGp3Qm4xV21Ua2ZOR0FNODE0VUpZVWdhRVhfRU53QzNONlM3Z0EzSHJoUHFnVzZfdjA0cXhraWFESTNIbXIzbW9TMGNVYw?oc=5",
+        "domain": "www.fox61.com",
+        "publisher": "fox61.com",
+        "publisher_url": "https://www.fox61.com",
         "language": "",
-        "seendate": "20261229T183759Z",
+        "seendate": "20261229T224300Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Tennessee Aquarium stops cyberattack; customer and payment data not stored on affected system",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSnN2U3FSY3k1TTVKaTU3bmpkQWZna0puSFE0ZnBIUjdscEpNeFJzREtteG5MXzJhcGkxWGt0Q2luWmNFRzNlTFFHQ1AtLWp0QUxIS2F6dWlweG51Mk9OcmZsX2trLVRPQ2MzOENteU9PcU5KMkN0LUlfa2tuNnFJc3F4TWhiU0hBVWRtRVhmRDhuTGx6enc2VzdnMUNjVmhKbk5EVlgzT1dzdjdILVEtUGZ4WW1DOUtkaFFYQjV3eXFHdEp1UGJ4MjlOczV0NWo4QUhoRldpNkN5NzlQRlJpTnZVU2RfcWV5ZHhsQzBwUW5BS0dDbEZObnVHaUM0cHRQdGpsYUZWWW5lTjZY?oc=5",
-        "domain": "www.local3news.com",
-        "publisher": "Local 3 News",
-        "publisher_url": "https://www.local3news.com",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5",
+        "domain": "www.bleepingcomputer.com",
+        "publisher": "BleepingComputer",
+        "publisher_url": "https://www.bleepingcomputer.com",
         "language": "",
-        "seendate": "20261229T201300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Wyoming Declares Cyberattack Emergency as Officials Point to AI",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlZKR0tSWDdOVk9MYTAzU0Jfb0drQUVlSTN6M0x4ZWZMbkktcFJZTlRQeVIwRWlpNHhaNmp0SFg0d05zdEotRXVZN2NfYWtaaFhoS2UwZGoza2NTbnNXWUI0Xzh3RHBDU2cxTGw2SjNZbVptbmZMVGI1Smdvckd3QnZGWGtaWkNUdDkycThjc2dNSHRWZVE?oc=5",
-        "domain": "startupfortune.com",
-        "publisher": "Startup Fortune",
-        "publisher_url": "https://startupfortune.com",
-        "language": "",
-        "seendate": "20261229T154104Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Cyberattack compromises data of 494,000 customers at Singapore lottery operator",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREJJRjN4RHlBMm5CYlJ2SExXMng4OTNfWFZ6MXpLbDluaUIwbDhQdmtsc3VCTGdaQTdidldtb1FCZW43SEdWRVZoRjVJNDRYeXpWczRPLWZXNi14ZXo5cGFTNzFLcWg2ZnJORFFnVGxlallYc2l3TktHeXhsbTJQQmJVNFF6MlFISzhMcE1CQmJ4T21lbjEwZ2x2Y0JCYXZrN2k4WWU4eUt6WnRXcldwV2VBekdLYzJaYVpuSjJxS2hoYWs?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
-        "language": "",
-        "seendate": "20261229T130011Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfRVFrX0JMVk9FTkFRQkdaUzlsc2ZMS29CN2dWUXVyQmxUdGJ6dWUyakVxZjZ4NWg0WmJYTDNqMC1yYVBwMGVDVVM4Y29vNnlIWU94aGo2anpDa0RvUGxMRnVPS1d6LVRydGNETDd3?oc=5",
-        "domain": "therecord.media",
-        "publisher": "The Record from Recorded Future News",
-        "publisher_url": "https://therecord.media",
-        "language": "",
-        "seendate": "20261223T201202Z",
+        "seendate": "20261226T164938Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Google is the latest victim of a cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
+      "domain": "www.washingtonpost.com",
+      "publisher": "The Washington Post",
+      "publisher_url": "https://www.washingtonpost.com",
+      "language": "",
+      "seendate": "20261229T232602Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
@@ -539,6 +549,16 @@
       "publisher_url": "https://thehackernews.com",
       "language": "",
       "seendate": "20261229T161100Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "U of A hit by ‘sophisticated cyberattack,’ will take months to fully resolve, dean was told",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZW5ydmYtY1RLQUt1M1lSSFdhLVl1MkgxbGk0cmh2dVZaSFRGY204UjJxVDV0UkpyNklYSjhzWlNLZ1RDbzRWZEVxSjBhWFJwQmdwbmJFUlZOSFBNRnJ3R3ljSl8tLXZMVGFCR25mSGlyOVd0QU8wQ25jNGpFclpWWGZVSlFHNDgwUml6MEZaVkJwQUN3RnhldUQwbkJRQQ?oc=5",
+      "domain": "tucson.com",
+      "publisher": "Arizona Daily Star",
+      "publisher_url": "https://tucson.com",
+      "language": "",
+      "seendate": "20261229T232515Z",
       "source": "GoogleNews"
     },
     {
@@ -552,33 +572,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2s1VTBxUGRvcDRPWXoxUnNGSUFMWnpWeV85VkpkT0lKVkdfVnMyeVVvLUZ2Q3FnQ2NacU5rTXJab2lSR0NnZUplV1gweDNmMDVmdkswaTJMSHNFVUdwUkRBY2ZSRFJ5QTJDWmd0VkpfU2Q1Y2ZnLTUyUm1RVE5Ib19od2VqNms3c3ZYSDlzS2UwZVdPOXE40gGcAUFVX3lxTE12TXNxMTVHOE8yRnJqdkZoTDNGWThzUHpIS053a0Z2ajNjY2pGSGp4eVh4aTI2cWhUV2dMV2tHTjUtNTRiZVJ5djBSTjRMUnczQTdyblNaQlFEdi1xSzNoLVdZWmxMTjg2QXp4cjNMTGxDQjAzdHhnV1lPQnQ2M1hJMDdBQWtsZklvSUZCRDU0UkZ6c3ZxSERGVGpNcg?oc=5",
-      "domain": "www.securityweek.com",
-      "publisher": "SecurityWeek",
-      "publisher_url": "https://www.securityweek.com",
+      "title": "What AI-driven ransomware threats mean for Florida's small businesses",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1ZhcGlkQVpqMXVQSzIyRlpiM0s2STh2d25Kc2h5dzR6bFdTZnBqcW1RUEI0RDRUUXRQZndnSWlMbVRCMzk0WG16QVJHRFlNd1RKYzRtS2hJbWVuRHRuODM0LU9nNTVSM3pmSzlhYkJqZF8wOUJnc1E3VDROeHpNT002eHpDOEpObEFLLWk1YmoxSDVwdUN0MWdSbVVpRnhaa2J1SGhkRzAzQ2kxTEEzSnVtbm5MQjRxN0JaNDZJS28zcWtpd3NLSGU0b2tadlFsQ25zNGc0VHRXVnpLNVdLUUtpU09xV1A2dTZkaQ?oc=5",
+      "domain": "mynews13.com",
+      "publisher": "Spectrum News 13",
+      "publisher_url": "https://mynews13.com",
       "language": "",
-      "seendate": "20261229T082246Z",
+      "seendate": "20261229T234500Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
       "domain": "www.cnbc.com",
       "publisher": "CNBC",
       "publisher_url": "https://www.cnbc.com",
       "language": "",
-      "seendate": "20261229T150438Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Google is the latest victim of a cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
-      "domain": "www.washingtonpost.com",
-      "publisher": "The Washington Post",
-      "publisher_url": "https://www.washingtonpost.com",
-      "language": "",
-      "seendate": "20261229T195923Z",
+      "seendate": "20261230T014200Z",
       "source": "GoogleNews"
     },
     {
@@ -592,13 +602,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Google says attacker stole code from 2 Gemini AI models in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFJvbzFjZXVjSDVLUU9FSHVyd2RyOHZiN2x0ZXRfR2xMZ2pFYk5ueWthck9XMDI4Zi1tbmhnbE1uMVFsYXNCUFl2UDhRNmVhbFFpVXYzV2JKRWViMlhnUHBWWkNwbHRST1ItUzR6WkVwQ0dHdzIzUS1vbXRma044Z2VmOWZDallDVVhVM0FyeURDOHhKUUdnOUdCTE9hZGdhOUg5bWV6ZjJjT2RWSmc?oc=5",
-      "domain": "www.aa.com.tr",
-      "publisher": "Anadolu Ajansı",
-      "publisher_url": "https://www.aa.com.tr",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMENyR0NVNGY2LXJ5dWlMRWdnOTAzN1RWdXJPc3E0dmlUTnpCaUR6U2xHbFhuRUlza2dlR3BScVVjTHJXVWtwYm1nbGNDcURNSVBIclFuUFFKdGZBMHE2dHR3ZndhWmx5cXdnMTd5aXBreGVPTW81Wm1IVlVRTV80cExuTkNsOE5XeDI5RzNpMHhFQdIBlwFBVV95cUxOZDBjMEx2TFBkTWFlWjluZVZLbDZCT2tBTnE2MXVlWGluWUY2T3BlTHhabS05aW1fVUg3TF9kTjJsWHIxTG1adk1qN21JeXByc0Q3S19lclJLVHFRd2hvalRQdTk5WERMbDNpdHJ0aHRodmtnc190ek5LVnRzdXNLUU13QkppbElKTDJ4UlBTWUxPcndXX0R3?oc=5",
+      "domain": "www.securityweek.com",
+      "publisher": "SecurityWeek",
+      "publisher_url": "https://www.securityweek.com",
       "language": "",
-      "seendate": "20261229T172044Z",
+      "seendate": "20261229T105000Z",
       "source": "GoogleNews"
     },
     {
@@ -612,33 +622,43 @@
       "source": "GoogleNews"
     },
     {
-      "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmczOEZUMTNJbnRBeENjcngzdU1pbFlxTEJwMGhlMXNCck5yRTFvTzU1MzVLMkE2Rnl6NXdSdlY1Y044TFMySkFvSjdSdW9jTnNxNmRkT1ZJZlM5M2RxQk5ZcWJpWU9jOEM1QzJ3c2ZaNTVGWjB3M0tqUVk4VVJaRWN2aEhpN19rVEt2UEQzdUVTQVZTOWIxZHVOVzU1Zw?oc=5",
-      "domain": "tucson.com",
-      "publisher": "Arizona Daily Star",
-      "publisher_url": "https://tucson.com",
+      "title": "University of Arizona delays classes after cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aWlVRERWSWNvRVFuQkVWbnVoUEtfdDZ2T1Z5Snh3VUE1SnVPZDJBM2NHaS05REg1MmNVZEktRTU1MFZJQTRVeVVUUC14MVZCY0NHa0xBR0Y5U01BYndLaTJBUE1zbWNP?oc=5",
+      "domain": "therecord.media",
+      "publisher": "The Record from Recorded Future News",
+      "publisher_url": "https://therecord.media",
       "language": "",
-      "seendate": "20261229T030446Z",
+      "seendate": "20261228T193116Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Eddie Willems: World’s First Known Recipient Of A Ransomware Attack (1989)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3M2SFF4MkUyMVBrUUVyR05CS01LeVBhU2wtQ3NBNDBFR2t6SHA1dV9wcEtJbWVmMS0yNjhqV1NRcFB5c2hnUWFVaHJBNWNJNFlNamNWSDJfOGhWU2hEMUpudFRiN3gxRFJqeFo2b1F2Y3NkRWp4dDBuRTVIZlZVOWw0UEZHN1RkNVY3cjR4QXludFp2cTF3cGoybjV6V09JLXV4alYtUEY?oc=5",
-      "domain": "cybersecurityventures.com",
-      "publisher": "Cybercrime Magazine",
-      "publisher_url": "https://cybersecurityventures.com",
+      "title": "Embers Credit Union says they are prepared for a potential cyberattack on their institution",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdElEVVY4Z244WXRvbUhKNklDWGV2STZrbWs1UUQ2cHhvd0JpR1BTbHpPMndoWkZLWnZacklfTzU5RWFFendXWGp2X3ctb2xBc3BOektvT1gxQ0ktRUVheHhNNTJMeHhFNC1YREVrOHplNTlhMjZuZHBvb19yLVVLbHdpclBPSDhRWDZxM0NOTUJjeFlCVzdsa3NGa191UzJNdnlPRVRMWGg3Wmc4dnp3TXdYWG5mOFhXVDVsTmxMeE03WmRkYUVjcFAtOA?oc=5",
+      "domain": "www.uppermichiganssource.com",
+      "publisher": "Upper Michigan's Source",
+      "publisher_url": "https://www.uppermichiganssource.com",
       "language": "",
-      "seendate": "20261229T145430Z",
+      "seendate": "20261230T014900Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Comcast, Dish billing vendor suffers AI-powered cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SXRIOGVHSlVMV2VUZ3lyRHd5ajZodHM1endqQWg0SU41UjA3ZGNjODlabzczRnR0S3V0cU9aQzQ5N1g5OXFGa29jeUdUU2hlVS1YRWZhUEVHV2JsZkFFWmZsN0s5Q2xUdVhVVnFNT1lPdjhNQmk4?oc=5",
-      "domain": "thedesk.net",
-      "publisher": "TheDesk.net",
-      "publisher_url": "https://thedesk.net",
+      "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
+      "domain": "hacked.com",
+      "publisher": "Hacked.com",
+      "publisher_url": "https://hacked.com",
       "language": "",
-      "seendate": "20261229T180159Z",
+      "seendate": "20261229T184712Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Orlando Health cyberattack delays medical procedure for Zellwood woman",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdllVVW1KNUlETVdTSGh4VzYtbWdIQlotbVZRSF9kMWV5cVRKN1gwQmQyTWdUT0lOSGdTTzd3dTBRZWNQTFZJNTR5Z1o3ckNVOGhXOXN4VWJJN2RObEZqcDdWdVZPRXZoZll0M2tYX2NJdVZCUmFzYmtPNWt1NVR0dU42ai0tLVFQMnRDNEx4UUlrODAzWXU3SHV2NGNRSWMxbGZ5Y3lEdFI4TVNqLVlJcUxKVTNhd3Bpc2dfLW4wcURibFFP0gHYAUFVX3lxTE9Fa0FmaDZZSnlyT1laNWlqNEZaNDZzWU5XVFRVVWl4Q1Yta091cEZLb3JvWFBnWjZMTHBhdkxWOW5MRHBvMGZ6aUd0bnEzNi1RR3ZtUUVnWmVfZVlTaVIwaEh3TUxaN2JKNEc5WS1YaGxjaUFZZndYYTBScDFCbXo2b1NGRHpXbFQyTHBCaHh0SFRJOFBMbjJsYTNVRUpYanUtbGxxWHN6NnRGQ1VtVmpnZ0haTTlTVWQtZVFmS21acXBDVXBIcEFMa2ZZVFlkWEtraHlmYXdyUw?oc=5",
+      "domain": "www.wftv.com",
+      "publisher": "WFTV",
+      "publisher_url": "https://www.wftv.com",
+      "language": "",
+      "seendate": "20261230T041600Z",
       "source": "GoogleNews"
     },
     {
@@ -652,33 +672,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Gemini 4 Code Stolen in Christmas Cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CT3pBdG5FbXdPUkVneG5nM3lCMi1GQnd2My1EVzd0SUNmdl9ldXhRTUVldzFVOXgyUzQteTFvQl9aSkJtZWI2bEw2Nk5STjdWUHUzMm40bUl0RnljZjJQREhyM29ZRk9lRGxQbGFkWHN2SDFDd3hSSg?oc=5",
-      "domain": "www.cnet.com",
-      "publisher": "CNET",
-      "publisher_url": "https://www.cnet.com",
+      "title": "Small Bergen County town says it was victim of cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUkZ3NGczZWtKWGdlbVV4aGR3enJRTDJHaWNFcGpGTjlYZlpKY0E4TkpHeHFWMkdRT211b1dxelFqUUgzeFdBVFFJVk1QbXduQlJwNURUcFlGdVc4dUdqdkg0djZkam5QcWFiYVVMT2dTOHpaTlU2RHFXNkZjTHJ5bXhZMkhIWk5KdjJRQjJTWQ?oc=5",
+      "domain": "www.nj.com",
+      "publisher": "NJ.com",
+      "publisher_url": "https://www.nj.com",
       "language": "",
-      "seendate": "20261229T183430Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "SUEZ suspends its French water customer websites after a cyberattack",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVld3eGUwZldDdk9wanBWSXB4eUd6TUJoeVUyNXBLSHVQdV82dWZUY1hQZ3R5RXhQSk8yZTctNlVKN2x6V1VPVUdENTNWdDQxUllZRnRTNkR3QlZOUFhZbm42NFZON1FaQUFBbUh6RWNjUkx5VldodFM0aEQxejZtX19jczRuLUR6NmVRNXgzVjRRcnJxWF9YVzRYN1VlVjg3eVlNcGV2LUVFVzVabmVYN3l4aw?oc=5",
-      "domain": "smartwatermagazine.com",
-      "publisher": "Smart Water Magazine",
-      "publisher_url": "https://smartwatermagazine.com",
-      "language": "",
-      "seendate": "20261229T123409Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMENyR0NVNGY2LXJ5dWlMRWdnOTAzN1RWdXJPc3E0dmlUTnpCaUR6U2xHbFhuRUlza2dlR3BScVVjTHJXVWtwYm1nbGNDcURNSVBIclFuUFFKdGZBMHE2dHR3ZndhWmx5cXdnMTd5aXBreGVPTW81Wm1IVlVRTV80cExuTkNsOE5XeDI5RzNpMHhFQdIBlwFBVV95cUxOZDBjMEx2TFBkTWFlWjluZVZLbDZCT2tBTnE2MXVlWGluWUY2T3BlTHhabS05aW1fVUg3TF9kTjJsWHIxTG1adk1qN21JeXByc0Q3S19lclJLVHFRd2hvalRQdTk5WERMbDNpdHJ0aHRodmtnc190ek5LVnRzdXNLUU13QkppbElKTDJ4UlBTWUxPcndXX0R3?oc=5",
-      "domain": "www.securityweek.com",
-      "publisher": "SecurityWeek",
-      "publisher_url": "https://www.securityweek.com",
-      "language": "",
-      "seendate": "20261229T105000Z",
+      "seendate": "20261230T022000Z",
       "source": "GoogleNews"
     }
   ],
